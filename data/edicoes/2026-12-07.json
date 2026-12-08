@@ -39,7 +39,6 @@
    ],
    "via_x": false,
    "por_que": "Confirmação oficial de que a IA achou fraquezas em criptografia em produção.",
-   "nota_checagem": "Item sobre a Anthropic.",
    "conexoes": [
     "ciber",
     "modelos"
@@ -126,7 +125,7 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Manchetes exageram o alcance. Item sobre a Anthropic.",
+   "nota_checagem": "Manchetes exageram o alcance.",
    "conexoes": [
     "pesquisa"
    ]
@@ -331,7 +330,6 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Item sobre a Anthropic.",
    "conexoes": [
     "modelos"
    ]
@@ -517,7 +515,7 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "É proposta, não projeto de lei. Item sobre a Anthropic.",
+   "nota_checagem": "É proposta, não projeto de lei.",
    "conexoes": [
     "politica",
     "modelos"

@@ -36,7 +36,7 @@
    ],
    "via_x": false,
    "por_que": "É a primeira pista concreta do alvo: curvas elípticas atacadas com computador comum. RSA segue fora da lista.",
-   "nota_checagem": "A reportagem é confirmada; o alcance do ataque, não. Item sobre a Anthropic.",
+   "nota_checagem": "A reportagem é confirmada; o alcance do ataque, não.",
    "conexoes": [
     "ciber",
     "cripto",
@@ -228,7 +228,6 @@
    ],
    "via_x": true,
    "por_que": "Se confirmada, seria histórica; sem provas públicas, não pode ser conferida.",
-   "nota_checagem": "Item sobre a Anthropic.",
    "conexoes": [
     "modelos"
    ]
@@ -344,7 +343,6 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Item sobre a Anthropic.",
    "conexoes": [
     "politica"
    ]

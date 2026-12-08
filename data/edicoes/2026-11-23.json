@@ -34,7 +34,7 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Exagerado se lido como \"resolvido e entendido\". Item sobre a Anthropic."
+   "nota_checagem": "Exagerado se lido como \"resolvido e entendido\"."
   },
   {
    "categoria": "modelos",
@@ -209,7 +209,6 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Item sobre a Anthropic.",
    "conexoes": [
     "modelos"
    ]

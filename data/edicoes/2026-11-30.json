@@ -245,7 +245,7 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Sem revisão por pares; não prova P ≠ NP. Item sobre a Anthropic.",
+   "nota_checagem": "Sem revisão por pares; não prova P ≠ NP.",
    "conexoes": [
     "pesquisa"
    ]
@@ -342,7 +342,6 @@
     }
    ],
    "via_x": false,
-   "nota_checagem": "Item sobre a Anthropic.",
    "conexoes": [
     "modelos"
    ]
