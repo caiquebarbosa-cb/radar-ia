@@ -42,7 +42,8 @@
    "conexoes": [
     "ciber",
     "modelos"
-   ]
+   ],
+   "hipotese": "cripto-ia"
   },
   {
    "categoria": "quantica",
@@ -180,7 +181,8 @@
    "via_x": true,
    "conexoes": [
     "cripto"
-   ]
+   ],
+   "hipotese": "cripto-ia"
   },
   {
    "categoria": "mercado_br",
@@ -315,7 +317,8 @@
      "url": "https://github.com/openai/math"
     }
    ],
-   "via_x": false
+   "via_x": false,
+   "hipotese": "poincare-4d"
   },
   {
    "categoria": "ciencia",
@@ -332,7 +335,8 @@
    "via_x": false,
    "conexoes": [
     "modelos"
-   ]
+   ],
+   "hipotese": "subespaco-invariante"
   },
   {
    "categoria": "ciencia",
@@ -451,7 +455,8 @@
      "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
     }
    ],
-   "via_x": false
+   "via_x": false,
+   "hipotese": "einstein-ia"
   },
   {
    "categoria": "negocios",

@@ -111,6 +111,7 @@ h1, h2, h3, h4 { font-family: var(--sans); line-height: 1.15; letter-spacing: -.
 .selo.confirmado { color: #000000; background: #EDEDED; }
 .selo.exagerado { color: #595959; background: #F2F2F2; }
 .selo.nao_confirmado { color: #B3121F; background: #FBE9EA; }
+.selo.desmentido { color: #FFFFFF; background: #000000; }
 .relevancia { font-family: var(--sans); font-size: .8rem; color: var(--tinta-2); white-space: nowrap; }
 .relevancia b { color: var(--tinta); }
 
@@ -201,6 +202,28 @@ h1, h2, h3, h4 { font-family: var(--sans); line-height: 1.15; letter-spacing: -.
 .contas small { color: var(--tinta-2); }
 .grupo-fontes h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
 .grupo-fontes ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-family: var(--sans); font-size: .92rem; }
+
+/* Hipóteses em acompanhamento */
+.item .hip-link { font-family: var(--sans); font-size: .88rem; margin-top: .4rem; }
+.item .hip-link a { color: var(--tinta); font-weight: 700; }
+.hip-grupo { margin-top: 2.5rem; }
+.hip-grupo-titulo { font-size: 1.45rem; font-weight: 800; padding-bottom: .5rem; border-bottom: 4px solid var(--tinta); }
+.hipotese { padding: 1.75rem 0; border-bottom: 1px solid var(--linha); scroll-margin-top: 1rem; }
+.hipotese h2 { font-size: 1.45rem; font-weight: 800; margin: .5rem 0 .35rem; max-width: 40ch; }
+.hip-topo { display: flex; gap: .75rem; align-items: center; font-family: var(--sans); font-size: .82rem; color: var(--tinta-2); }
+.hip-status { font-weight: 700; padding: .12rem .55rem; border: 1px solid var(--tinta); border-radius: 999px; color: var(--tinta); }
+.hip-status.em_aberto { border-color: var(--vermelho); color: #B3121F; }
+.hip-status.desmentida { background: var(--tinta); color: #fff; }
+.hip-situacao { color: var(--tinta-2); margin: 0 0 1rem; max-width: 68ch; }
+.linha-tempo { list-style: none; margin: 0; padding: 0 0 0 1.1rem; border-left: 2px solid var(--tinta); display: grid; gap: 1.1rem; }
+.linha-tempo li { position: relative; display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: .25rem 1.25rem; }
+.linha-tempo li::before { content: ""; position: absolute; left: calc(-1.1rem - 6px); top: .35rem; width: 10px; height: 10px; background: var(--tinta); border-radius: 50%; }
+.lt-data { font-family: var(--sans); font-size: .88rem; color: var(--tinta-2); padding-top: .1rem; }
+.lt-corpo h3 { font-size: 1.05rem; margin: .4rem 0 .3rem; }
+.lt-corpo p { margin: 0 0 .4rem; max-width: 66ch; }
+.lt-corpo .fontes { font-family: var(--sans); font-size: .85rem; }
+.lt-corpo .fontes a { margin-right: .75rem; }
+@media (max-width: 860px) { .linha-tempo li { grid-template-columns: 1fr; } }
 
 /* Dica do radar */
 .dica { position: fixed; z-index: 20; max-width: 260px; background: var(--tinta); color: #fff; font-family: var(--sans); font-size: .82rem; line-height: 1.35; padding: .45rem .6rem; border-radius: var(--raio); pointer-events: none; }

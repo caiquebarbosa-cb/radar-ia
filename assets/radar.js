@@ -35,7 +35,11 @@
   const CHECAGEM = {
     confirmado: { nome: "Confirmado", texto: "Conferido na fonte original e corroborado." },
     exagerado: { nome: "Real, mas exagerado", texto: "O fato existe, mas a manchete distorce alcance, números ou prazo." },
-    nao_confirmado: { nome: "Não confirmado", texto: "Ainda é rumor ou só tem uma fonte; acompanhar." }
+    nao_confirmado: { nome: "Não confirmado", texto: "Ainda é rumor ou só tem uma fonte; acompanhar." },
+    desmentido: { nome: "Desmentido", texto: "Era poeira: a fonte original desmentiu ou os fatos não se sustentaram." }
+  };
+  const STATUS_HIP = {
+    em_aberto: "Em aberto", confirmada: "Confirmada", exagerada: "Real, mas exagerada", desmentida: "Desmentida", arquivada: "Arquivada sem confirmação"
   };
   const RELEVANCIA = { alta: "Alta", media: "Média", baixa: "Baixa" };
   const NIVEIS = {
@@ -45,7 +49,7 @@
   };
   const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 
-  const estado = { config: null, indice: [], fontes: null, cache: {}, filtros: { nuc: "todas", cat: "todas", rel: "todas", chk: "todas" } };
+  const estado = { config: null, indice: [], fontes: null, hipoteses: [], cache: {}, filtros: { nuc: "todas", cat: "todas", rel: "todas", chk: "todas" } };
   const main = document.getElementById("conteudo");
   const dica = document.getElementById("dica");
 
@@ -235,6 +239,7 @@
             ${it.por_que ? `<p class="porque"><strong>Por que importa:</strong> ${esc(it.por_que)}</p>` : ""}
             ${it.nota_checagem ? `<p class="porque"><strong>Checagem:</strong> ${esc(it.nota_checagem)}</p>` : ""}
             <p class="fontes">${(it.fontes || []).map((f) => link(f.url, f.nome)).join("")}</p>
+            ${it.hipotese ? `<p class="hip-link"><a href="#/acompanhamento/${esc(it.hipotese)}">Hipótese em acompanhamento: ver a evolução</a></p>` : ""}
             ${liga.length ? `<p class="liga">Liga com ${liga.map((c) => `<button type="button" class="ir-tema" data-cat="${c}">${esc(CAT[c].nome)}</button>`).join("")}</p>` : ""}
           </div>
           <div class="lado">${selo(it.checagem)}<span class="relevancia">Relevância <b>${esc(RELEVANCIA[it.relevancia] || "")}</b></span>${it.via_x ? `<span class="via-x">Visto primeiro no X</span>` : ""}</div>
@@ -308,6 +313,27 @@
       ${lista ? `<ul class="lista-edicoes">${lista}</ul>` : `<p>Ainda não há edições publicadas. A primeira sai em ${esc(dataExtensa(estado.config?.proxima_edicao || "2026-11-30"))}.</p>`}</div>`;
   }
 
+  function paginaAcompanhamento(foco) {
+    document.title = "Em acompanhamento | Radar IA & Economia";
+    const hs = estado.hipoteses.slice().sort((a, b) => (a.status === "em_aberto" ? 0 : 1) - (b.status === "em_aberto" ? 0 : 1) || b.historico.at(-1).data.localeCompare(a.historico.at(-1).data));
+    const bloco = (h) => `<article class="hipotese${h.status === "em_aberto" ? "" : " fechada"}" id="hip-${esc(h.id)}">
+        <div class="hip-topo"><span class="hip-status ${esc(h.status)}">${esc(STATUS_HIP[h.status] || h.status)}</span><span class="hip-tema">${esc(CAT[h.categoria]?.nome || "")}</span></div>
+        <h2>${esc(h.pergunta)}</h2>
+        ${h.situacao ? `<p class="hip-situacao">${esc(h.situacao)}</p>` : ""}
+        <ol class="linha-tempo">${h.historico.map((e) => `<li>
+          <span class="lt-data">${esc(dataExtensa(e.data))}</span>
+          <div class="lt-corpo">${selo(e.checagem)}<h3>${esc(e.titulo)}</h3><p>${esc(e.texto)}</p>
+          <p class="fontes">${(e.fontes || []).map((f) => link(f.url, f.nome)).join("")}${e.edicao ? `<a href="#/edicao/${esc(e.edicao)}">Ver na edição</a>` : ""}</p></div></li>`).join("")}</ol>
+      </article>`;
+    const abertas = hs.filter((h) => h.status === "em_aberto"), fechadas = hs.filter((h) => h.status !== "em_aberto");
+    main.innerHTML = `<div class="pagina"><h1>Em acompanhamento</h1>
+      <p class="intro">Toda alegação que ainda não foi confirmada vira uma hipótese e é acompanhada até o fim: confirmada, exagerada, desmentida ou arquivada se nada novo aparecer em 30 dias. Cada passo fica registrado com data e fonte.</p>
+      ${abertas.length ? `<section class="hip-grupo"><h2 class="hip-grupo-titulo">Em aberto (${abertas.length})</h2>${abertas.map(bloco).join("")}</section>` : `<p>Nenhuma hipótese em aberto agora.</p>`}
+      ${fechadas.length ? `<section class="hip-grupo"><h2 class="hip-grupo-titulo">Encerradas (${fechadas.length})</h2>${fechadas.map(bloco).join("")}</section>` : ""}
+    </div>`;
+    if (foco) setTimeout(() => document.getElementById(`hip-${foco}`)?.scrollIntoView({ block: "start" }), 0);
+  }
+
   function paginaMetodologia() {
     document.title = "Como checamos | Radar IA & Economia";
     const f = estado.fontes || { sites: [], x: [] };
@@ -348,18 +374,19 @@
   async function rotear() {
     const h = location.hash.replace(/^#\/?/, "");
     const partes = h.split("/").filter(Boolean);
-    const rota = partes[0] === "arquivo" ? "arquivo" : partes[0] === "metodologia" ? "metodologia" : "edicao";
+    const rota = ["arquivo", "metodologia", "acompanhamento"].includes(partes[0]) ? partes[0] : "edicao";
     document.querySelectorAll(".nav a").forEach((a) => { if (a.dataset.rota === rota) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     dica.hidden = true;
     try {
       if (rota === "arquivo") paginaArquivo();
       else if (rota === "metodologia") paginaMetodologia();
+      else if (rota === "acompanhamento") paginaAcompanhamento(partes[1]);
       else await paginaEdicao(partes[0] === "edicao" ? partes[1] : null);
     } catch (e) {
       main.innerHTML = `<div class="pagina"><h1>Não foi possível carregar esta página</h1><p class="intro">${esc(e.message)} Atualize a página para tentar de novo.</p></div>`;
     }
     if (location.hash) main.focus({ preventScroll: true });
-    window.scrollTo(0, 0);
+    if (!(rota === "acompanhamento" && partes[1])) window.scrollTo(0, 0);
   }
 
   async function iniciar() {
@@ -368,6 +395,7 @@
       estado.config = config;
       estado.indice = (indice.edicoes || []).slice().sort((a, b) => b.id.localeCompare(a.id));
       estado.fontes = fontes;
+      try { estado.hipoteses = (await json("data/hipoteses.json")).hipoteses || []; } catch { estado.hipoteses = []; }
       const links = (config.links || []).map((l) => link(l.url, l.nome)).join(" e ");
       document.getElementById("rodape-autor").innerHTML = `Curadoria de ${esc(config.autor)}${links ? `. Siga no ${links}` : ""}.`;
     } catch (e) {

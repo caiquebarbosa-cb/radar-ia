@@ -41,7 +41,8 @@
     "ciber",
     "cripto",
     "modelos"
-   ]
+   ],
+   "hipotese": "cripto-ia"
   },
   {
    "categoria": "quantica",
@@ -111,7 +112,8 @@
    "via_x": false,
    "conexoes": [
     "modelos"
-   ]
+   ],
+   "hipotese": "minimax-m4"
   },
   {
    "categoria": "quantica",
@@ -230,7 +232,8 @@
    "por_que": "Se confirmada, seria histórica; sem provas públicas, não pode ser conferida.",
    "conexoes": [
     "modelos"
-   ]
+   ],
+   "hipotese": "abc-alpoge"
   },
   {
    "categoria": "pesquisa",

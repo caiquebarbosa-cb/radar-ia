@@ -1,0 +1,215 @@
+{
+ "atualizado_em": "2026-12-08",
+ "hipoteses": [
+  {
+   "id": "cripto-ia",
+   "pergunta": "A IA quebrou a criptografia usada hoje?",
+   "categoria": "quantica",
+   "conexoes": [
+    "ciber",
+    "cripto"
+   ],
+   "status": "em_aberto",
+   "situacao": "As próprias empresas confirmaram as fraquezas; o alcance prático do ataque ainda não foi confirmado.",
+   "aberta_em": "2026-11-30",
+   "historico": [
+    {
+     "data": "2026-11-30",
+     "checagem": "nao_confirmado",
+     "titulo": "Rumor do RSA: Aaronson diz que o avanço é teórico",
+     "texto": "Boatos de fatoração rápida em OpenAI ou Anthropic; nenhum número fatorado, paper ou código.",
+     "fontes": [
+      {
+       "nome": "Aaronson, 25/11",
+       "url": "https://scottaaronson.blog/?p=10379"
+      },
+      {
+       "nome": "The Defiant",
+       "url": "https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors"
+      }
+     ],
+     "edicao": "2026-11-30"
+    },
+    {
+     "data": "2026-12-07",
+     "checagem": "confirmado",
+     "titulo": "OpenAI e Anthropic confirmam as descobertas",
+     "texto": "Em 05/12, as duas disseram que pesquisadores, testando modelos não lançados, acharam separadamente fraquezas na matemática de parte da criptografia da internet. Sem ameaça imediata, segundo elas; padrões pós-quânticos do NIST não afetados; migração própria até o 1º semestre de 2027.",
+     "fontes": [
+      {
+       "nome": "Declaração conjunta",
+       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      },
+      {
+       "nome": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      }
+     ],
+     "edicao": "2026-12-07"
+    },
+    {
+     "data": "2026-12-07",
+     "checagem": "nao_confirmado",
+     "titulo": "Rumor: ataque mais eficiente a curvas elípticas",
+     "texto": "Circula no X um ataque com custo próximo a 2 elevado a n/3. Nenhuma fonte primária confirma.",
+     "fontes": [
+      {
+       "nome": "@P3b7_ no X",
+       "url": "https://x.com/P3b7_/status/2129152247799947571"
+      }
+     ],
+     "edicao": "2026-12-07"
+    },
+    {
+     "data": "2026-12-08",
+     "checagem": "nao_confirmado",
+     "titulo": "IA achou falha em curvas elípticas que não exige computador quântico, diz o NYT",
+     "texto": "Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque matemático sério a curvas elípticas. Algumas fontes dizem que é prático; uma diz que só uma versão mais fraca do padrão parece afetada. As empresas não comentaram. A reportagem é confirmada; o alcance do ataque, não.",
+     "fontes": [
+      {
+       "nome": "The Block, resumindo o NYT",
+       "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+      }
+     ],
+     "edicao": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "abc-alpoge",
+   "pergunta": "Alpöge provou a conjectura abc com o Claude?",
+   "categoria": "ciencia",
+   "conexoes": [
+    "modelos"
+   ],
+   "status": "em_aberto",
+   "situacao": "Só os enunciados foram publicados, sem as provas.",
+   "aberta_em": "2026-12-08",
+   "historico": [
+    {
+     "data": "2026-12-08",
+     "checagem": "nao_confirmado",
+     "titulo": "Alpöge diz ter provado a conjectura abc com o Claude",
+     "texto": "Ele e um colega anônimo dizem ter obtido abc sobre corpos de números, Roth e Mordell efetivos e Vojta. Publicou 41 enunciados em Lean, todos sem prova.",
+     "fontes": [
+      {
+       "nome": "Post de Alpöge",
+       "url": "https://x.com/__alpoge__/status/2130080183470411888"
+      },
+      {
+       "nome": "i10x",
+       "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
+      }
+     ],
+     "edicao": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "poincare-4d",
+   "pergunta": "A OpenAI derrubou a conjectura de Poincaré em 4 dimensões?",
+   "categoria": "ciencia",
+   "conexoes": [
+    "modelos"
+   ],
+   "status": "em_aberto",
+   "situacao": "Manuscritos de um modelo não lançado; a formalização cobre só uma das rotas.",
+   "aberta_em": "2026-12-07",
+   "historico": [
+    {
+     "data": "2026-12-07",
+     "checagem": "nao_confirmado",
+     "titulo": "OpenAI diz ter derrubado a conjectura de Poincaré em 4 dimensões",
+     "texto": "Seis manuscritos de um modelo não lançado afirmam existir infinitas esferas exóticas em 4D. A formalização em Lean cobre só uma das rotas.",
+     "fontes": [
+      {
+       "nome": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-03994-0"
+      },
+      {
+       "nome": "Repositório openai/math",
+       "url": "https://github.com/openai/math"
+      }
+     ],
+     "edicao": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "subespaco-invariante",
+   "pergunta": "O Claude resolveu o problema do subespaço invariante?",
+   "categoria": "ciencia",
+   "conexoes": [
+    "modelos"
+   ],
+   "status": "em_aberto",
+   "situacao": "Prova aceita por verificadores automáticos, ainda sem revisão humana.",
+   "aberta_em": "2026-12-07",
+   "historico": [
+    {
+     "data": "2026-12-07",
+     "checagem": "nao_confirmado",
+     "titulo": "Claude propõe contraexemplo ao problema do subespaço invariante",
+     "texto": "Artigo de 5 páginas com prova em Lean aceita por três verificadores; sem revisão humana.",
+     "fontes": [
+      {
+       "nome": "Four Week MBA",
+       "url": "https://fourweekmba.com/ai-claude-paper-claims-to-settle-the-invariant-subspace-problem/"
+      }
+     ],
+     "edicao": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "minimax-m4",
+   "pergunta": "O MiniMax M4 quebrou esquemas criptográficos modernos?",
+   "categoria": "quantica",
+   "conexoes": [
+    "modelos"
+   ],
+   "status": "em_aberto",
+   "situacao": "A empresa não nomeou os esquemas.",
+   "aberta_em": "2026-12-08",
+   "historico": [
+    {
+     "data": "2026-12-08",
+     "checagem": "nao_confirmado",
+     "titulo": "MiniMax diz que modelo M4 quebrou esquemas criptográficos modernos",
+     "texto": "No anúncio de 03/12, a empresa chinesa diz que o M4 quebrou vários esquemas revisados por pares e limitou essa capacidade na versão pública. Os esquemas não foram nomeados.",
+     "fontes": [
+      {
+       "nome": "MiniMax",
+       "url": "https://minimax.io/blog/m4"
+      }
+     ],
+     "edicao": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "einstein-ia",
+   "pergunta": "O ataque ao Hospital Albert Einstein foi coordenado por IA?",
+   "categoria": "ciber",
+   "conexoes": [],
+   "status": "em_aberto",
+   "situacao": "Vazamento e uso de IA ainda não confirmados.",
+   "aberta_em": "2026-12-07",
+   "historico": [
+    {
+     "data": "2026-12-07",
+     "checagem": "nao_confirmado",
+     "titulo": "Hospital Albert Einstein investiga suposto ataque coordenado por IA",
+     "texto": "Criminosos dizem ter 164 GB de dados; vazamento e uso de IA não confirmados.",
+     "fontes": [
+      {
+       "nome": "Baguete",
+       "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
+      }
+     ],
+     "edicao": "2026-12-07"
+    }
+   ]
+  }
+ ]
+}
