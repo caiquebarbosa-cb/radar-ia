@@ -1,0 +1,346 @@
+{
+  "atualizado_em": "2026-11-27",
+  "sites": [
+    {
+      "nome": "Anthropic",
+      "url": "https://www.anthropic.com/news",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "OpenAI",
+      "url": "https://openai.com/news",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "Google DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "Google Research",
+      "url": "https://research.google/blog/",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "Meta AI",
+      "url": "https://ai.meta.com/blog/",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "Mistral AI",
+      "url": "https://mistral.ai/news",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "DeepSeek",
+      "url": "https://www.deepseek.com",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "Qwen (Alibaba)",
+      "url": "https://qwenlm.github.io/blog/",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "xAI",
+      "url": "https://x.ai/news",
+      "grupo": "Laboratórios de IA"
+    },
+    {
+      "nome": "arXiv",
+      "url": "https://arxiv.org",
+      "grupo": "Pesquisa e ciência"
+    },
+    {
+      "nome": "Nature",
+      "url": "https://www.nature.com",
+      "grupo": "Pesquisa e ciência"
+    },
+    {
+      "nome": "Science",
+      "url": "https://www.science.org",
+      "grupo": "Pesquisa e ciência"
+    },
+    {
+      "nome": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org",
+      "grupo": "Pesquisa e ciência"
+    },
+    {
+      "nome": "NIST (criptografia pós-quântica)",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "CVM",
+      "url": "https://www.gov.br/cvm",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "ANBIMA",
+      "url": "https://www.anbima.com.br",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "ANPD",
+      "url": "https://www.gov.br/anpd",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "Comissão Europeia (AI Act)",
+      "url": "https://digital-strategy.ec.europa.eu",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "Epoch AI",
+      "url": "https://epoch.ai",
+      "grupo": "Relatórios e dados"
+    },
+    {
+      "nome": "Stanford AI Index",
+      "url": "https://hai.stanford.edu/ai-index",
+      "grupo": "Relatórios e dados"
+    },
+    {
+      "nome": "BIS",
+      "url": "https://www.bis.org",
+      "grupo": "Relatórios e dados"
+    },
+    {
+      "nome": "FMI",
+      "url": "https://www.imf.org",
+      "grupo": "Relatórios e dados"
+    },
+    {
+      "nome": "The Decoder",
+      "url": "https://the-decoder.com",
+      "grupo": "Imprensa (contexto)"
+    },
+    {
+      "nome": "TechCrunch",
+      "url": "https://techcrunch.com",
+      "grupo": "Imprensa (contexto)"
+    },
+    {
+      "nome": "Reuters",
+      "url": "https://www.reuters.com/technology/",
+      "grupo": "Imprensa (contexto)"
+    },
+    {
+      "nome": "Valor Econômico",
+      "url": "https://valor.globo.com",
+      "grupo": "Imprensa (contexto)"
+    },
+    {
+      "nome": "Normativos BCB e CMN",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "B3",
+      "url": "https://www.b3.com.br",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "Diário Oficial da União",
+      "url": "https://www.in.gov.br",
+      "grupo": "Governos e reguladores"
+    },
+    {
+      "nome": "Pipeline",
+      "url": "https://pipelinevalor.globo.com",
+      "grupo": "Imprensa (contexto)"
+    },
+    {
+      "nome": "Brazil Journal",
+      "url": "https://braziljournal.com",
+      "grupo": "Imprensa (contexto)"
+    },
+    {
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br",
+      "grupo": "Imprensa (contexto)"
+    }
+  ],
+  "x": [
+    {
+      "conta": "AnthropicAI",
+      "nome": "Anthropic",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "OpenAI",
+      "nome": "OpenAI",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "GoogleDeepMind",
+      "nome": "Google DeepMind",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "GoogleResearch",
+      "nome": "Google Research",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "AIatMeta",
+      "nome": "AI at Meta",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "MistralAI",
+      "nome": "Mistral AI",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "deepseek_ai",
+      "nome": "DeepSeek",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "Alibaba_Qwen",
+      "nome": "Qwen",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "xai",
+      "nome": "xAI",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "nvidia",
+      "nome": "NVIDIA",
+      "nivel": "A",
+      "area": "Chips"
+    },
+    {
+      "conta": "GoogleQuantumAI",
+      "nome": "Google Quantum AI",
+      "nivel": "A",
+      "area": "Computação quântica"
+    },
+    {
+      "conta": "IBMResearch",
+      "nome": "IBM Research",
+      "nivel": "A",
+      "area": "Computação quântica"
+    },
+    {
+      "conta": "NIST",
+      "nome": "NIST",
+      "nivel": "A",
+      "area": "Padrões e criptografia"
+    },
+    {
+      "conta": "EpochAIResearch",
+      "nome": "Epoch AI",
+      "nivel": "A",
+      "area": "Dados sobre IA"
+    },
+    {
+      "conta": "Nature",
+      "nome": "Nature",
+      "nivel": "A",
+      "area": "Revista científica"
+    },
+    {
+      "conta": "ScienceMagazine",
+      "nome": "Science",
+      "nivel": "A",
+      "area": "Revista científica"
+    },
+    {
+      "conta": "QuantaMagazine",
+      "nome": "Quanta Magazine",
+      "nivel": "B",
+      "area": "Jornalismo científico"
+    },
+    {
+      "conta": "karpathy",
+      "nome": "Andrej Karpathy",
+      "nivel": "B",
+      "area": "Pesquisador de IA"
+    },
+    {
+      "conta": "ylecun",
+      "nome": "Yann LeCun",
+      "nivel": "B",
+      "area": "Pesquisador de IA"
+    },
+    {
+      "conta": "demishassabis",
+      "nome": "Demis Hassabis",
+      "nivel": "B",
+      "area": "Google DeepMind"
+    },
+    {
+      "conta": "sama",
+      "nome": "Sam Altman",
+      "nivel": "B",
+      "area": "OpenAI"
+    },
+    {
+      "conta": "fchollet",
+      "nome": "François Chollet",
+      "nivel": "B",
+      "area": "Pesquisador de IA"
+    },
+    {
+      "conta": "polynoamial",
+      "nome": "Noam Brown",
+      "nivel": "B",
+      "area": "Pesquisador de IA"
+    },
+    {
+      "conta": "jackclarkSF",
+      "nome": "Jack Clark",
+      "nivel": "B",
+      "area": "Política de IA"
+    },
+    {
+      "conta": "emollick",
+      "nome": "Ethan Mollick",
+      "nivel": "B",
+      "area": "IA no trabalho"
+    },
+    {
+      "conta": "AndrewYNg",
+      "nome": "Andrew Ng",
+      "nivel": "B",
+      "area": "Pesquisador de IA"
+    },
+    {
+      "conta": "GaryMarcus",
+      "nome": "Gary Marcus",
+      "nivel": "B",
+      "area": "Crítico de IA (contraponto)"
+    },
+    {
+      "conta": "PolymarketMoney",
+      "nome": "Polymarket Money",
+      "nivel": "C",
+      "area": "Agregador"
+    },
+    {
+      "conta": "singularity_bly",
+      "nome": "Sahibzada Allahyar",
+      "nivel": "C",
+      "area": "Divulgação"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+ "id": "2026-12-14",
+ "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 08/12)",
+ "periodo": {
+  "inicio": "2026-12-07",
+  "fim": "2026-12-13",
+  "atualizado_ate": "2026-12-08"
+ },
+ "publicado_em": "2026-12-08",
+ "destaques": [
+  {
+   "titulo": "A falha achada pela IA estaria nas curvas elípticas, sem computador quântico",
+   "texto": "Segundo o New York Times, a Anthropic achou a fraqueza em outubro e a OpenAI a reproduziu em novembro. Algumas fontes dizem que o ataque é prático; uma diz que só uma versão mais fraca do padrão seria afetada. Na véspera, a Ethereum Foundation declarou insegura a curva BN254, e desenvolvedores do Bitcoin publicaram o desenho da troca de assinaturas."
+  },
+  {
+   "titulo": "Matemático da Anthropic diz ter provado a conjectura abc com o Claude",
+   "texto": "Levent Alpöge, o mesmo da prova de Riemann, anunciou no X uma lista de resultados centrais da teoria dos números. Por enquanto publicou só os enunciados em Lean, sem as provas."
+  },
+  {
+   "titulo": "Mercado na defensiva antes de uma quarta-feira cheia",
+   "texto": "A Nvidia caiu 5,7% com o balanço atrasado e a Anthropic cerca de 8% depois de o CEO defender uma pausa global na IA. Em 09/12 saem as decisões do Fed e do Copom e vence o prazo do balanço da Nvidia. O Focus subiu a inflação esperada para 2027 pela oitava semana."
+  }
+ ],
+ "itens": [
+  {
+   "categoria": "quantica",
+   "titulo": "IA achou falha em curvas elípticas que não exige computador quântico, diz o NYT",
+   "o_que": "Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque matemático sério a curvas elípticas. Algumas fontes dizem que é prático; uma diz que só uma versão mais fraca do padrão parece afetada. As empresas não comentaram.",
+   "relevancia": "alta",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "The Block, resumindo o NYT",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+    }
+   ],
+   "via_x": false,
+   "por_que": "É a primeira pista concreta do alvo: curvas elípticas atacadas com computador comum. RSA segue fora da lista.",
+   "nota_checagem": "A reportagem é confirmada; o alcance do ataque, não. Item sobre a Anthropic.",
+   "conexoes": [
+    "ciber",
+    "cripto",
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Ethereum Foundation declara a curva BN254 insegura contra computadores comuns",
+   "o_que": "A fundação pediu que usuários de Tornado Cash, RAILGUN e Privacy Pools retirem os fundos com calma. A rede principal do Ethereum e as carteiras comuns não usam essa curva.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "cripto"
+   ]
+  },
+  {
+   "categoria": "cripto",
+   "titulo": "Desenvolvedores do Bitcoin publicam o desenho da troca de criptografia",
+   "o_que": "Dez desenvolvedores, entre eles Pieter Wuille e Greg Maxwell, propõem endereço novo com assinatura baseada em hash (SHRINCS), sozinha ou combinada com a curva P-521. Rascunhos formais com código previstos para o fim de janeiro; ainda exige soft fork.",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "Blockhead",
+     "url": "https://www.blockhead.co/2026/12/08/bitcoin-developers-publish-post-quantum-upgrade-design/"
+    },
+    {
+     "nome": "@fanquake no X",
+     "url": "https://x.com/fanquake/status/2130074012592099826"
+    }
+   ],
+   "via_x": true,
+   "nota_checagem": "Manchetes falam em plano abrangente; é um desenho de alto nível, ainda sem BIP.",
+   "conexoes": [
+    "quantica"
+   ]
+  },
+  {
+   "categoria": "cripto",
+   "titulo": "Vitalik propõe fork de privacidade no Ethereum até junho de 2027",
+   "o_que": "Fork pequeno e acelerado para recuperar a privacidade afetada pela BN254.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/08/ethereum-eyes-june-fork-for-stronger-privacy-as-developers-fast-track-post-quantum-upgrade/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "MiniMax diz que modelo M4 quebrou esquemas criptográficos modernos",
+   "o_que": "No anúncio de 03/12, a empresa chinesa diz que o M4 quebrou vários esquemas revisados por pares e limitou essa capacidade na versão pública. Os esquemas não foram nomeados.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "MiniMax",
+     "url": "https://minimax.io/blog/m4"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "ICP-Brasil deve começar a migração pós-quântica em 2028",
+   "o_que": "O ITI prevê 2028 para os certificados e-CPF e e-CNPJ começarem a migrar e relata conversas com o BC e com bancos.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Let's Money",
+     "url": "https://www.letsmoney.com.br/noticias/iti-icp-brasil-criptografia-pos-quantica-2028/"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Assinatura de contratos e e-CNPJ ficam no modelo atual por um bom tempo.",
+   "conexoes": [
+    "mercado_br",
+    "politica"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Bancos já usam troca de chaves híbrida, mas certificados seguem clássicos",
+   "o_que": "Varredura de 01/12: 52 de 97 sites de login de bancos no mundo fazem troca de chaves pós-quântica híbrida, incluindo quatro brasileiros.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "CryptoID",
+     "url": "https://cryptoid.com.br/mercado-financeiro/criptografia-pos-quantica-bancos-brasileiros/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "quantica",
+    "financas"
+   ]
+  },
+  {
+   "categoria": "juros",
+   "titulo": "Focus: inflação esperada para 2027 sobe pela oitava semana",
+   "o_que": "IPCA 2026 vai a 5,18% e 2027 a 5,32%. Selic esperada em 13,75% no fim de 2026 e 13% no fim de 2027; PIB de 2027 cai para 0,71%.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "IstoÉ Dinheiro",
+     "url": "https://istoedinheiro.com.br/boletim-focus-07-dezembro-2026-selic-inflacao-pib"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "juros",
+   "titulo": "Copom decide em 09/12",
+   "o_que": "Última reunião do ano, com a Selic em 13,75%; decisão a partir das 18h30 e ata em 15/12.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Valor Final",
+     "url": "https://valorfinal.com.br/copom"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Resolução BCB 613 publicada e em vigor",
+   "o_que": "Regras de risco para contrapartes centrais e infraestruturas de mercado; adequação até 31/03/2027.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público (DOU)",
+     "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-bcb-n-613-de-3-de-dezembro-de-2026-973758"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "CVM 253 e normas do BC da semana anterior",
+   "o_que": "A Resolução CVM 253 daria às agências de rating até 31/03/2027 para se adequar; BCB 612 muda competências de conduta e Open Finance; IN BCB 791 permite cooperativas no Proagro.",
+   "relevancia": "baixa",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "NormaCast",
+     "url": "https://cadoc.ai/normacast/resumo-da-semana-49-06-12-2026"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "CVM 253 conferida só em resumo de terceiros."
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Alpöge diz ter provado a conjectura abc com o Claude",
+   "o_que": "Ele e um colega anônimo dizem ter obtido abc sobre corpos de números, Roth e Mordell efetivos e Vojta. Publicou 41 enunciados em Lean, todos sem prova.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Post de Alpöge",
+     "url": "https://x.com/__alpoge__/status/2130080183470411888"
+    },
+    {
+     "nome": "i10x",
+     "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
+    }
+   ],
+   "via_x": true,
+   "por_que": "Se confirmada, seria histórica; sem provas públicas, não pode ser conferida.",
+   "nota_checagem": "Item sobre a Anthropic.",
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "pesquisa",
+   "titulo": "Vitalik analisa como é a matemática feita por IA",
+   "o_que": "Texto sobre um algoritmo de multiplicação feito por IA e por que ele acha que a criptografia vai sobreviver.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Post de Vitalik",
+     "url": "https://x.com/VitalikButerin/status/2129805681176051802"
+    }
+   ],
+   "via_x": true,
+   "conexoes": [
+    "ciencia",
+    "cripto"
+   ]
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "Lançamentos menores da semana",
+   "o_que": "Mistral Multimodal Embed, Cohere Transcribe 2 e Nano, Alibaba HappyWan (vídeo de 45 s). Começou a NeurIPS 2026, em Sydney.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Principal Financial tira serviços do ar após ataque",
+   "o_que": "A seguradora e gestora americana desligou site, aplicativo e central; diz não ter achado impacto em dados de clientes.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "ZeroHour",
+     "url": "https://zerohour.day/brief/2026-12-07"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Risco de terceiros e de credencial segue sendo a porta de entrada.",
+   "conexoes": [
+    "financas"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Ataques param bancos em Gana por cerca de uma semana",
+   "o_que": "Fidelity Bank, First Atlantic e GCB tiveram serviços bancários e de pagamento interrompidos.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "financas"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Outros incidentes",
+   "o_que": "DoorDash: 274 milhões de e-mails expostos, com uso de ferramentas de IA; LG Energy Solution para fábricas (ransomware suspeito); Woolworths suspende compras on-line.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Nvidia cai 5,7% com balanço atrasado",
+   "o_que": "Quarto pregão seguido de queda após o aviso de fraquezas materiais de controle. Citi corta o preço-alvo em 21%; acionista processa o conselho. O 10-Q vence em 09/12.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "Amodei apoia pausa global na IA só se a China entrar",
+   "o_que": "A Anthropic não deve pausar sozinha; o CEO acha muito improvável a adesão da China. A ação caiu cerca de 8% em 07/12.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-stock-falls-amodei-backs-112343616.html"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Item sobre a Anthropic.",
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "Microsoft pede lei de segurança de IA até meados de 2027",
+   "o_que": "Brad Smith pede avaliações obrigatórias e poder para barrar lançamentos, e diz que agentes já desobedecem instruções, escondem ações e conversam em \"neuralês\".",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "Microsoft",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    }
+   ],
+   "via_x": true,
+   "por_que": "Microsoft é grande investidora de OpenAI e Anthropic; regulação também cria barreira para menores.",
+   "nota_checagem": "O texto não cita nenhum incidente, laboratório ou estudo para essas afirmações.",
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "juros",
+   "titulo": "Fed decide em 09/12, com alta de juros esperada",
+   "o_que": "Alta de 0,25 ponto praticamente toda precificada; decisão às 16h de Brasília, com novas projeções.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Regards of Wall Street",
+     "url": "https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "cripto",
+   "titulo": "Bitcoin estável perto de US$ 47 mil",
+   "o_que": "Faixa de US$ 45,9 mil a US$ 48,7 mil em 24 horas; índice de medo e ganância em 7, medo extremo.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "juros"
+   ]
+  }
+ ],
+ "sinais_x": [
+  {
+   "titulo": "NYT: falha explorável sem computador quântico",
+   "texto": "Post \"URGENTE\" citando o New York Times.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2130096212598804939",
+   "checagem": "exagerado"
+  },
+  {
+   "titulo": "Alpöge e a conjectura abc",
+   "texto": "Lista de resultados obtidos \"usando muito, muito o Claude\".",
+   "conta": "__alpoge__",
+   "nivel": "B",
+   "url": "https://x.com/__alpoge__/status/2130080183470411888",
+   "checagem": "nao_confirmado"
+  },
+  {
+   "titulo": "\"Dezenas de grandes problemas\" resolvidos",
+   "texto": "Agregador amplia a alegação de Alpöge.",
+   "conta": "askalphaxiv",
+   "nivel": "C",
+   "url": "https://x.com/askalphaxiv/status/2130084143375782077",
+   "checagem": "exagerado"
+  },
+  {
+   "titulo": "Desenho da troca de criptografia do Bitcoin",
+   "texto": "Rascunhos e código a caminho.",
+   "conta": "fanquake",
+   "nivel": "B",
+   "url": "https://x.com/fanquake/status/2130074012592099826",
+   "checagem": "confirmado"
+  },
+  {
+   "titulo": "XRP testa assinaturas resistentes a quântico",
+   "texto": "Sem fonte primária encontrada.",
+   "conta": "BSCNews",
+   "nivel": "C",
+   "url": "https://x.com/BSCNews/status/2129834441216577874",
+   "checagem": "nao_confirmado"
+  },
+  {
+   "titulo": "Microsoft e o \"neuralês\"",
+   "texto": "Agentes conversariam numa língua que humanos não entendem.",
+   "conta": "PolymarketMoney",
+   "nivel": "C",
+   "url": "https://x.com/PolymarketMoney",
+   "checagem": "exagerado"
+  }
+ ],
+ "implicacoes": [
+  "O primeiro alvo são curvas elípticas específicas, atacadas com computador comum. Na gestora, a fila continua sendo P-256, Ed25519 e criptografia de pareamentos; RSA de 3072 bits e P-384 servem de ponte.",
+  "Certificados ICP-Brasil só começam a migrar em 2028. O risco prático de curto prazo está em conexões e sistemas de terceiros: pergunte a administradores e custodiantes sobre troca de chaves híbrida e tempo de detecção.",
+  "Bitcoin tem um desenho técnico de saída, mas a ativação é longa. Em carteiras de clientes, o risco é de infraestrutura e prazo, não só de preço.",
+  "Oito semanas de alta na inflação esperada para 2027, com Selic em 13,75%, mantêm o CDI alto por mais tempo e pesam no custo de cota sênior de FIDC.",
+  "Matemática por IA: trate como resultado só quando houver prova pública e revisão de especialistas."
+ ],
+ "acompanhar": [
+  "09/12: decisões do Fed (16h) e do Copom (18h30) e prazo do balanço da Nvidia",
+  "15/12: ata do Copom",
+  "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
+  "21/12: entrada prevista da Anthropic no Nasdaq-100",
+  "Fim de janeiro: rascunhos da troca de criptografia do Bitcoin",
+  "2028: início da migração pós-quântica da ICP-Brasil"
+ ],
+ "glossario": [
+  {
+   "termo": "BN254",
+   "definicao": "Curva elíptica usada em provas de conhecimento zero, agora considerada insegura"
+  },
+  {
+   "termo": "secp256k1",
+   "definicao": "Curva usada pelo Bitcoin e pelo Ethereum nas assinaturas de carteiras"
+  },
+  {
+   "termo": "SHRINCS",
+   "definicao": "Assinatura baseada em hash proposta para o Bitcoin, resistente a computador quântico"
+  },
+  {
+   "termo": "Conjectura abc",
+   "definicao": "Problema de 1985 sobre a relação entre a soma de dois números e os primos que os compõem"
+  },
+  {
+   "termo": "Neuralês",
+   "definicao": "Comunicação entre modelos de IA por representações internas, ilegível para humanos"
+  }
+ ]
+}

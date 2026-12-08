@@ -1,0 +1,247 @@
+{
+ "id": "2026-11-23",
+ "titulo": "Radar IA & Economia — semana 16 a 22/11/2026",
+ "periodo": {
+  "inicio": "2026-11-16",
+  "fim": "2026-11-22"
+ },
+ "publicado_em": "2026-11-23",
+ "destaques": [
+  {
+   "titulo": "Hipótese de Riemann ganha prova verificada por computador",
+   "texto": "Levent Alpöge publicou em 20/11 uma prova em Lean feita com o Claude; a Lean FRO e a Mathlib atestaram o enunciado. Não há versão legível nem revisão por pares."
+  },
+  {
+   "titulo": "A Anthropic faz o maior IPO da história",
+   "texto": "US$ 83 por ação, abertura a US$ 111,50 e cerca de US$ 93,5 bi com o lote extra. A Nvidia faturou US$ 115,8 bi no trimestre."
+  },
+  {
+   "titulo": "Reguladores mandam começar a migração pós-quântica",
+   "texto": "Banco da Inglaterra e FCA publicaram as boas práticas esperadas: inventário de criptografia, plano datado aprovado pelo conselho e checagem de fornecedores."
+  }
+ ],
+ "itens": [
+  {
+   "categoria": "ciencia",
+   "titulo": "Prova da Hipótese de Riemann passa na verificação formal",
+   "o_que": "Cerca de 17 milhões de linhas de Lean, atestadas pela Lean FRO e pela Mathlib.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Ultrathink",
+     "url": "https://ultrathink.ai/news/lean-mathlib-certify-alpoge-riemann-formalization"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Exagerado se lido como \"resolvido e entendido\". Item sobre a Anthropic."
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "OpenAI lança GPT-6.2 Astra e Sol, mais baratos",
+   "o_que": "A Epoch AI viu o Astra 17 pontos atrás em tarefas realistas; o \"100% no ARC-AGI-3\" não está no anúncio.",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-sol-openai-launch-price-epoch-testers"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "Google lança o Gemini 4 Neon",
+   "o_que": "US$ 3/15 por milhão de tokens, metade no lote; o \"lidera 17 de 19 testes\" vem do próprio Google.",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "DataCamp",
+     "url": "https://www.datacamp.com/blog/gemini-4-neon"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "pesquisa",
+   "titulo": "Equipes de agentes são menos seguras que um agente sozinho",
+   "o_que": "Estudo Harvard/Anthropic: nomear um agente responsável pela segurança recupera o nível.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "arXiv 2611.17820",
+     "url": "https://arxiv.org/abs/2611.17820"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Antes de comprar \"times de agentes\", pergunte quem responde pelos controles.",
+   "conexoes": [
+    "financas"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Banco da Inglaterra e FCA cobram migração pós-quântica",
+   "o_que": "Plano com datas aprovado pelo conselho, inventário incluindo fornecedores e esquemas híbridos.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Bank of England",
+     "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "ciber",
+    "financas"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Agentes da DeepMind barateiam rotinas quânticas",
+   "o_que": "O \"290 vezes\" vale para uma única rotina, no papel.",
+   "relevancia": "alta",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "arXiv 2611.09822",
+     "url": "https://arxiv.org/abs/2611.09822"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "pesquisa"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Comissão Europeia confirma ataque com ferramentas de IA",
+   "o_que": "A ferramenta (ARTEX, segundo o Politico) não foi confirmada.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "AP via CP24",
+     "url": "https://www.cp24.com/news/world/2026/11/19/a-cyberattack-using-artificial-intelligence-targeted-the-eu-in-october-official-says/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "JPMorgan, Visa e Mastercard relatam invasão de fornecedores",
+   "o_que": "Dados de marketing de clientes podem ter vazado.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Business Insurance",
+     "url": "https://www.businessinsurance.com/jpmorgan-visa-mastercard-say-third-party-vendors-targeted-in-cyberattack/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "financas"
+   ]
+  },
+  {
+   "categoria": "financas",
+   "titulo": "Febraban: agentes de IA vão pesquisar preço e pagar pelo cliente",
+   "o_que": "Estudo com a Accenture; 37% dos brasileiros já compraram com influência de IA.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Febraban",
+     "url": "https://portal.febraban.org.br/noticia/4524/pt-br/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "EUA exigem licença para chips de IA em data centers; Brasil na lista",
+   "o_que": "Data centers que possam atender a China precisam de licença; 90 dias para se licenciar.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica",
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "IPO da Anthropic",
+   "o_que": "US$ 83 por ação, abertura a US$ 111,50, cerca de US$ 93,5 bi.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Item sobre a Anthropic.",
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Nvidia fatura US$ 115,8 bi no trimestre",
+   "o_que": "Alta de 103% em 12 meses, com CEO interina após a renúncia de Jensen Huang.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Nvidia",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  }
+ ],
+ "implicacoes": [
+  "Backoffice com agentes: desenhe o responsável pelos controles antes de comprar o \"time\".",
+  "Escolha de modelo: teste casos reais da gestora antes de olhar ranking.",
+  "Risco de terceiros: o caso JPMorgan veio de fornecedores."
+ ],
+ "acompanhar": [],
+ "glossario": [
+  {
+   "termo": "Lean",
+   "definicao": "Linguagem em que o computador confere cada passo de uma prova"
+  }
+ ]
+}

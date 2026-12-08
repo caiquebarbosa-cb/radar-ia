@@ -1,0 +1,41 @@
+{
+ "edicoes": [
+  {
+   "id": "2026-12-14",
+   "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 08/12)",
+   "periodo": {
+    "inicio": "2026-12-07",
+    "fim": "2026-12-13",
+    "atualizado_ate": "2026-12-08"
+   },
+   "resumo": "A falha achada pela IA estaria em curvas elípticas, sem computador quântico; alegação de prova da conjectura abc."
+  },
+  {
+   "id": "2026-12-07",
+   "titulo": "Radar IA & Economia — semana 30/11 a 06/12/2026",
+   "periodo": {
+    "inicio": "2026-11-30",
+    "fim": "2026-12-06"
+   },
+   "resumo": "OpenAI e Anthropic confirmam fraquezas em criptografia em uso; bitcoin despenca e cibersegurança dispara."
+  },
+  {
+   "id": "2026-11-30",
+   "titulo": "Radar IA & Economia — semana 23 a 29/11/2026",
+   "periodo": {
+    "inicio": "2026-11-23",
+    "fim": "2026-11-29"
+   },
+   "resumo": "CMN e BC mudam a cessão de crédito para FIDCs; rumor do RSA perde força."
+  },
+  {
+   "id": "2026-11-23",
+   "titulo": "Radar IA & Economia — semana 16 a 22/11/2026",
+   "periodo": {
+    "inicio": "2026-11-16",
+    "fim": "2026-11-22"
+   },
+   "resumo": "Prova da Hipótese de Riemann em Lean; IPO da Anthropic; reguladores cobram migração pós-quântica."
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "id": "2026-12-07",
+ "titulo": "Radar IA & Economia — semana 30/11 a 06/12/2026",
+ "periodo": {
+  "inicio": "2026-11-30",
+  "fim": "2026-12-06"
+ },
+ "publicado_em": "2026-12-07",
+ "destaques": [
+  {
+   "titulo": "OpenAI e Anthropic confirmam: a IA achou fraquezas reais em criptografia em uso",
+   "texto": "A declaração conjunta de 05/12 não diz qual algoritmo foi afetado, mas a lista da NSA aponta para curvas elípticas de 256 bits, não para o RSA de 3072 bits. Segundo a Reuters, Google, OpenAI e Anthropic pausaram esse tipo de pesquisa a pedido da NSA."
+  },
+  {
+   "titulo": "O mercado precificou o choque",
+   "texto": "O bitcoin foi a perto de US$ 50 mil e depois a cerca de US$ 41-44 mil, e ações de cibersegurança subiram até 14% em um dia. No Brasil, o Pix e as mensagens entre bancos dependem de RSA e curvas elípticas, e o Banco Central ainda não se manifestou."
+  },
+  {
+   "titulo": "Mais problemas clássicos de matemática com resposta proposta por IA",
+   "texto": "A OpenAI afirma ter derrubado a conjectura de Poincaré em 4 dimensões e a Anthropic publicou um contraexemplo ao problema do subespaço invariante. As provas têm verificação parcial em Lean e esperam revisão."
+  }
+ ],
+ "itens": [
+  {
+   "categoria": "quantica",
+   "titulo": "OpenAI e Anthropic confirmam as descobertas",
+   "o_que": "Em 05/12, as duas disseram que pesquisadores, testando modelos não lançados, acharam separadamente fraquezas na matemática de parte da criptografia da internet. Sem ameaça imediata, segundo elas; padrões pós-quânticos do NIST não afetados; migração própria até o 1º semestre de 2027.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Declaração conjunta",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Confirmação oficial de que a IA achou fraquezas em criptografia em produção.",
+   "nota_checagem": "Item sobre a Anthropic.",
+   "conexoes": [
+    "ciber",
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "O que a orientação da NSA realmente lista",
+   "o_que": "Inventariar curvas elípticas diferentes de P-384 e P-521, EdDSA e criptografia de pareamentos. RSA de 3072 bits e P-384 seguem aceitos como ponte; RSA não está na lista.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Profero",
+     "url": "https://profero.io/blog/nsa-pqc-advisory/"
+    },
+    {
+     "nome": "Security Boulevard",
+     "url": "https://securityboulevard.com/2026/12/whats-behind-the-new-cryptographic-warnings/"
+    }
+   ],
+   "via_x": false,
+   "por_que": "A troca urgente é de curvas de 256 bits, como P-256 e Ed25519.",
+   "conexoes": [
+    "ciber",
+    "politica"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "NSA estuda restringir pesquisa de criptografia com IA",
+   "o_que": "Segundo a Reuters, a agência avalia exigir credencial de segurança e ver primeiro descobertas importantes; Google, OpenAI e Anthropic teriam pausado esse tipo de pesquisa.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    },
+    {
+     "nome": "Decrypt",
+     "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Reportagem com duas fontes anônimas.",
+   "conexoes": [
+    "politica",
+    "regulacao"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "NSA, CISA e Casa Branca emitem alerta; oito big techs pedem migração rápida",
+   "o_que": "Em 02/12, o governo americano disse que empresas de IA comunicaram descobertas que afetam sistemas em uso. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle apoiaram a adoção rápida dos padrões do NIST.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "The Record",
+     "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    },
+    {
+     "nome": "Declaração",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica",
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Anthropic publica ataque quântico teórico aos padrões pós-quânticos",
+   "o_que": "Quatro artigos, com provas em Lean, sobre a matemática de reticulados do ML-KEM e do ML-DSA. Não aproxima a quebra do RSA nem das curvas elípticas.",
+   "relevancia": "alta",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Manchetes exageram o alcance. Item sobre a Anthropic.",
+   "conexoes": [
+    "pesquisa"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Chrome vai alertar sites com certificado ligado a chave P-256",
+   "o_que": "A partir de 15/03/2027, tela inteira de alerta quando a autoridade certificadora usar ECDSA P-256. A Cloudflare antecipou a própria migração para 2027.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Blog do Google",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "cripto",
+   "titulo": "Bitcoin cai a US$ 41-44 mil; Yale e NYU mostram uma saída",
+   "o_que": "Medo quântico, emprego fraco nos EUA, saídas de ETFs e liquidações pesaram. Pesquisadores de Yale e NYU dizem ter feito transação resistente a quântico sem mudar o protocolo, ainda sem artigo.",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/yale-nyu-quantum-safe-bitcoin-transaction/"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "\"Bitcoin oficialmente à prova de quântica\" é exagero.",
+   "conexoes": [
+    "quantica"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Rumor: ataque mais eficiente a curvas elípticas",
+   "o_que": "Circula no X um ataque com custo próximo a 2 elevado a n/3. Nenhuma fonte primária confirma.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "@P3b7_ no X",
+     "url": "https://x.com/P3b7_/status/2129152247799947571"
+    }
+   ],
+   "via_x": true,
+   "conexoes": [
+    "cripto"
+   ]
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Resolução BCB 609: o detalhe que pesa para FIDC",
+   "o_que": "Cota de FIDC com uma única classe vira título de securitização para o banco investidor, e pouca informação sobre o lastro encarece o capital. Vale a partir de 01/07/2027.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/bcb/noticias/bcb-altera-regras-de-risco-de-credito-para-securitizacoes-105308"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Favorece fundos com relatório de carteira detalhado."
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Pix e mensagens entre bancos dependem de RSA e curvas elípticas",
+   "o_que": "O manual de segurança do BC (v6.00) exige RSA e não menciona criptografia pós-quântica. Proposta privada no repositório do Pix pede regras novas de certificado.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Times Brasil",
+     "url": "https://timesbrasil.com.br/colunas/ai-451/crise-criptografia-cripto-pix-brasileiros/"
+    },
+    {
+     "nome": "GitHub bacen/pix-api",
+     "url": "https://github.com/bacen/pix-api/issues/675"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "quantica",
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "CVM edita a Resolução 252 sobre ofertas públicas",
+   "o_que": "Ajustes na Resolução 160, novas exigências para debêntures incentivadas e prazos de revenda; vigência em 04/01/2027.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Mayer Brown",
+     "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/cvm-edita-resolucao-252-e-aprimora-a-resolucao-160-sobre-ofertas-publicas"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "QI Tech compra a Finaxis",
+   "o_que": "Passa a administrar cerca de R$ 175 bi em FIDCs.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/03/qi-tech-compra-finaxis-administrar-219-bilhoes"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Mercado pede calibragem da Resolução Conjunta 22",
+   "o_que": "O efeito depende do percentual de retenção e do prazo mínimo que o BC ainda vai fixar.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Let's Money / Valor",
+     "url": "https://www.letsmoney.com.br/credito/setor-calibragem-regra-cessao-carteira-fidc/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Comef aponta brechas de segurança nos bancos",
+   "o_que": "Acessos demais, chaves com prestadores, APIs abertas e detecção lenta; ACCPBrasil mantido em 0%.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Finsiders",
+     "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fraudes/comef-aponta-falhas-de-seguranca-em-bancos-e-cobra-correcao-de-brechas/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Agenda da CVM para 2027 e consulta sobre IFRS nos fundos",
+   "o_que": "Agenda sem item novo para FIDC; fechou a consulta sobre perda esperada (CPC 48) nos fundos, sem clareza se FIDC entra.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Finsiders",
+     "url": "https://finsidersbrasil.com.br/regulamentacao/agenda-regulatoria-da-cvm-2027-foca-em-tokenizacao-e-fundos/"
+    },
+    {
+     "nome": "Mix Vale",
+     "url": "https://www.mixvale.com.br/2026/12/04/cvm-encerra-prazo-para-contribuicoes-sobre-contabilidade-de-fundos/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "OpenAI diz ter derrubado a conjectura de Poincaré em 4 dimensões",
+   "o_que": "Seis manuscritos de um modelo não lançado afirmam existir infinitas esferas exóticas em 4D. A formalização em Lean cobre só uma das rotas.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+     "nome": "Repositório openai/math",
+     "url": "https://github.com/openai/math"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Claude propõe contraexemplo ao problema do subespaço invariante",
+   "o_que": "Artigo de 5 páginas com prova em Lean aceita por três verificadores; sem revisão humana.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Four Week MBA",
+     "url": "https://fourweekmba.com/ai-claude-paper-claims-to-settle-the-invariant-subspace-problem/"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Item sobre a Anthropic.",
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "DeepMind traduz 28 mil artigos de matemática para Lean",
+   "o_que": "Em 4% deles a máquina provou falso algum resultado como formalizado, o que pode ser erro de tradução.",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "i10x",
+     "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "pesquisa"
+   ]
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "Alibaba lança o Qwen4-35B-A3B, aberto e barato",
+   "o_que": "Licença Apache 2.0, 3 bilhões de parâmetros ativos, cerca de US$ 0,55 por tarefa.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Modelos assim rodam em servidor próprio, sem mandar dados de clientes para fora."
+  },
+  {
+   "categoria": "financas",
+   "titulo": "Regulador de Nova York e banco OCBC miram agentes de IA",
+   "o_que": "O NYDFS abriu consulta com 26 perguntas sobre agentes que agem pelo consumidor; o OCBC bloqueou agentes de terceiros no internet banking.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "NYDFS",
+     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+    },
+    {
+     "nome": "Fintech News Singapore",
+     "url": "https://fintechnews.sg/143286/ai/ocbc-ai-agent-banking-restrictions/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "regulacao"
+   ]
+  },
+  {
+   "categoria": "financas",
+   "titulo": "Amazon leva o Claude ao data center do cliente",
+   "o_que": "No re:Invent, também lançou trava para impedir que agentes ultrapassem limites definidos pela empresa.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Amazon",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos",
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "FBI amplia alerta sobre ataques conduzidos por agentes de IA",
+   "o_que": "Ferramentas como o ARTEX já são usadas contra governo, polícia e infraestrutura crítica.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "The420",
+     "url": "https://the420.in/fbi-autonomous-ai-cyberattack-cisa-warning/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "PF prende suspeito de ataques a Caixa, Bradesco, BV e Itaú",
+   "o_que": "Operação Black Token, prejuízo de pelo menos R$ 3 milhões; o alvo foi a autenticação.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Convergência Digital",
+     "url": "https://convergenciadigital.com.br/governo/pf-caca-hackers-que-fizeram-ataques-coordenados-aos-bancos-caixa-bradesco-bv-e-itau/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "financas"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Hospital Albert Einstein investiga suposto ataque coordenado por IA",
+   "o_que": "Criminosos dizem ter 164 GB de dados; vazamento e uso de IA não confirmados.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Baguete",
+     "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Nvidia atrasa o balanço e admite três fraquezas materiais de controle",
+   "o_que": "O parecer da PwC sobre controles de 2026 não deve mais ser usado; ação caiu 7,8% em 04/12.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "SEC, NT 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Cibersegurança renova máximas",
+   "o_que": "Ações do setor subiram de 11% a 14% em 03/12; a Cloudflare acumula cerca de 90% no ano.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "StockStory",
+     "url": "https://stockstory.org/us/stocks/nyse/net/news/why-up-down/why-cloudflare-stock-is-trading-up-today"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Parte da alta precifica gasto futuro, não receita contratada.",
+   "conexoes": [
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "OpenAI fica 20% abaixo da meta de receita",
+   "o_que": "Receita anualizada perto de US$ 50 bi em novembro, segundo o WSJ; receita vira a meta principal da empresa.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "Anthropic adia o próximo modelo e propõe período de espera em lei",
+   "o_que": "Pré-treino adiado para janeiro; proposta de pausa de 60 a 90 dias para autoaperfeiçoamento.",
+   "relevancia": "media",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "Tech Times",
+     "url": "https://www.techtimes.com/articles/331878/20261201/anthropic-delays-ai-model-six-weeks-asks-congress-mandate-60-90-day-self-improvement-pause.htm"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "É proposta, não projeto de lei. Item sobre a Anthropic.",
+   "conexoes": [
+    "politica",
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "Projetos contra venda de chips à China entram na lei de defesa dos EUA",
+   "o_que": "AI Overwatch, Chip Security e Match Act anexados à NDAA; falta votação final.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "HIMIAO",
+     "url": "https://himiao.ai/en/news/2026-12-03-congress-chip-bills-ndaa"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica",
+    "negocios"
+   ]
+  }
+ ],
+ "sinais_x": [
+  {
+   "titulo": "Declaração conjunta",
+   "texto": "OpenAI e Anthropic sobre os avanços em criptografia.",
+   "conta": "AnthropicAI",
+   "nivel": "A",
+   "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+   "checagem": "confirmado"
+  },
+  {
+   "titulo": "Pausa de pesquisa a pedido da NSA",
+   "texto": "\"URGENTE\" citando a Reuters.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2129695644059328555",
+   "checagem": "confirmado"
+  },
+  {
+   "titulo": "Curvas elípticas \"quebradas\"",
+   "texto": "Afirmação fora da especialidade do autor, sem fonte primária.",
+   "conta": "fchollet",
+   "nivel": "B",
+   "url": "https://x.com/fchollet/status/2129285542634570186",
+   "checagem": "nao_confirmado"
+  },
+  {
+   "titulo": "NSA teria marcado RSA abaixo de 3072 bits",
+   "texto": "O RSA não está na lista de alvos.",
+   "conta": "tetsuoai",
+   "nivel": "C",
+   "url": "https://x.com/tetsuoai/status/2129088226921181504",
+   "checagem": "exagerado"
+  },
+  {
+   "titulo": "Chefe do MI6 pede estoque de itens básicos",
+   "texto": "Fala não encontrada nos relatos da BBC.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2129287008656961648",
+   "checagem": "nao_confirmado"
+  }
+ ],
+ "implicacoes": [
+  "Inventário na gestora: a pergunta prática é se cada sistema usa P-256 ou Ed25519, primeiros da fila. Inclui site, VPN, acesso a administradores e custodiantes e assinaturas digitais.",
+  "Diligência de prestadores: pergunte a administradores e custodiantes qual é o plano de migração pós-quântica; o 1º semestre de 2027 virou prazo de referência.",
+  "FIDC de classe única fica menos atrativo para banco investidor a partir de 07/2027; subordinação e relatório granular de lastro ganham valor.",
+  "Tese de cibersegurança e PQC, sem recomendação: a alta já precifica gasto futuro; vale revisar tamanho de posição e concentração.",
+  "Cripto em carteiras de clientes: o risco agora é de infraestrutura, não só de preço."
+ ],
+ "acompanhar": [
+  "15/03/2027: Chrome passa a alertar certificados ligados a P-256",
+  "01/07/2027: vigência das Resoluções BCB 608, 609 e 610 e CMN 5.349 e 5.350",
+  "01/11/2027: Resolução Conjunta 22 vale para novas cessões",
+  "Sem data: percentuais de retenção da Resolução Conjunta 22",
+  "Sem data: manifestação do BC, da Febraban e do ITI sobre o alerta"
+ ],
+ "glossario": [
+  {
+   "termo": "P-256 e Ed25519",
+   "definicao": "Curvas elípticas de 256 bits, as mais usadas na internet; alvo principal da orientação da NSA"
+  },
+  {
+   "termo": "P-384 e RSA-3072",
+   "definicao": "Versões mais fortes, aceitas pela NSA como ponte até a criptografia pós-quântica"
+  },
+  {
+   "termo": "Criptografia híbrida",
+   "definicao": "Usa ao mesmo tempo um algoritmo clássico e um pós-quântico"
+  },
+  {
+   "termo": "Classe única (FIDC)",
+   "definicao": "Fundo sem divisão entre cotas sênior e subordinada"
+  },
+  {
+   "termo": "Fraqueza material de controle",
+   "definicao": "Falha nos controles internos com chance razoável de erro relevante nas demonstrações financeiras"
+  }
+ ]
+}

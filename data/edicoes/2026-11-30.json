@@ -1,0 +1,371 @@
+{
+ "id": "2026-11-30",
+ "titulo": "Radar IA & Economia — semana 23 a 29/11/2026",
+ "periodo": {
+  "inicio": "2026-11-23",
+  "fim": "2026-11-29"
+ },
+ "publicado_em": "2026-11-30",
+ "destaques": [
+  {
+   "titulo": "CMN e BC mudam as regras da cessão de crédito para FIDCs",
+   "texto": "O pacote de 25/11 cria retenção obrigatória de risco e prazo mínimo antes de vender crédito para fora do sistema financeiro, com rastreabilidade no SCR. Os percentuais ainda não foram definidos; vale para cessões a partir de 01/11/2027."
+  },
+  {
+   "titulo": "O rumor de que a IA quebrou o RSA perde força",
+   "texto": "Scott Aaronson relatou o boato em 24 e 25/11 e, em 27/11, escreveu que o avanço a ser publicado é teórico. Nenhum número foi fatorado."
+  },
+  {
+   "titulo": "A maior aquisição da história da cibersegurança",
+   "texto": "A CrowdStrike comprou a Zscaler por US$ 43,9 bi em ações, enquanto a Microsoft mostrava grupos ligados a governos usando o agente ARTEX para invadir."
+  }
+ ],
+ "itens": [
+  {
+   "categoria": "mercado_br",
+   "titulo": "Resolução Conjunta 22: retenção de risco e prazo mínimo na cessão de crédito",
+   "o_que": "Venda de crédito para fora do sistema financeiro passa a exigir retenção efetiva de parte do risco e prazo mínimo desde a originação, com registro no SCR. Cota subordinada comprada pelo cedente conta como retenção.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmn-e-bc-anunciam-novas-regras-para-conter-endividamento-das-familias"
+    },
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/bcb/noticias/bcb-e-cmn-fixam-regras-para-venda-de-credito-e-atendimento-105311"
+    }
+   ],
+   "via_x": false,
+   "por_que": "Acaba com o modelo de originar e vender 100% da carteira sem ficar com perda."
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Resolução BCB 609: capital de bancos em FIDC e securitização",
+   "o_que": "Banco cotista precisa conhecer os ativos e estimar a perda esperada; capital mais caro se faltar informação sobre mais de 5% dos ativos. FIDC de classe única tratado como securitização. Vigência em 01/07/2027.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/bcb/noticias/bcb-altera-regras-de-risco-de-credito-para-securitizacoes-105308"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Resoluções CMN 5.349, 5.350 e BCB 608 e 610: endividamento e inadimplentes",
+   "o_que": "Medição do comprometimento de renda, trava de crédito novo sem garantia para quem tem 90 dias de atraso e limite ao rotativo do cartão. Vigência em 01/07/2027.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/bcb/noticias/bcb-e-cmn-fixam-regras-para-venda-de-credito-e-atendimento-105311"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "juros"
+   ]
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "Consultas públicas do BC sobre comprometimento de renda",
+   "o_que": "Edital 132 (metodologia do comprometimento de renda, 90 dias) e tomada de subsídios sobre um teto; Edital 133 só na imprensa.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/noticias/banco-central-abre-consulta-sobre-calculo-do-105741"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "ANBIMA propõe nova classificação de FIDCs",
+   "o_que": "Classificação por tipo de recebível e 15 dados complementares; comentários até 18/12/2026.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "ANBIMA",
+     "url": "https://www.anbima.com.br/pt_br/noticias/proposta-de-nova-classificacao-para-fidcs-entra-em-audiencia-publica-8A2AB296A1AE8DA301A1EF30FA0C7E97-00.htm"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "financas",
+   "titulo": "Pesquisa Febraban/Deloitte: R$ 3 bi em IA e dados em 2026",
+   "o_que": "Bancos gastam cerca de R$ 5 bi por ano em cibersegurança, mais do que em IA.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Deloitte / Febraban",
+     "url": "https://www.deloitte.com/br/pt/about/press-room/pesquisa-febraban-2026-volume-2.html"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "mercado_br",
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Rumor do RSA: Aaronson diz que o avanço é teórico",
+   "o_que": "Boatos de fatoração rápida em OpenAI ou Anthropic; nenhum número fatorado, paper ou código.",
+   "relevancia": "alta",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Aaronson, 25/11",
+     "url": "https://scottaaronson.blog/?p=10379"
+    },
+    {
+     "nome": "The Defiant",
+     "url": "https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "ciber",
+    "cripto"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Comissão Europeia propõe Lei Quântica",
+   "o_que": "Transição coordenada para criptografia pós-quântica, ainda sem prazos.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Comissão Europeia",
+     "url": "https://commission.europa.eu/news-and-media/news/europes-quantum-leap-strengthening-industrial-capacity-and-security-new-quantum-technologies-2026-11-25_en"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "regulacao",
+    "politica"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Ethereum Foundation: IA ameaça a criptografia antes do computador quântico",
+   "o_que": "Texto \"PQAI #0\" pede migração acelerada.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Ethereum Foundation",
+     "url": "https://blog.ethereum.org/en/2026/11/23/pqai-0"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "cripto",
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "CrowdStrike compra a Zscaler por US$ 43,9 bi",
+   "o_que": "Negócio em ações, prêmio de 34%; fechamento previsto para cerca de novembro de 2027.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Microsoft detalha o ARTEX, agente de invasão usado por governos",
+   "o_que": "Grupos ligados à China e à Coreia do Norte automatizam invasões com o agente.",
+   "relevancia": "alta",
+   "checagem": "exagerado",
+   "fontes": [
+    {
+     "nome": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "A técnica não é nova; a velocidade é.",
+   "conexoes": [
+    "politica",
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "1Password e Pluxee sofrem invasões",
+   "o_que": "1Password teve acesso pela conta GitHub de um funcionário; Pluxee cancelou cartões virtuais após acesso a CPF e número de cartão.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "1Password",
+     "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    },
+    {
+     "nome": "g1",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/pluxee-cartoes-virtuais.ghtml"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "financas"
+   ]
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Anthropic e OpenAI publicam provas de que VP é diferente de VNP",
+   "o_que": "Versão algébrica de P vs NP, verificada em Lean; Lance Fortnow chamou de resultado mais importante do ano na área.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Lance Fortnow",
+     "url": "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Sem revisão por pares; não prova P ≠ NP. Item sobre a Anthropic.",
+   "conexoes": [
+    "pesquisa"
+   ]
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Google prova a conjectura de Hadwiger em 3D",
+   "o_que": "Oito \"lanternas\" bastam para iluminar qualquer sólido convexo, problema aberto desde 1957.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "arXiv",
+     "url": "https://arxiv.org/pdf/2611.32334"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Prova de Riemann encolhe 99% e passa em novos verificadores",
+   "o_que": "Cerca de 76 mil linhas de Lean; ainda sem versão legível.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "pesquisa",
+   "titulo": "Agentes ainda falham em um terço das tarefas comuns",
+   "o_que": "No ShellBench, os melhores agentes erraram mais de um terço e quebraram regras em 15,7% das tentativas.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Warigo Nganga",
+     "url": "https://warigonganga.substack.com/p/ai-this-week-nov-27-2026"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "Google abre Gmail, Drive e Agenda a agentes de IA",
+   "o_que": "Servidores MCP do Workspace permitem que agentes autorizados leiam e ajam em e-mails, arquivos e agenda.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Warigo Nganga",
+     "url": "https://warigonganga.substack.com/p/ai-this-week-nov-27-2026"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Nvidia reconduz Jensen Huang a CEO",
+   "o_que": "Volta 11 dias após a renúncia; investigação do conselho continua.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Ação da Anthropic cai abaixo do IPO e volta",
+   "o_que": "Mínima de US$ 76 em 24/11 e fechamento a US$ 91,88 na primeira semana completa.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/"
+    }
+   ],
+   "via_x": false,
+   "nota_checagem": "Item sobre a Anthropic.",
+   "conexoes": [
+    "modelos"
+   ]
+  }
+ ],
+ "implicacoes": [
+  "Cessão para FIDC: retenção de risco e prazo mínimo encarecem o modelo de originar e vender tudo; relatório granular de lastro passa a valer capital para o banco cotista.",
+  "Rumor do RSA: use-o para priorizar o inventário de criptografia, não para reagir.",
+  "Tese de cibersegurança: consolidação e ataques mais rápidos reforçam a demanda."
+ ],
+ "acompanhar": [
+  "18/12: fim da consulta da ANBIMA",
+  "01/07/2027: vigência das normas do pacote",
+  "01/11/2027: Resolução Conjunta 22 para novas cessões"
+ ],
+ "glossario": [
+  {
+   "termo": "Retenção de risco",
+   "definicao": "Parte da perda da carteira que o cedente precisa manter depois de vender o crédito"
+  },
+  {
+   "termo": "VP e VNP",
+   "definicao": "Classes de problemas algébricos; separá-las é a versão algébrica de P vs NP"
+  }
+ ]
+}
