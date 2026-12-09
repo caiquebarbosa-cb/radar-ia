@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08",
+ "atualizado_em": "2026-12-09",
  "hipoteses": [
   {
    "id": "cripto-ia",
@@ -255,6 +255,34 @@
       }
      ],
      "edicao": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "pwc-nvidia",
+   "pergunta": "A PwC vai deixar de auditar a Nvidia?",
+   "categoria": "negocios",
+   "conexoes": [],
+   "status": "em_aberto",
+   "situacao": "Fonte única; nem a PwC nem a Nvidia comentaram.",
+   "aberta_em": "2026-12-09",
+   "historico": [
+    {
+     "data": "2026-12-09",
+     "checagem": "nao_confirmado",
+     "titulo": "PwC estaria pensando em deixar a auditoria da Nvidia",
+     "texto": "Uma casa de pesquisa citada pela Crypto Briefing diz que a PwC, auditora da Nvidia desde 2004, avalia renunciar. Nem a PwC nem a Nvidia comentaram. O pano de fundo é real: em 03/12 a Nvidia disse que as avaliações anteriores dos controles internos não valem mais e atrasou o balanço trimestral, com prazo até 09/12. Fonte única e sem confirmação das partes; os fatos de contexto estão no documento entregue à SEC.",
+     "fontes": [
+      {
+       "nome": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/pwc-reportedly-weighs-resigning-nvidia-auditor/"
+      },
+      {
+       "nome": "Nvidia na SEC (NT 10-Q)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+     ],
+     "edicao": "2026-12-14"
     }
    ]
   }

@@ -1,10 +1,10 @@
 {
  "id": "2026-12-14",
- "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 08/12)",
+ "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 09/12)",
  "periodo": {
   "inicio": "2026-12-07",
   "fim": "2026-12-13",
-  "atualizado_ate": "2026-12-08"
+  "atualizado_ate": "2026-12-09"
  },
  "publicado_em": "2026-12-08",
  "destaques": [
@@ -639,6 +639,127 @@
     "modelos"
    ],
    "hipotese": "poincare-4d"
+  },
+  {
+   "categoria": "juros",
+   "conexoes": [
+    "politica"
+   ],
+   "titulo": "Trump escreveu direto aos diretores do Fed pedindo juros menores",
+   "o_que": "No sábado (05/12), um e-mail enviado por uma assessora do presidente chegou aos membros do Conselho do Fed com a cobrança de cortes, segundo o New York Times, a CNBC e a AP. O Fed decide nesta quarta (09/12) e o mercado espera alta de 0,25 ponto.",
+   "por_que": "Pressão direta e privada sobre a diretoria do banco central americano, às vésperas de uma decisão em sentido contrário, é um teste de independência que mexe com prêmio de risco e dólar.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "AP via US News",
+     "url": "https://www.usnews.com/news/us/articles/2026-12-09/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates"
+    },
+    {
+     "nome": "Quartz",
+     "url": "https://qz.com/trump-emailed-fed-governors-cut-rates-meeting-120926"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "PwC estaria pensando em deixar a auditoria da Nvidia",
+   "o_que": "Uma casa de pesquisa citada pela Crypto Briefing diz que a PwC, auditora da Nvidia desde 2004, avalia renunciar. Nem a PwC nem a Nvidia comentaram. O pano de fundo é real: em 03/12 a Nvidia disse que as avaliações anteriores dos controles internos não valem mais e atrasou o balanço trimestral, com prazo até 09/12.",
+   "por_que": "Renúncia de auditor de uma empresa desse tamanho seria um evento de governança raro, com efeito sobre índices, fundos e o próprio ciclo de investimento em IA.",
+   "nota_checagem": "Fonte única e sem confirmação das partes; os fatos de contexto estão no documento entregue à SEC.",
+   "relevancia": "alta",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/pwc-reportedly-weighs-resigning-nvidia-auditor/"
+    },
+    {
+     "nome": "Nvidia na SEC (NT 10-Q)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+    }
+   ],
+   "via_x": true,
+   "hipotese": "pwc-nvidia"
+  },
+  {
+   "categoria": "ciencia",
+   "conexoes": [
+    "modelos"
+   ],
+   "titulo": "Claude acha candidato a planeta anão em cinco horas; o MIT achou o mesmo objeto",
+   "o_que": "Um doutorando da Universidade de Toronto pediu ao Claude Fable 5.2 que procurasse o \"Planeta 9\" em imagens públicas do telescópio TESS, da NASA. O modelo escreveu o próprio código e apontou um objeto além de Netuno, de 700 a 900 km. Uma equipe do MIT achou o mesmo objeto de forma independente e os dois juntaram os dados num artigo.",
+   "por_que": "É um caso concreto de IA fazendo trabalho científico de ponta a ponta, conferido por uma descoberta paralela.",
+   "nota_checagem": "O objeto é candidato: o status de planeta anão ainda não foi estabelecido.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Anthropic no X",
+     "url": "https://x.com/AnthropicAI/status/2130380798281068685"
+    },
+    {
+     "nome": "Runtime Wire",
+     "url": "https://runtimewire.com/article/claude-dwarf-planet-candidate-nolan-koblischke-mit"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "quantica",
+   "conexoes": [
+    "negocios"
+   ],
+   "titulo": "Google vende seu primeiro computador quântico instalado no cliente, para o MIT",
+   "o_que": "Pelo acordo plurianual, o Google monta, opera e mantém um sistema no novo laboratório de sistemas quânticos do MIT. A instalação começa em 2027 e o uso, em 2028. Valores não foram divulgados.",
+   "por_que": "Marca a passagem da computação quântica de protótipo de laboratório para produto vendido; não muda o prazo de risco para a criptografia atual.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+    },
+    {
+     "nome": "Reuters via KELO",
+     "url": "https://kelo.com/2026/12/09/google-to-install-quantum-computer-at-mit-in-first-on-premises-deployment/"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "regulacao",
+   "conexoes": [
+    "ciber"
+   ],
+   "titulo": "NIST publica a versão final do Privacy Framework 1.1",
+   "o_que": "Publicada em 08/12, a atualização alinha o guia de privacidade ao Cybersecurity Framework 2.0 e traz uma seção nova. A versão preliminar, de 2025, já tratava dos riscos de privacidade ligados à IA.",
+   "por_que": "É referência voluntária, mas muito usada por bancos e prestadores de serviço em políticas de dados e due diligence de fornecedores.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "NIST",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "Google DeepMind lança o Nano Banana 3, novo modelo de imagem",
+   "o_que": "O Google DeepMind anunciou em 08/12 seu modelo de imagem mais preciso, com foco em edições em várias etapas e consistência de personagens.",
+   "nota_checagem": "O lançamento é oficial; as comparações de qualidade são da própria empresa.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Google DeepMind no X",
+     "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+    }
+   ],
+   "via_x": true
   }
  ],
  "sinais_x": [
@@ -689,6 +810,38 @@
    "nivel": "C",
    "url": "https://x.com/PolymarketMoney",
    "checagem": "exagerado"
+  },
+  {
+   "titulo": "PwC deixaria a Nvidia",
+   "texto": "Post \"URGENTE\" de agregador. A origem é uma casa de pesquisa citada pela Crypto Briefing; as empresas não comentaram.",
+   "conta": "PolymarketMoney",
+   "nivel": "C",
+   "url": "https://x.com/PolymarketMoney/status/2130397502759457118",
+   "checagem": "nao_confirmado"
+  },
+  {
+   "titulo": "Burry vendido em Palo Alto e CrowdStrike",
+   "texto": "Em 08/12 ele disse que abriria a posição vendida em Palo Alto naquele dia; em CrowdStrike, ainda era só plano.",
+   "conta": "PolymarketMoney",
+   "nivel": "C",
+   "url": "https://x.com/PolymarketMoney/status/2130390204758229366",
+   "checagem": "exagerado"
+  },
+  {
+   "titulo": "Trump e o e-mail aos diretores do Fed",
+   "texto": "Agregador citando o New York Times; confirmado também por CNBC e AP.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/search?q=from%3APolymarket%20Federal%20Reserve",
+   "checagem": "confirmado"
+  },
+  {
+   "titulo": "Falha no .NET achada com modelos da OpenAI",
+   "texto": "A OpenAI diz que a Searchlight Cyber achou com o Codex uma falha grave no .NET Framework, já corrigida pela Microsoft. O boletim da Microsoft ainda não foi localizado.",
+   "conta": "OpenAI",
+   "nivel": "A",
+   "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "checagem": "nao_confirmado"
   }
  ],
  "implicacoes": [
