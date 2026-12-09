@@ -10,7 +10,7 @@
     "cripto"
    ],
    "status": "em_aberto",
-   "situacao": "As próprias empresas confirmaram as fraquezas; o alcance prático do ataque ainda não foi confirmado.",
+   "situacao": "As empresas confirmaram as fraquezas e a Anthropic passou a barrar esse uso do Claude; o alcance prático do ataque a curvas elípticas segue sem confirmação.",
    "aberta_em": "2026-11-30",
    "historico": [
     {
@@ -69,6 +69,19 @@
       {
        "nome": "The Block, resumindo o NYT",
        "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+      }
+     ],
+     "edicao": "2026-12-14"
+    },
+    {
+     "data": "2026-12-08",
+     "checagem": "confirmado",
+     "titulo": "Anthropic proíbe uso do Claude para atacar criptografia em uso",
+     "texto": "A política de uso passou a vetar métodos novos para quebrar criptografia amplamente usada e a resolução dos problemas matemáticos que a sustentam. Travas ativas em todos os modelos de ponta da empresa.",
+     "fontes": [
+      {
+       "nome": "Anthropic, changelog",
+       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
       }
      ],
      "edicao": "2026-12-14"

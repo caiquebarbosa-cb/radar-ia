@@ -9,16 +9,16 @@
  "publicado_em": "2026-12-08",
  "destaques": [
   {
-   "titulo": "A falha achada pela IA estaria nas curvas elípticas, sem computador quântico",
-   "texto": "Segundo o New York Times, a Anthropic achou a fraqueza em outubro e a OpenAI a reproduziu em novembro. Algumas fontes dizem que o ataque é prático; uma diz que só uma versão mais fraca do padrão seria afetada. Na véspera, a Ethereum Foundation declarou insegura a curva BN254, e desenvolvedores do Bitcoin publicaram o desenho da troca de assinaturas."
+   "titulo": "Criptografia: a falha estaria nas curvas elípticas, e a Anthropic fecha a porta",
+   "texto": "Segundo o New York Times, a Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque a curvas elípticas que dispensa computador quântico; o alcance segue sem confirmação. Em 08/12, a Anthropic proibiu o uso do Claude para atacar criptografia em uso, e ações de cibersegurança subiram até 11%."
   },
   {
-   "titulo": "Matemático da Anthropic diz ter provado a conjectura abc com o Claude",
-   "texto": "Levent Alpöge, o mesmo da prova de Riemann, anunciou no X uma lista de resultados centrais da teoria dos números. Por enquanto publicou só os enunciados em Lean, sem as provas."
+   "titulo": "Pacote fiscal sobe CSLL dos bancos e leva IOF a títulos isentos",
+   "texto": "O governo propõe limitar a alta real do gasto a 1,8% ao ano, elevar a CSLL dos bancos de 20% para 25% e cobrar IOF de LCI, LCA, CRI, CRA e debêntures incentivadas em aplicações novas. O mercado leu mais receita do que corte: dólar a R$ 5,72 e Ibovespa em queda em 08/12."
   },
   {
-   "titulo": "Mercado na defensiva antes de uma quarta-feira cheia",
-   "texto": "A Nvidia caiu 5,7% com o balanço atrasado e a Anthropic cerca de 8% depois de o CEO defender uma pausa global na IA. Em 09/12 saem as decisões do Fed e do Copom e vence o prazo do balanço da Nvidia. O Focus subiu a inflação esperada para 2027 pela oitava semana."
+   "titulo": "Mercado chega dividido à quarta-feira de Fed e Copom",
+   "texto": "A Nvidia caiu 5,7% em 07/12 com o balanço atrasado, cujo prazo vence em 09/12. Em 09/12 saem as decisões do Fed, com alta esperada, e do Copom, com a Selic em 13,75%. O Focus subiu a inflação esperada para 2027 pela oitava semana."
   }
  ],
  "itens": [
@@ -402,6 +402,156 @@
    "conexoes": [
     "juros"
    ]
+  },
+  {
+   "categoria": "politica",
+   "titulo": "Governo apresenta pacote fiscal de R$ 297,8 bilhões até 2030",
+   "o_que": "Anunciado em 07/12 pelos ministérios da Fazenda e do Planejamento: PEC que limita a alta real do gasto a 1,8% ao ano quando a dívida estiver subindo, corte de 30% nas emendas e projeto de lei que eleva a CSLL dos bancos de 20% para 25% e cria Cide sobre big techs. Em 08/12, o Ibovespa caiu 0,68% e o dólar subiu a R$ 5,72.",
+   "por_que": "O mercado esperava mais corte de gasto e recebeu mais receita. Bancos pagam a conta pela CSLL, e tudo ainda depende do Congresso.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
+    },
+    {
+     "nome": "SpaceMoney, fechamento de 08/12",
+     "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-dolar-pacote-fiscal"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "juros",
+    "mercado_br"
+   ]
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "IOF deve chegar a LCI, LCA, CRI, CRA e debêntures incentivadas",
+   "o_que": "Parte do pacote, um decreto vai cobrar IOF de títulos hoje isentos, num nível equivalente a 5% de imposto de renda, segundo o ministro da Fazenda. Vale só para aplicações novas, não para o estoque. O decreto ainda não saiu.",
+   "por_que": "Encarece a captação de bancos via LCI e LCA e mexe com a demanda por securitização imobiliária e do agro. Construtoras caíram até 6% em 08/12.",
+   "nota_checagem": "Anúncio confirmado pelos ministros; sem texto publicado, alíquota exata nem data de início.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "quantica",
+   "titulo": "Anthropic proíbe uso do Claude para atacar criptografia em uso",
+   "o_que": "A política de uso passou a vetar métodos novos para quebrar criptografia amplamente usada, inclusive a pós-quântica, e a resolução dos problemas matemáticos que a sustentam. As travas já valem para Opus 5.5, Fable 5.2 e Mythos 5.2 e para todos os clientes. Corrigir código de criptografia segue permitido.",
+   "por_que": "É a primeira restrição formal de um laboratório depois das descobertas. A própria empresa admite que pesquisa legítima em teoria dos números pode ser barrada por engano.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Anthropic, changelog",
+     "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+     "nome": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "ciber",
+    "modelos"
+   ],
+   "hipotese": "cripto-ia"
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Ações de cibersegurança disparam com o temor sobre a criptografia",
+   "o_que": "Em 08/12, SailPoint subiu 11,1% (também com balanço forte), Fortinet 9,6%, Okta 7,1% e CrowdStrike 4,8%; o ETF do setor ganhou 5,3% e o Nasdaq, 0,8%.",
+   "por_que": "O mercado já precifica gasto extra com identidade e migração de criptografia, antes de qualquer detalhe técnico do ataque.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "SBS / Yonhap",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883999"
+    },
+    {
+     "nome": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/08/why-okta-stock-rallied-on-tuesday/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "ciber",
+    "quantica"
+   ]
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "EUA acusam executivo chinês de desviar servidores com chips da Nvidia",
+   "o_que": "A Promotoria de Manhattan abriu nova acusação contra três réus, incluindo Shuwei Shao, por desviar à China servidores com GPUs da Nvidia via Megaspeed, empresa de nuvem de Singapura. O esquema anterior do caso somava cerca de US$ 2,5 bilhões.",
+   "por_que": "Pressiona a fiscalização de exportação de chips numa semana já ruim para a Nvidia.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Departamento de Justiça (SDNY)",
+     "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    },
+    {
+     "nome": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "negocios",
+    "politica"
+   ]
+  },
+  {
+   "categoria": "financas",
+   "titulo": "Lobby dos bancos americanos propõe regras para agentes de IA nas contas",
+   "o_que": "O Bank Policy Institute publicou sete princípios: bancos podem negar acesso, agentes precisam de credencial própria e canal autorizado, ações que movem dinheiro exigem aprovação explícita e o provedor de IA responde pelos danos. O JPMorgan negocia integrar pagamentos de agentes com empresas de IA, segundo a imprensa.",
+   "por_que": "Define quem paga quando o agente erra, tema que vai chegar ao Open Finance brasileiro.",
+   "nota_checagem": "Princípios conferidos no site do BPI; as conversas do JPMorgan não foram confirmadas pelo banco.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Bank Policy Institute",
+     "url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/"
+    },
+    {
+     "nome": "The Front Page",
+     "url": "https://frnt.com/story/99030/banks-set-security-standards-for-ai-agents-as-jpmorgan-pursues-controlled-payment-integrations"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "regulacao",
+    "ciber"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Tesla e SpaceX encerram conversas de fusão",
+   "o_que": "Em comunicado ao regulador em 07/12, a Tesla disse que os comitês não chegaram a acordo, com o preço como ponto central. A SpaceX, que absorveu a xAI em fevereiro, segue separada; a ação da Tesla abriu em queda de cerca de 9%.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    }
+   ],
+   "via_x": false
   }
  ],
  "sinais_x": [
@@ -463,6 +613,7 @@
  ],
  "acompanhar": [
   "09/12: decisões do Fed (16h) e do Copom (18h30) e prazo do balanço da Nvidia",
+  "Sem data: decreto do IOF sobre títulos incentivados e tramitação da PEC e do projeto de receitas do pacote fiscal",
   "15/12: ata do Copom",
   "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
   "21/12: entrada prevista da Anthropic no Nasdaq-100",
@@ -489,6 +640,18 @@
   {
    "termo": "Neuralês",
    "definicao": "Comunicação entre modelos de IA por representações internas, ilegível para humanos"
+  },
+  {
+   "termo": "CSLL",
+   "definicao": "Contribuição Social sobre o Lucro Líquido, tributo federal sobre o lucro das empresas, com alíquota maior para bancos"
+  },
+  {
+   "termo": "Títulos incentivados",
+   "definicao": "Papéis como LCI, LCA, CRI, CRA e debêntures incentivadas, isentos de imposto de renda para pessoa física"
+  },
+  {
+   "termo": "Criptoanálise",
+   "definicao": "Estudo de como quebrar sistemas de criptografia"
   }
  ]
 }
