@@ -125,8 +125,8 @@
    "conexoes": [
     "modelos"
    ],
-   "status": "em_aberto",
-   "situacao": "Manuscritos de um modelo não lançado; a formalização cobre só uma das rotas.",
+   "status": "confirmada",
+   "situacao": "Confirmada: a prova formal da existência de uma esfera exótica passou em verificadores independentes e foi aceita por especialista. A alegação de infinitas esferas e a rota por Khovanov ainda não foram conferidas.",
    "aberta_em": "2026-12-07",
    "historico": [
     {
@@ -145,6 +145,23 @@
       }
      ],
      "edicao": "2026-12-07"
+    },
+    {
+     "data": "2026-12-07",
+     "checagem": "confirmado",
+     "titulo": "Prova formal passa em checagens independentes",
+     "texto": "A prova em Lean de que existe uma esfera exótica em 4D foi aceita por três verificadores, entrou como conjectura derrubada no catálogo do Google DeepMind e foi aceita por Qiuyu Ren, de Stanford, que pesquisa o tema. A rota por Khovanov e as infinitas esferas seguem sem conferência.",
+     "fontes": [
+      {
+       "nome": "Blog de Qiuyu Ren (Stanford)",
+       "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+      },
+      {
+       "nome": "WinBuzzer",
+       "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
+      }
+     ],
+     "edicao": "2026-12-14"
     }
    ]
   },
@@ -182,9 +199,26 @@
     "modelos"
    ],
    "status": "em_aberto",
-   "situacao": "A empresa não nomeou os esquemas.",
+   "situacao": "Os alvos que a empresa já nomeou são candidatos antigos do NIST e esquemas acadêmicos, fora de uso; o M4 ainda não detalhou os seus.",
    "aberta_em": "2026-12-08",
    "historico": [
+    {
+     "data": "2026-11-20",
+     "checagem": "exagerado",
+     "titulo": "Alvos já nomeados pela MiniMax são candidatos antigos e esquemas acadêmicos",
+     "texto": "Em pesquisa anterior, o modelo interno da empresa quebrou candidatos antigos do NIST, como ROLLO-I e LAC-128, e esquemas acadêmicos como COLM e ARADI, com código publicado. A própria MiniMax diz que nenhum padrão em uso é afetado; não houve reprodução independente.",
+     "fontes": [
+      {
+       "nome": "MiniMax",
+       "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
+      },
+      {
+       "nome": "FourWeekMBA",
+       "url": "https://fourweekmba.com/ai-minimax-says-its-ai-broke-4-old-nist-crypto-candidates/"
+      }
+     ],
+     "edicao": "2026-12-14"
+    },
     {
      "data": "2026-12-08",
      "checagem": "nao_confirmado",

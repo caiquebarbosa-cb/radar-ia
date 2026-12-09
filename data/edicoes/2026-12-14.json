@@ -14,7 +14,7 @@
   },
   {
    "titulo": "Pacote fiscal sobe CSLL dos bancos e leva IOF a títulos isentos",
-   "texto": "O governo propõe limitar a alta real do gasto a 1,8% ao ano, elevar a CSLL dos bancos de 20% para 25% e cobrar IOF de LCI, LCA, CRI, CRA e debêntures incentivadas em aplicações novas. O mercado leu mais receita do que corte: dólar a R$ 5,72 e Ibovespa em queda em 08/12."
+   "texto": "O governo propõe limitar a alta real do gasto a 1,8% ao ano, elevar a CSLL dos bancos de 20% para 25% e cobrar IOF de LCI, LCA, CRI, CRA e debêntures incentivadas em aplicações novas. O mercado leu mais receita do que corte: dólar a R$ 5,72 e Ibovespa em queda em 08/12. No mesmo dia, a Câmara aprovou a urgência do projeto, que pode ser votado em 09/12."
   },
   {
    "titulo": "Mercado chega dividido à quarta-feira de Fed e Copom",
@@ -552,6 +552,93 @@
     }
    ],
    "via_x": false
+  },
+  {
+   "categoria": "politica",
+   "titulo": "Câmara aprova urgência do projeto que sobe a CSLL dos bancos",
+   "o_que": "Em 08/12, a Câmara aprovou a urgência do PL 6155/2026, que eleva a CSLL dos bancos de 20% para 25%, cria tributo sobre big techs e inclui a renda rural na tributação de altas rendas. O texto vai direto ao plenário, sem passar por comissões, e Hugo Motta quer votar o mérito em 09/12. Relatores: Claudio Cajado (PP-BA) no projeto e Mauro Benevides Filho (União-CE) na PEC do limite de gastos, que começa pelo Senado.",
+   "por_que": "O governo quer as medidas valendo no Orçamento de 2027, que precisa passar antes do recesso. O prazo curto deixa pouco espaço para o setor bancário negociar mudanças.",
+   "nota_checagem": "As fontes consultadas não trazem o placar da urgência.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/brasilia/camara-aprova-urgencia-de-projeto-sobre-pacote-fiscal/"
+    },
+    {
+     "nome": "ac24horas",
+     "url": "https://ac24horas.com/2026/12/08/camara-acelera-tramitacao-do-novo-ajuste-fiscal-analise-deve-ser-amanha/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "mercado_br"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Exportações da China sobem 30% em novembro, puxadas por chips",
+   "o_que": "Dados da alfândega chinesa de 08/12: exportações 30,2% acima de um ano antes e importações 41,8%, a maior alta desde maio de 2021. O superávit comercial em 11 meses chegou a US$ 1,16 trilhão, a caminho de novo recorde. Exportações de semicondutores subiram 112% em valor no ano, mas só 3,1% em volume.",
+   "por_que": "A diferença entre valor e volume mostra o preço dos chips de memória subindo com a demanda por IA. A trégua comercial entre EUA e China vence em 10/01.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Reuters, via Investing.com",
+     "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368"
+    },
+    {
+     "nome": "AP, via US News",
+     "url": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "politica"
+   ]
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Cinco estados americanos pedem para adiar a entrada da Anthropic nos índices",
+   "o_que": "Autoridades financeiras de Massachusetts, Novo México, Maryland, Illinois e Washington pediram à Nasdaq e à FTSE Russell que pausem a inclusão acelerada da Anthropic. Citam a volatilidade da SpaceX depois do IPO, a governança concentrada nos fundadores e os grandes compromissos de computação. A FTSE Russell prevê a inclusão após o fechamento de 11/12 e a Nasdaq, antes da abertura de 21/12; as empresas não comentaram.",
+   "por_que": "Entrada rápida obriga fundos passivos a comprar uma ação ainda volátil. Abre a discussão sobre o prazo de maturação de IPOs gigantes antes de entrarem nos índices.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Reuters, via BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/business/2026/12/08/five-us-state-leaders-want-to-delay-anthropics-index-entry-citing-spacex-volatility-reuters-exclusive/"
+    },
+    {
+     "nome": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Prova da OpenAI contra Poincaré em 4D passa em checagens independentes",
+   "o_que": "A prova formal em Lean de que existe ao menos uma esfera exótica em 4 dimensões foi aceita por três verificadores diferentes, e o Google DeepMind passou a listar a conjectura como derrubada no seu catálogo. Qiuyu Ren, de Stanford, que pesquisa o tema, disse estar convencido de que a refutação existe. A segunda rota, por homologia de Khovanov, e a alegação de infinitas esferas exóticas seguem sem conferência.",
+   "por_que": "Prova formal conferida por terceiros e aceita por especialista da área é o que separa resultado de anúncio. Falta a revisão por pares dos artigos.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Blog de Qiuyu Ren (Stanford)",
+     "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+    },
+    {
+     "nome": "WinBuzzer",
+     "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
+    }
+   ],
+   "via_x": false,
+   "conexoes": [
+    "modelos"
+   ],
+   "hipotese": "poincare-4d"
   }
  ],
  "sinais_x": [
@@ -613,10 +700,13 @@
  ],
  "acompanhar": [
   "09/12: decisões do Fed (16h) e do Copom (18h30) e prazo do balanço da Nvidia",
-  "Sem data: decreto do IOF sobre títulos incentivados e tramitação da PEC e do projeto de receitas do pacote fiscal",
+  "09/12: votação prevista na Câmara do projeto que sobe a CSLL dos bancos; PEC do limite de gastos começa pelo Senado",
+  "11/12, após o fechamento: entrada prevista da Anthropic nos índices Russell",
   "15/12: ata do Copom",
   "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
   "21/12: entrada prevista da Anthropic no Nasdaq-100",
+  "10/01: fim da trégua comercial entre EUA e China",
+  "Sem data: decreto do IOF sobre títulos incentivados",
   "Fim de janeiro: rascunhos da troca de criptografia do Bitcoin",
   "2028: início da migração pós-quântica da ICP-Brasil"
  ],
@@ -652,6 +742,14 @@
   {
    "termo": "Criptoanálise",
    "definicao": "Estudo de como quebrar sistemas de criptografia"
+  },
+  {
+   "termo": "Esfera exótica",
+   "definicao": "Espaço com a forma de uma esfera do ponto de vista topológico, mas com estrutura lisa diferente da esfera comum"
+  },
+  {
+   "termo": "Regime de urgência",
+   "definicao": "Rito da Câmara que leva um projeto direto ao plenário, sem passar pelas comissões"
   }
  ]
 }
