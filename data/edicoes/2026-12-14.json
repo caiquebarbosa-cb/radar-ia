@@ -13,12 +13,12 @@
    "texto": "Segundo o New York Times, a Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque a curvas elípticas que dispensa computador quântico; o alcance segue sem confirmação. Em 08/12, a Anthropic proibiu o uso do Claude para atacar criptografia em uso, e ações de cibersegurança subiram até 11%."
   },
   {
-   "titulo": "Pacote fiscal sobe CSLL dos bancos e leva IOF a títulos isentos",
-   "texto": "O governo propõe limitar a alta real do gasto a 1,8% ao ano, elevar a CSLL dos bancos de 20% para 25% e cobrar IOF de LCI, LCA, CRI, CRA e debêntures incentivadas em aplicações novas. O mercado leu mais receita do que corte: dólar a R$ 5,72 e Ibovespa em queda em 08/12. No mesmo dia, a Câmara aprovou a urgência do projeto, que pode ser votado em 09/12."
+   "titulo": "Câmara aprova pacote que sobe CSLL dos bancos e taxa LCI e LCA novas",
+   "texto": "Em 09/12, a Câmara aprovou por 361 a 122 o texto-base do PL 6155/2026: CSLL dos bancos de 20% para 25% e, no lugar do IOF anunciado, imposto de renda de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027, com o estoque isento. Faltam os destaques e o Senado."
   },
   {
-   "titulo": "Mercado chega dividido à quarta-feira de Fed e Copom",
-   "texto": "A Nvidia caiu 5,7% em 07/12 com o balanço atrasado, cujo prazo vence em 09/12. Em 09/12 saem as decisões do Fed, com alta esperada, e do Copom, com a Selic em 13,75%. O Focus subiu a inflação esperada para 2027 pela oitava semana."
+   "titulo": "Fed sobe, Copom segura e Nvidia entrega o balanço",
+   "texto": "O Fed subiu os juros para 4% a 4,25%, por unanimidade, e projeta mais altas em 2027. O Copom manteve a Selic em 13,75% e elevou a inflação projetada para 2028 a 3,6%. A Nvidia entregou o 10-Q no último dia do prazo, com duas fraquezas de controle, sem erro nos números e com investigações federais em curso."
   }
  ],
  "itens": [
@@ -760,6 +760,160 @@
     }
    ],
    "via_x": true
+  },
+  {
+   "categoria": "juros",
+   "titulo": "Fed sobe os juros para 4% a 4,25% e sinaliza mais altas em 2027",
+   "o_que": "Em 09/12, o Fed elevou os juros em 0,25 ponto, por 12 votos a 0, a segunda alta do ano. A mediana das projeções aponta 4,6% no fim de 2027, o que implica duas ou três altas, e a inflação de núcleo esperada para 2027 subiu de 2,3% para 2,7%. O presidente do Fed, Kevin Warsh, disse não ter recebido o e-mail de Trump pedindo cortes; Trump criticou a alta.",
+   "por_que": "O ciclo americano é de aperto, não de alívio: juro mais alto lá por mais tempo limita o espaço para o real e para cortes da Selic. O título de 10 anos dos EUA ficou perto de 5%.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Federal Reserve, comunicado",
+     "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+    },
+    {
+     "nome": "Yahoo Finance, cobertura ao vivo",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "juros",
+   "titulo": "Copom mantém a Selic em 13,75% e sobe a inflação projetada para 2028",
+   "o_que": "Na última reunião do ano, em 09/12, o Copom manteve a Selic por unanimidade. A projeção de IPCA para o 2º trimestre de 2028, o horizonte relevante, subiu de 3,5% para 3,6%; para 2026 e 2027, o BC projeta 5,5% e 5,1%. O comunicado vê riscos de inflação com assimetria para cima e não indica quando os cortes voltam.",
+   "por_que": "Com a Selic parada em 13,75%, o CDI segue alto como piso para custo de captação, cota sênior de FIDC e renda fixa em 2027. A ata sai em 15/12.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público, comunicado do BC",
+     "url": "https://atlaspublico.com.br/bcb/noticias/copom-mantem-selic-em-13-75pct-ao-ano-por-unanimidade-e-ve-109500"
+    },
+    {
+     "nome": "Suno",
+     "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "politica",
+   "conexoes": [
+    "mercado_br"
+   ],
+   "titulo": "Câmara aprova o texto-base que sobe a CSLL dos bancos e cobra IR de 5% em LCI e LCA",
+   "o_que": "Na noite de 09/12, a Câmara aprovou o texto-base do PL 6155/2026 por 361 a 122. A CSLL dos bancos vai de 20% para 25%. No lugar do IOF anunciado, o relator Cláudio Cajado pôs imposto de renda de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas depois da lei, a partir de 2027; o estoque segue isento. O texto mantém a Cide-Digital de 5% sobre big techs e tirou a renda rural da tributação de altas rendas. Faltam os destaques, e depois o projeto vai ao Senado.",
+   "por_que": "Muda a conta de quem distribui e estrutura títulos isentos: o papel novo perde parte da vantagem sobre CDB e fundos, e o estoque antigo ganha valor relativo. Os bancos podem converter créditos de perdas com inadimplência em crédito tributário, com limites anuais.",
+   "nota_checagem": "O texto ainda pode mudar nos destaques e no Senado; não é lei.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-de-lula-que-eleva-impostos-sobre-bancos-titulos-do-agro-e-big-techs/"
+    },
+    {
+     "nome": "Bahia Notícias",
+     "url": "https://www.bahianoticias.com.br/noticia/324491-camara-aprova-relatorio-de-cajado-ao-projeto-de-ajuste-fiscal-do-governo-que-taxa-as-big-techs"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "negocios",
+   "titulo": "Nvidia entrega o balanço no prazo, com duas fraquezas materiais e investigações em curso",
+   "o_que": "A Nvidia protocolou o 10-Q na SEC em 09/12, último dia do prazo. O documento descreve duas fraquezas materiais de controle, ligadas a relações não informadas da alta direção e a denúncias internas não escaladas, mas diz que não houve erro nos números já publicados. Também informa investigações da SEC, do Departamento de Justiça e do Departamento de Comércio, ligadas à Megaspeed e a controles de exportação. A ação subiu cerca de 3% depois do fechamento.",
+   "por_que": "Afasta o pior cenário de curto prazo, a perda do prazo com reapresentação de resultados. O risco de governança e de multa segue aberto na maior empresa ligada à IA, com peso grande nos índices.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Nvidia, 10-Q na SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+    },
+    {
+     "nome": "ABC News",
+     "url": "https://abcnews.com/Business/nvidia-delayed-release-latest-quarterly-report/story?id=138751083"
+    }
+   ],
+   "via_x": false,
+   "hipotese": "pwc-nvidia"
+  },
+  {
+   "categoria": "cripto",
+   "titulo": "EUA abrem duas portas para cripto: custódia em corretoras e 401(k)",
+   "o_que": "Em 08/12, a SEC propôs regras para corretoras custodiarem cripto, stablecoins de pagamento e valores mobiliários tokenizados, com descontos de capital próprios; o prazo de comentários é de 60 dias após a publicação oficial. No mesmo dia, o Departamento do Trabalho finalizou regra que dá proteção legal a gestores de planos de aposentadoria que incluam ativos alternativos, como cripto, seguindo seis critérios. Em 09/12, o bitcoin passou de US$ 50 mil e voltou para baixo disso depois da alta do Fed.",
+   "por_que": "Aproxima cripto da infraestrutura tradicional de custódia e da poupança previdenciária americana. A regra do Trabalho não obriga ninguém a oferecer cripto.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "SEC, comunicado 2026-126",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+    },
+    {
+     "nome": "Departamento do Trabalho",
+     "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208"
+    },
+    {
+     "nome": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Einstein confirma acesso indevido e retirada de dados, no segundo incidente em dois meses",
+   "o_que": "Em nota de 09/12, o Hospital Israelita Albert Einstein confirmou que criminosos acessaram e retiraram dados de parte de sua base, após mensagem de extorsão recebida em 02/12. Há dados cadastrais, documentos, informações de saúde de atendimentos e dados de processos seletivos e cursos. O hospital diz não ter achado acesso ao prontuário eletrônico e avisou a ANPD e a Polícia Federal.",
+   "por_que": "Dado de saúde é dado sensível pela LGPD, e é o segundo incidente confirmado no hospital desde outubro. O uso de IA no ataque, alegado antes, não aparece na nota.",
+   "nota_checagem": "Os números do grupo criminoso, como 164 GB e US$ 12 milhões de resgate, não foram confirmados.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico"
+    }
+   ],
+   "via_x": false,
+   "hipotese": "einstein-ia"
+  },
+  {
+   "categoria": "ciber",
+   "titulo": "Ataque de negação de serviço derruba o internet banking do NAB, na Austrália",
+   "o_que": "Em 09/12, o National Australia Bank ficou horas com site e aplicativo fora do ar por um ataque de negação de serviço (DDoS). O banco diz que não houve roubo de dados. Segundo a ABC australiana, outros dois grandes bancos do país barraram ataques parecidos no mesmo dia, sem interrupção.",
+   "por_que": "Mostra que o risco operacional dos bancos não é só vazamento: tirar o canal digital do ar já causa dano. Teste útil para planos de continuidade de quem depende de banco digital para liquidar.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "ABC (Austrália)",
+     "url": "https://abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "juros",
+   "conexoes": [
+    "negocios"
+   ],
+   "titulo": "Preços ao produtor na China sobem 5,3% em novembro",
+   "o_que": "Dados oficiais de 09/12: o índice de preços ao produtor subiu 5,3% em 12 meses, pouco abaixo de outubro, o ritmo mais forte desde 2022. No mês, caiu 0,3% com petróleo e metais mais baratos. A inflação ao consumidor ficou em 0,6%.",
+   "por_que": "A China deixou de exportar deflação: insumos industriais mais caros chegam a preços globais num momento em que Fed e BC brasileiro já brigam com inflação alta.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Xinhua",
+     "url": "https://english.news.cn/20261209/5f2005baab704ef9b0da0dd79aa32d49/c.html"
+    }
+   ],
+   "via_x": false
   }
  ],
  "sinais_x": [
@@ -852,14 +1006,15 @@
   "Matemática por IA: trate como resultado só quando houver prova pública e revisão de especialistas."
  ],
  "acompanhar": [
-  "09/12: decisões do Fed (16h) e do Copom (18h30) e prazo do balanço da Nvidia",
-  "09/12: votação prevista na Câmara do projeto que sobe a CSLL dos bancos; PEC do limite de gastos começa pelo Senado",
+  "Câmara: votação dos destaques do PL 6155/2026; depois, o Senado",
+  "11/12: meta dos relatores para concluir a votação do pacote fiscal",
   "11/12, após o fechamento: entrada prevista da Anthropic nos índices Russell",
   "15/12: ata do Copom",
   "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
   "21/12: entrada prevista da Anthropic no Nasdaq-100",
   "10/01: fim da trégua comercial entre EUA e China",
-  "Sem data: decreto do IOF sobre títulos incentivados",
+  "Sem data: se o decreto do IOF sobre títulos incentivados ainda sai, depois que a Câmara aprovou IR de 5% para os mesmos títulos",
+  "Sem data: prazo de comentários da proposta da SEC sobre custódia de cripto, de 60 dias após a publicação oficial",
   "Fim de janeiro: rascunhos da troca de criptografia do Bitcoin",
   "2028: início da migração pós-quântica da ICP-Brasil"
  ],
@@ -903,6 +1058,30 @@
   {
    "termo": "Regime de urgência",
    "definicao": "Rito da Câmara que leva um projeto direto ao plenário, sem passar pelas comissões"
+  },
+  {
+   "termo": "Fraqueza material",
+   "definicao": "Falha grave nos controles internos de uma empresa, que cria chance razoável de erro relevante nas demonstrações financeiras"
+  },
+  {
+   "termo": "10-Q",
+   "definicao": "Relatório trimestral que as empresas abertas entregam à SEC, o regulador do mercado americano"
+  },
+  {
+   "termo": "Gráfico de pontos",
+   "definicao": "Projeções de cada dirigente do Fed para os juros nos próximos anos; a mediana indica o caminho esperado"
+  },
+  {
+   "termo": "Horizonte relevante",
+   "definicao": "Prazo, hoje em torno de 18 meses, em que o Copom mira trazer a inflação para a meta"
+  },
+  {
+   "termo": "DDoS",
+   "definicao": "Ataque de negação de serviço: tráfego em massa para derrubar um site ou aplicativo, sem necessariamente roubar dados"
+  },
+  {
+   "termo": "Cide-Digital",
+   "definicao": "Contribuição proposta de 5% sobre a receita bruta de grandes plataformas digitais no Brasil"
   }
  ]
 }

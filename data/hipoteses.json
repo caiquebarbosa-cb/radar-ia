@@ -173,9 +173,26 @@
     "modelos"
    ],
    "status": "em_aberto",
-   "situacao": "Prova aceita por verificadores automáticos, ainda sem revisão humana.",
+   "situacao": "Prova aceita por verificadores automáticos e lida com simpatia por Terence Tao, que não conferiu o passo central; falta revisão por pares.",
    "aberta_em": "2026-12-07",
    "historico": [
+    {
+     "data": "2026-12-06",
+     "checagem": "nao_confirmado",
+     "titulo": "Terence Tao lê a prova em vídeo e diz que pode aceitá-la, com ressalvas",
+     "texto": "Numa leitura de pouco mais de uma hora, Tao disse aceitar que existe um contraexemplo e chamou a construção de bastante elementar, mas avisou que não conferiu o passo central nem o código em Lean. Não é revisão por pares.",
+     "fontes": [
+      {
+       "nome": "Transcrição da leitura",
+       "url": "https://sozai.app/transcript/negative-answer-invariant-subspace-problem/"
+      },
+      {
+       "nome": "NeoTeo",
+       "url": "https://www.neoteo.com/en/claude-invariant-subspace-proof-terence-taos-reported-reading-is-not-peer-review"
+      }
+     ],
+     "edicao": "2026-12-14"
+    },
     {
      "data": "2026-12-07",
      "checagem": "nao_confirmado",
@@ -240,7 +257,7 @@
    "categoria": "ciber",
    "conexoes": [],
    "status": "em_aberto",
-   "situacao": "Vazamento e uso de IA ainda não confirmados.",
+   "situacao": "O vazamento foi confirmado pelo hospital; o uso de IA no ataque segue sem confirmação.",
    "aberta_em": "2026-12-07",
    "historico": [
     {
@@ -255,6 +272,19 @@
       }
      ],
      "edicao": "2026-12-07"
+    },
+    {
+     "data": "2026-12-09",
+     "checagem": "confirmado",
+     "titulo": "Einstein confirma acesso indevido e retirada de dados",
+     "texto": "O hospital confirmou que criminosos acessaram e retiraram dados de parte de sua base, incluindo dados cadastrais e de saúde, após extorsão recebida em 02/12. A nota não menciona IA, e os números do grupo criminoso não foram confirmados.",
+     "fontes": [
+      {
+       "nome": "SBT News",
+       "url": "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico"
+      }
+     ],
+     "edicao": "2026-12-14"
     }
    ]
   },
@@ -264,7 +294,7 @@
    "categoria": "negocios",
    "conexoes": [],
    "status": "em_aberto",
-   "situacao": "Fonte única; nem a PwC nem a Nvidia comentaram.",
+   "situacao": "A PwC segue como auditora até agora, mas a própria Nvidia diz que o parecer dela sobre os controles de 2026 não vale mais; a renúncia continua sem confirmação.",
    "aberta_em": "2026-12-09",
    "historico": [
     {
@@ -280,6 +310,19 @@
       {
        "nome": "Nvidia na SEC (NT 10-Q)",
        "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+     ],
+     "edicao": "2026-12-14"
+    },
+    {
+     "data": "2026-12-09",
+     "checagem": "confirmado",
+     "titulo": "Nvidia entrega o 10-Q; parecer da PwC sobre controles perde validade",
+     "texto": "No balanço entregue em 09/12, a Nvidia diz que o parecer da PwC sobre a eficácia dos controles internos do ano fiscal de 2026 não deve mais ser considerado. O documento não fala em troca de auditor, e nenhuma renúncia da PwC foi comunicada até a noite de 09/12.",
+     "fontes": [
+      {
+       "nome": "Nvidia, 10-Q na SEC",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
       }
      ],
      "edicao": "2026-12-14"
