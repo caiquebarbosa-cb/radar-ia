@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
  "hipoteses": [
   {
    "id": "cripto-ia",
@@ -10,7 +10,7 @@
     "cripto"
    ],
    "status": "em_aberto",
-   "situacao": "As empresas confirmaram as fraquezas e a Anthropic passou a barrar esse uso do Claude; o alcance prático do ataque a curvas elípticas segue sem confirmação.",
+   "situacao": "As empresas confirmaram as fraquezas e a Anthropic passou a barrar esse uso do Claude; o alcance prático segue sem confirmação, e a única estimativa de custo, de segunda mão, aponta para um ataque ao alcance de Estados, não de criminosos comuns.",
    "aberta_em": "2026-11-30",
    "historico": [
     {
@@ -82,6 +82,19 @@
       {
        "nome": "Anthropic, changelog",
        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      }
+     ],
+     "edicao": "2026-12-14"
+    },
+    {
+     "data": "2026-12-10",
+     "checagem": "nao_confirmado",
+     "titulo": "Custo do ataque estimado em centenas de milhões a bilhões de dólares",
+     "texto": "Segundo relato do New York Times, pesquisadores estimaram esse custo para executar o ataque em computadores comuns: fora do alcance de criminosos comuns, ao alcance de Estados. As empresas não confirmaram, e a curva afetada segue sem nome.",
+     "fontes": [
+      {
+       "nome": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/anthropic-ai-encryption-attack-cost-billions"
       }
      ],
      "edicao": "2026-12-14"
@@ -216,7 +229,7 @@
     "modelos"
    ],
    "status": "em_aberto",
-   "situacao": "Os alvos que a empresa já nomeou são candidatos antigos do NIST e esquemas acadêmicos, fora de uso; o M4 ainda não detalhou os seus.",
+   "situacao": "Os alvos que a empresa já nomeou são candidatos antigos do NIST e esquemas acadêmicos, fora de uso; o M4 não detalhou os seus, e a MiniMax adiou os pesos abertos e restringiu a criptoanálise a pesquisadores qualificados.",
    "aberta_em": "2026-12-08",
    "historico": [
     {
@@ -232,6 +245,23 @@
       {
        "nome": "FourWeekMBA",
        "url": "https://fourweekmba.com/ai-minimax-says-its-ai-broke-4-old-nist-crypto-candidates/"
+      }
+     ],
+     "edicao": "2026-12-14"
+    },
+    {
+     "data": "2026-12-07",
+     "checagem": "confirmado",
+     "titulo": "MiniMax adia os pesos abertos do M4",
+     "texto": "O chefe de segurança da empresa disse ao South China Morning Post que a liberação do modelo foi adiada e que a criptoanálise avançada fica restrita a pesquisadores e instituições qualificados. Os esquemas quebrados pelo M4 seguem sem nome.",
+     "fontes": [
+      {
+       "nome": "South China Morning Post",
+       "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+      },
+      {
+       "nome": "Hardware Busters",
+       "url": "https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move/"
       }
      ],
      "edicao": "2026-12-14"

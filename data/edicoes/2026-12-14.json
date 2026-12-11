@@ -1,10 +1,10 @@
 {
  "id": "2026-12-14",
- "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 09/12)",
+ "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 10/12)",
  "periodo": {
   "inicio": "2026-12-07",
   "fim": "2026-12-13",
-  "atualizado_ate": "2026-12-09"
+  "atualizado_ate": "2026-12-10"
  },
  "publicado_em": "2026-12-08",
  "destaques": [
@@ -13,12 +13,12 @@
    "texto": "Segundo o New York Times, a Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque a curvas elípticas que dispensa computador quântico; o alcance segue sem confirmação. Em 08/12, a Anthropic proibiu o uso do Claude para atacar criptografia em uso, e ações de cibersegurança subiram até 11%."
   },
   {
-   "titulo": "Câmara aprova pacote que sobe CSLL dos bancos e taxa LCI e LCA novas",
-   "texto": "Em 09/12, a Câmara aprovou por 361 a 122 o texto-base do PL 6155/2026: CSLL dos bancos de 20% para 25% e, no lugar do IOF anunciado, imposto de renda de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027, com o estoque isento. Faltam os destaques e o Senado."
+   "titulo": "Pacote fiscal avança: PL vai ao Senado e PEC passa no Senado",
+   "texto": "A Câmara concluiu em 09/12 o PL 6155/2026: CSLL dos bancos de 20% para 25% e IR de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027, com o estoque isento; o texto está no Senado. Em 10/12, o Senado aprovou a PEC do ajuste, com trava de gastos e cortes em emendas, e a Câmara começou a votá-la. O dólar subiu a R$ 5,78."
   },
   {
-   "titulo": "Fed sobe, Copom segura e Nvidia entrega o balanço",
-   "texto": "O Fed subiu os juros para 4% a 4,25%, por unanimidade, e projeta mais altas em 2027. O Copom manteve a Selic em 13,75% e elevou a inflação projetada para 2028 a 3,6%. A Nvidia entregou o 10-Q no último dia do prazo, com duas fraquezas de controle, sem erro nos números e com investigações federais em curso."
+   "titulo": "Fed sobe, Copom segura e Wall Street cai 3%",
+   "texto": "O Fed subiu os juros para 4% a 4,25% e projeta mais altas em 2027; o Copom manteve a Selic em 13,75%. Em 10/12, mesmo com inflação americana em queda no mês, as bolsas dos EUA caíram cerca de 3%, com a pausa de um data center de US$ 45 bilhões da Anthropic por falta de crédito e a Nvidia sob pressão no Congresso."
   }
  ],
  "itens": [
@@ -805,9 +805,9 @@
     "mercado_br"
    ],
    "titulo": "Câmara aprova o texto-base que sobe a CSLL dos bancos e cobra IR de 5% em LCI e LCA",
-   "o_que": "Na noite de 09/12, a Câmara aprovou o texto-base do PL 6155/2026 por 361 a 122. A CSLL dos bancos vai de 20% para 25%. No lugar do IOF anunciado, o relator Cláudio Cajado pôs imposto de renda de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas depois da lei, a partir de 2027; o estoque segue isento. O texto mantém a Cide-Digital de 5% sobre big techs e tirou a renda rural da tributação de altas rendas. Faltam os destaques, e depois o projeto vai ao Senado.",
+   "o_que": "Na noite de 09/12, a Câmara aprovou o texto-base do PL 6155/2026 por 361 a 122. A CSLL dos bancos vai de 20% para 25%. No lugar do IOF anunciado, o relator Cláudio Cajado pôs imposto de renda de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas depois da lei, a partir de 2027; o estoque segue isento. O texto mantém a Cide-Digital de 5% sobre big techs e tirou a renda rural da tributação de altas rendas. O único destaque aprovado barrou a liberação dos cigarros eletrônicos, e o projeto seguiu para o Senado.",
    "por_que": "Muda a conta de quem distribui e estrutura títulos isentos: o papel novo perde parte da vantagem sobre CDB e fundos, e o estoque antigo ganha valor relativo. Os bancos podem converter créditos de perdas com inadimplência em crédito tributário, com limites anuais.",
-   "nota_checagem": "O texto ainda pode mudar nos destaques e no Senado; não é lei.",
+   "nota_checagem": "O texto ainda pode mudar no Senado; não é lei.",
    "relevancia": "alta",
    "checagem": "confirmado",
    "fontes": [
@@ -914,6 +914,195 @@
     }
    ],
    "via_x": false
+  },
+  {
+   "categoria": "juros",
+   "conexoes": [
+    "negocios",
+    "cripto"
+   ],
+   "titulo": "Inflação americana recua no mês, mas Wall Street cai 3% com Fed e medo da dívida da IA",
+   "o_que": "O índice de preços ao consumidor dos EUA caiu 0,1% em novembro, puxado por energia (-4,6%); em 12 meses, ficou em 3,7%. O núcleo, sem alimentos e energia, subiu 0,2% no mês e 2,9% em 12 meses. Mesmo assim, em 10/12 o Dow caiu 3,1%, o S&P 500 2,9% e o Nasdaq 3,0%, com o VIX acima de 26. Pesaram a alta de juros do Fed na véspera, com sinal de mais altas em 2027, e a desconfiança sobre o financiamento de data centers. O bitcoin caiu cerca de 6%, para perto de US$ 47 mil, e o índice do dólar foi ao maior nível desde março de 2025.",
+   "por_que": "A inflação cheia segue longe da meta de 2% e o mercado passou a apostar em nova alta do Fed já em janeiro. Dólar forte e aversão a risco chegam ao Brasil pelo câmbio e pelos juros futuros.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "BLS, CPI de novembro",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+    },
+    {
+     "nome": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "negocios",
+   "conexoes": [
+    "regulacao"
+   ],
+   "titulo": "Nscale para obra de data center da Anthropic por falta de financiamento",
+   "o_que": "A britânica Nscale começou a desmobilizar a obra do campus Monarch, em West Virginia, até fechar o financiamento, que agora espera para o primeiro trimestre de 2027. Parte da capacidade inicial iria para a Anthropic, que disse que gastaria até US$ 45 bilhões para usar chips da Nvidia instalados ali. A Rowan Digital também suspendeu um projeto de 300 MW no Texas. No Senado americano, Josh Hawley propôs em 09/12 uma moratória de um ano para novos data centers de IA, com exceção para quem cumprir cinco condições, como bancar o próprio custo de energia e água.",
+   "por_que": "É o sinal mais concreto até agora de crédito apertando para a infraestrutura de IA: a própria Nvidia avisou que parceiros podem ter atraso para captar. CoreWeave e Nebius caíram, e o seguro contra calote da Oracle custa mais que o prêmio médio de títulos de alto risco.",
+   "nota_checagem": "A Anthropic não comentou a pausa. O projeto de Hawley ainda não tem coautores nem data de votação.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "nome": "Senador Josh Hawley",
+     "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "politica",
+   "conexoes": [
+    "mercado_br"
+   ],
+   "titulo": "Senado aprova a PEC do ajuste fiscal; Câmara começa a votar e o mercado reage mal",
+   "o_que": "Em 10/12, o Senado aprovou a PEC do ajuste fiscal por 68 a 7 e 66 a 8. O texto limita o crescimento das despesas a 1,8% ao ano quando a dívida sobe em relação ao PIB, corta 30% das despesas administrativas (fora saúde e educação) e do fundo eleitoral e 10% das emendas. A Câmara começou a votar à noite, com acordo para tirar a trava aos repasses a estados e municípios. O projeto de lei do pacote, com CSLL maior para bancos e IR de 5% em LCI e LCA novas, teve a votação concluída na Câmara na noite de 09/12 e foi ao Senado. O Ibovespa caiu 1,51%, a 165.566 pontos, e o dólar subiu 1,69%, a R$ 5,78.",
+   "por_que": "O governo estimava economia de R$ 78,4 bilhões em 2027, mas as mudanças do Senado reduzem esse número, ainda em recálculo. A reação do câmbio mostra que o mercado duvida do tamanho do ajuste.",
+   "nota_checagem": "O resultado da votação na Câmara não estava fechado no fim do dia.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Agência Brasil, PEC no Senado",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/senado-aprova-proposta-que-cria-mecanismos-para-cortes-de-gastos"
+    },
+    {
+     "nome": "Agência Brasil, projeto de lei",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo"
+    },
+    {
+     "nome": "Tribuna Online",
+     "url": "https://tribunaonline.com.br/economia/camara-inicia-votacao-da-pec-do-ajuste-e-excluira-trava-a-fundos-dos-estados-e-municipios/"
+    },
+    {
+     "nome": "BPMoney",
+     "url": "https://bpmoney.com.br/mercado/ibovespa-cai-151-dolar-sobe-169-quinta/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "regulacao",
+   "conexoes": [
+    "negocios"
+   ],
+   "titulo": "Huang depõe em sessão secreta e deputados falam em desastre de contrainteligência",
+   "o_que": "Jensen Huang, CEO da Nvidia, depôs a portas fechadas na comissão de inteligência da Câmara dos EUA em 10/12. Na saída, o democrata Jim Himes classificou o caso como uma catástrofe de contrainteligência e uma falha do governo em proteger tecnologia sensível. Em nota, Huang chamou sua relação com Alice Huang, ex-executiva da Megaspeed suspeita de ligação com a inteligência chinesa, de erro pessoal grave. A Nvidia disse que passará a ser dona dos chips que fornece a nuvens regionais e a inspecioná-los. A ação caiu cerca de 4,9%.",
+   "por_que": "O caso já pesa em multas, controles de exportação e governança da maior empresa dos índices americanos. O Senado prepara outra audiência.",
+   "nota_checagem": "As acusações sobre a Megaspeed e Alice Huang não foram provadas; Pequim nega ligação.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "GV Wire, com Reuters",
+     "url": "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/"
+    },
+    {
+     "nome": "Comissão de Inteligência da Câmara",
+     "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "quantica",
+   "conexoes": [
+    "negocios",
+    "financas"
+   ],
+   "titulo": "IBM projeta US$ 30 bilhões por ano em quântica; JPMorgan testa qubits lógicos em hipotecas",
+   "o_que": "No dia de investidores de 10/12, a IBM projetou carteira de quase US$ 5 bilhões por ano em quântica até 2030 e potencial de US$ 30 bilhões de receita anual em dez anos, com base em estudo que ela mesma encomendou ao BCG. Para 2027, promete sistema de mais de mil qubits ligando dois processadores. No mesmo dia, JPMorgan e Infleqtion mostraram 30 qubits lógicos montando pools de nove hipotecas simuladas; o melhor resultado chegou a 89,7% do valor ótimo.",
+   "por_que": "A IBM dá números de negócio, não de capacidade de quebrar criptografia: nada no anúncio aproxima a quebra da criptografia atual. O teste do JPMorgan é pequeno demais para ter vantagem sobre computador comum, como os próprios autores dizem.",
+   "nota_checagem": "Os US$ 30 bilhões são potencial de mercado, não previsão de receita da IBM.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "IBM, comunicado",
+     "url": "https://www.newswire.ca/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-867529669.html"
+    },
+    {
+     "nome": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "ciber",
+   "conexoes": [
+    "financas",
+    "quantica"
+   ],
+   "titulo": "Reguladores australianos reúnem bancos sobre IA e pós-quântica em meio a onda de ataques",
+   "o_que": "Em 10/12, APRA e ASIC, reguladores financeiros da Austrália, fizeram reunião fechada com a agência de defesa cibernética e instituições financeiras sobre criptografia pós-quântica e IA de fronteira. Na mesma semana, Woolworths, Australia Post e o banco NAB relataram ataques. No Reino Unido, a plataforma de investimentos Hargreaves Lansdown, com cerca de 2 milhões de clientes, informou acesso a nomes, dados de contato e posições. A Nestlé confirmou roubo de dados e recebeu pedido de resgate de US$ 80 milhões em bitcoin ou monero.",
+   "por_que": "Supervisores do sistema financeiro já tratam IA e pós-quântica como prioridade de fiscalização, não como tema de futuro. Vazamento de posições e saldos facilita golpes direcionados a investidores.",
+   "nota_checagem": "Nenhum desses ataques foi ligado a IA ou à falha em curvas elípticas; a reunião estava marcada antes dos incidentes.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "ABC News Austrália",
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+    },
+    {
+     "nome": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/10/895177.htm"
+    },
+    {
+     "nome": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "quantica",
+   "conexoes": [
+    "ciber",
+    "cripto"
+   ],
+   "titulo": "Ataque a curvas elípticas custaria de centenas de milhões a bilhões de dólares, diz NYT",
+   "o_que": "Segundo relato do New York Times repercutido em 10/12, pesquisadores estimaram que executar o ataque achado pela Anthropic e reproduzido pela OpenAI custaria de centenas de milhões a bilhões de dólares, em computadores comuns. Isso deixaria o ataque fora do alcance de criminosos comuns, mas não de Estados. A variante de curva afetada continua sem nome.",
+   "por_que": "Se o número se confirmar, o risco imediato é de espionagem estatal, não de roubo em massa de carteiras ou contas, mas reforça a pressa na migração.",
+   "nota_checagem": "Estimativa de segunda mão, sem confirmação das empresas nem de criptógrafos independentes.",
+   "relevancia": "media",
+   "checagem": "nao_confirmado",
+   "fontes": [
+    {
+     "nome": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/anthropic-ai-encryption-attack-cost-billions"
+    }
+   ],
+   "via_x": false,
+   "hipotese": "cripto-ia"
+  },
+  {
+   "categoria": "regulacao",
+   "titulo": "NIST abre consulta sobre a versão 2.0 do seu guia de risco, agora chamado de superinteligência",
+   "o_que": "Em 09/12, o NIST, órgão de padrões dos EUA, publicou o rascunho do Super Intelligence Risk Management Framework 2.0, sucessor do guia de risco de IA de 2023. Mantém as quatro funções e 72 subcategorias, inclui sistemas agênticos e é compatível com a versão anterior. Por ordem executiva, o órgão passou a usar \"superinteligência\" no lugar de \"inteligência artificial\". Comentários vão até 08/02/2027.",
+   "por_que": "O guia do NIST é voluntário, mas costuma virar referência para políticas de risco de IA em bancos e gestoras, inclusive fora dos EUA.",
+   "nota_checagem": "A troca de nome é de vocabulário oficial; o guia não trata de superinteligência como algo já existente.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "NIST",
+     "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    }
+   ],
+   "via_x": false
   }
  ],
  "sinais_x": [
@@ -1006,13 +1195,18 @@
   "Matemática por IA: trate como resultado só quando houver prova pública e revisão de especialistas."
  ],
  "acompanhar": [
-  "Câmara: votação dos destaques do PL 6155/2026; depois, o Senado",
-  "11/12: meta dos relatores para concluir a votação do pacote fiscal",
+  "Câmara: conclusão da votação da PEC do ajuste fiscal, em dois turnos, e promulgação",
+  "Senado: votação do PL 6155/2026 (CSLL dos bancos, IR em LCI e LCA, Cide-Digital)",
+  "11/12: IPCA de novembro (IBGE)",
   "11/12, após o fechamento: entrada prevista da Anthropic nos índices Russell",
   "15/12: ata do Copom",
+  "15/12: cerca de 303 milhões de ações da Anthropic, 21% das ações em circulação, ficam livres para venda (fim do lock-up)",
   "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
   "21/12: entrada prevista da Anthropic no Nasdaq-100",
   "10/01: fim da trégua comercial entre EUA e China",
+  "13/01: inflação de dezembro nos EUA",
+  "08/02: fim da consulta do NIST sobre o guia de risco 2.0",
+  "1º trimestre de 2027: prazo da Nscale para fechar o financiamento do campus Monarch",
   "Sem data: se o decreto do IOF sobre títulos incentivados ainda sai, depois que a Câmara aprovou IR de 5% para os mesmos títulos",
   "Sem data: prazo de comentários da proposta da SEC sobre custódia de cripto, de 60 dias após a publicação oficial",
   "Fim de janeiro: rascunhos da troca de criptografia do Bitcoin",
@@ -1082,6 +1276,30 @@
   {
    "termo": "Cide-Digital",
    "definicao": "Contribuição proposta de 5% sobre a receita bruta de grandes plataformas digitais no Brasil"
+  },
+  {
+   "termo": "Núcleo da inflação",
+   "definicao": "Medida de inflação que exclui itens voláteis, como alimentos e energia, para mostrar a tendência de fundo"
+  },
+  {
+   "termo": "Neocloud",
+   "definicao": "Empresa que aluga capacidade de GPU em data centers próprios para laboratórios de IA, como CoreWeave, Nebius e Nscale"
+  },
+  {
+   "termo": "Seguro contra calote (CDS)",
+   "definicao": "Contrato que paga ao comprador se um emissor deixar de pagar sua dívida; quanto mais caro, maior o risco percebido"
+  },
+  {
+   "termo": "PEC",
+   "definicao": "Proposta de emenda à Constituição: precisa de três quintos dos votos, em dois turnos, na Câmara e no Senado"
+  },
+  {
+   "termo": "Qubit lógico",
+   "definicao": "Qubit formado por vários qubits físicos com correção ou detecção de erros, mais estável que um qubit físico isolado"
+  },
+  {
+   "termo": "Lock-up",
+   "definicao": "Período após a abertura de capital em que acionistas antigos não podem vender suas ações"
   }
  ]
 }
