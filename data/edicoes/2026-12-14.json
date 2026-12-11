@@ -1144,6 +1144,154 @@
     }
    ],
    "via_x": false
+  },
+  {
+   "categoria": "regulacao",
+   "conexoes": [
+    "politica",
+    "modelos"
+   ],
+   "titulo": "Governo americano e laboratórios discutem uma \"nacionalização branda\" da IA",
+   "o_que": "Segundo a Axios, autoridades de segurança nacional e as principais empresas de IA conversam em privado sobre tratar a pesquisa de fronteira como assunto de Estado. Entre as opções estão pôr pessoal de segurança dentro das empresas e exigir aval federal antes do lançamento dos modelos mais avançados. Um obstáculo prático: muitos pesquisadores não passariam na checagem para credencial de segurança.",
+   "por_que": "Se avançar, muda quem decide o ritmo dos lançamentos e pode pesar sobre o valor das empresas de IA listadas em bolsa.",
+   "nota_checagem": "São conversas privadas relatadas por fontes; nada foi decidido.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "TechCrunch, sobre a Axios",
+     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+    },
+    {
+     "nome": "Political Wire, sobre a Axios",
+     "url": "https://politicalwire.com/2026/12/11/ai-soft-nationalization-hits-u-s-security-clearance-snag/"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "quantica",
+   "conexoes": [
+    "ciber",
+    "politica"
+   ],
+   "titulo": "Congresso dos EUA quer US$ 2 bilhões para a NSA depois de reuniões sigilosas sobre IA e criptografia",
+   "o_que": "Parlamentares saíram de reuniões fechadas sobre o uso de IA para achar falhas em criptografia e passaram a defender US$ 2 bilhões a mais para a NSA, segundo o Politico. OpenAI e Anthropic também apresentaram suas descobertas a deputados na quarta (09/12). O projeto de orçamento provisório aprovado pela Câmara inclui US$ 2 bilhões para cibersegurança e IA na Defesa e ainda depende do Senado.",
+   "por_que": "É a primeira reação concreta de orçamento ao caso das curvas elípticas e acelera a migração para criptografia pós-quântica em governo e bancos.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Politico via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/congress-asks-billions-nsa-encryption-011936872.html"
+    },
+    {
+     "nome": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa"
+    }
+   ],
+   "via_x": true,
+   "hipotese": "cripto-ia"
+  },
+  {
+   "categoria": "relatorios",
+   "conexoes": [
+    "negocios"
+   ],
+   "titulo": "Economistas da Anthropic veem mais de 50% de chance de IA muito superior aos melhores humanos até o fim de 2028",
+   "o_que": "Um texto de trabalho de cinco economistas da Anthropic e um de Stanford modela a IA acelerando a própria pesquisa. O palpite dos autores é que, sem esforço para frear o ritmo, há chance maior que 50% de a IA superar com folga os melhores humanos na maioria das tarefas intelectuais até o fim de 2028.",
+   "por_que": "É uma projeção que pesa em decisões de investimento em data centers e no debate sobre emprego qualificado, inclusive no mercado financeiro.",
+   "nota_checagem": "Os próprios autores dizem que os números são incertos e que se trata de um palpite subjetivo a partir de um modelo; não é uma previsão firme.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "RTÉ",
+     "url": "https://www.rte.ie/news/2026/1211/1602542-anthropic-ai/"
+    },
+    {
+     "nome": "MLQ.ai",
+     "url": "https://mlq.ai/news/anthropic-economists-see-better-than-even-odds-ai-beats-top-humans-by-2028/"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "pesquisa",
+   "conexoes": [
+    "regulacao"
+   ],
+   "titulo": "Anthropic revê para cima os próprios riscos com base no seu modelo interno mais novo",
+   "o_que": "Na atualização do relatório de risco de agosto, a empresa diz que o risco de desalinhamento grave aumentou com a capacidade do modelo novo, mas segue baixo, e passou a classificar como incerto o risco da pesquisa de IA feita de forma automática. Não cita incidente específico.",
+   "por_que": "Quando o próprio desenvolvedor diz estar menos confiante na avaliação de risco, o argumento para regras externas ganha força.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Anthropic",
+     "url": "https://www.anthropic.com/dec-2026-alignment-risk-update"
+    },
+    {
+     "nome": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "negocios",
+   "conexoes": [
+    "modelos"
+   ],
+   "titulo": "OpenAI publica quanto uma pergunta ao ChatGPT gasta de energia e água",
+   "o_que": "Com base numa amostra de julho de 2026, a pergunta típica gastou 0,33 Wh, mas a média ficou em 2,9 Wh, puxada por tarefas longas. A água consumida no data center foi mínima na pergunta típica. O relatório não inclui o treino dos modelos nem a construção dos data centers.",
+   "por_que": "Dá números para o debate sobre a demanda de energia da IA, que pesa em tarifas, investimentos em geração e na tese de data centers.",
+   "nota_checagem": "Os números são da própria empresa e excluem treino, chips e obras.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "OpenAI",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+     "nome": "Watershed",
+     "url": "https://watershed.com/blog/openai-emissions"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "ciencia",
+   "conexoes": [
+    "modelos"
+   ],
+   "titulo": "GPT-6.2 Astra monta mapa 3D de proteína em horas a partir de imagens de microscopia",
+   "o_que": "A OpenAI diz que o modelo escreveu o próprio programa para transformar imagens brutas de criomicroscopia eletrônica num mapa 3D de uma proteína, trabalho que costuma levar semanas.",
+   "nota_checagem": "Anúncio da própria empresa; ainda sem avaliação independente.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "OpenAI no X",
+     "url": "https://x.com/OpenAI/status/2131129311134650805"
+    }
+   ],
+   "via_x": true
+  },
+  {
+   "categoria": "ciencia",
+   "titulo": "Google DeepMind lança o AlphaFold Kinome, para prever como as células processam sinais",
+   "o_que": "Depois de mapear a forma de mais de 200 milhões de proteínas, o AlphaFold ganha uma versão voltada às interações que comandam a sinalização dentro das células.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Google DeepMind no X",
+     "url": "https://x.com/GoogleDeepMind/status/2131026645905551768"
+    }
+   ],
+   "via_x": true
   }
  ],
  "sinais_x": [
@@ -1225,6 +1373,46 @@
    "conta": "OpenAI",
    "nivel": "A",
    "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "checagem": "nao_confirmado"
+  },
+  {
+   "titulo": "\"Nacionalização branda\" da IA",
+   "texto": "Agregador citando a Axios; a reportagem confirma as conversas, mas nada foi decidido.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2131394735210131592",
+   "checagem": "confirmado"
+  },
+  {
+   "titulo": "Bilhões contra ameaça da IA à criptografia",
+   "texto": "Agregador citando o Politico; o pedido é de cerca de US$ 2 bilhões para a NSA e ainda depende do Senado.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2131241683165561158",
+   "checagem": "confirmado"
+  },
+  {
+   "titulo": "\"Economistas da Anthropic declaram\" IA superior até 2028",
+   "texto": "O texto existe, mas é um palpite dos autores a partir de um modelo, condicionado a ninguém frear o ritmo; \"declaram\" exagera.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2131348771116101844",
+   "checagem": "exagerado"
+  },
+  {
+   "titulo": "Ações da Anthropic para crianças americanas",
+   "texto": "Em novembro, o secretário do Tesouro antecipou que um fundador da Anthropic faria uma doação grande às contas de investimento infantis do governo. O formato divulgado agora ainda não foi conferido em fonte primária.",
+   "conta": "Polymarket",
+   "nivel": "C",
+   "url": "https://x.com/Polymarket/status/2131419990758694913",
+   "checagem": "nao_confirmado"
+  },
+  {
+   "titulo": "Goldman cortaria contratação de júnior por causa da IA",
+   "texto": "Post de mercado de previsões, sem fonte primária localizada. Bancos de Wall Street já discutiam cortes na entrada de analistas.",
+   "conta": "Kalshi",
+   "nivel": "C",
+   "url": "https://x.com/Kalshi/status/2131387274734760225",
    "checagem": "nao_confirmado"
   }
  ],
