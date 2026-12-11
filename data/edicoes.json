@@ -2,13 +2,13 @@
  "edicoes": [
   {
    "id": "2026-12-14",
-   "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 10/12)",
+   "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 11/12)",
    "periodo": {
     "inicio": "2026-12-07",
     "fim": "2026-12-13",
-    "atualizado_ate": "2026-12-10"
+    "atualizado_ate": "2026-12-11"
    },
-   "resumo": "IA acha falha em curvas elípticas e a Anthropic barra o uso do Claude para isso; pacote fiscal avança no Congresso e o dólar sobe a R$ 5,78; Fed sobe juros e Wall Street cai 3% com o crédito da IA em xeque."
+   "resumo": "IA acha falha em curvas elípticas e a Anthropic barra o uso do Claude para isso; pacote fiscal sai diluído do Senado e o dólar vai a R$ 5,78; IPCA passa do teto e Wall Street cai 3% com o crédito da IA em xeque."
   },
   {
    "id": "2026-12-07",

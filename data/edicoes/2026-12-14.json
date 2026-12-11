@@ -1,10 +1,10 @@
 {
  "id": "2026-12-14",
- "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 10/12)",
+ "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 11/12)",
  "periodo": {
   "inicio": "2026-12-07",
   "fim": "2026-12-13",
-  "atualizado_ate": "2026-12-10"
+  "atualizado_ate": "2026-12-11"
  },
  "publicado_em": "2026-12-08",
  "destaques": [
@@ -13,12 +13,12 @@
    "texto": "Segundo o New York Times, a Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque a curvas elípticas que dispensa computador quântico; o alcance segue sem confirmação. Em 08/12, a Anthropic proibiu o uso do Claude para atacar criptografia em uso, e ações de cibersegurança subiram até 11%."
   },
   {
-   "titulo": "Pacote fiscal avança: PL vai ao Senado e PEC passa no Senado",
-   "texto": "A Câmara concluiu em 09/12 o PL 6155/2026: CSLL dos bancos de 20% para 25% e IR de 5% na fonte sobre LCI, LCA, CRI, CRA e LIG emitidas a partir de 2027, com o estoque isento; o texto está no Senado. Em 10/12, o Senado aprovou a PEC do ajuste, com trava de gastos e cortes em emendas, e a Câmara começou a votá-la. O dólar subiu a R$ 5,78."
+   "titulo": "Pacote fiscal sai diluído do Senado, e o real sente",
+   "texto": "Em 10/12, o Senado aprovou o PL 6155/2026 com mudanças, mantendo CSLL dos bancos a 25% e IR de 5% em LCI, LCA, CRI e CRA emitidas a partir de 2027; o texto volta à Câmara. A PEC do ajuste passou no Senado e no 1º turno da Câmara, com corte de emendas menor. A XP estima efeito de só 0,1% do PIB, e o dólar subiu a R$ 5,78."
   },
   {
-   "titulo": "Fed sobe, Copom segura e Wall Street cai 3%",
-   "texto": "O Fed subiu os juros para 4% a 4,25% e projeta mais altas em 2027; o Copom manteve a Selic em 13,75%. Em 10/12, mesmo com inflação americana em queda no mês, as bolsas dos EUA caíram cerca de 3%, com a pausa de um data center de US$ 45 bilhões da Anthropic por falta de crédito e a Nvidia sob pressão no Congresso."
+   "titulo": "Fed sobe, Copom segura e a inflação passa do teto",
+   "texto": "O Fed subiu os juros para 4% a 4,25% e projeta mais altas em 2027; o Copom manteve a Selic em 13,75%. Em 11/12, o IPCA de novembro levou a inflação em 12 meses a 4,82%, acima do teto de 4,5%. Nos EUA, as bolsas caíram cerca de 3% em 10/12, com a pausa de um data center de US$ 45 bilhões da Anthropic por falta de crédito."
   }
  ],
  "itens": [
@@ -966,28 +966,47 @@
    "conexoes": [
     "mercado_br"
    ],
-   "titulo": "Senado aprova a PEC do ajuste fiscal; Câmara começa a votar e o mercado reage mal",
-   "o_que": "Em 10/12, o Senado aprovou a PEC do ajuste fiscal por 68 a 7 e 66 a 8. O texto limita o crescimento das despesas a 1,8% ao ano quando a dívida sobe em relação ao PIB, corta 30% das despesas administrativas (fora saúde e educação) e do fundo eleitoral e 10% das emendas. A Câmara começou a votar à noite, com acordo para tirar a trava aos repasses a estados e municípios. O projeto de lei do pacote, com CSLL maior para bancos e IR de 5% em LCI e LCA novas, teve a votação concluída na Câmara na noite de 09/12 e foi ao Senado. O Ibovespa caiu 1,51%, a 165.566 pontos, e o dólar subiu 1,69%, a R$ 5,78.",
-   "por_que": "O governo estimava economia de R$ 78,4 bilhões em 2027, mas as mudanças do Senado reduzem esse número, ainda em recálculo. A reação do câmbio mostra que o mercado duvida do tamanho do ajuste.",
-   "nota_checagem": "O resultado da votação na Câmara não estava fechado no fim do dia.",
+   "titulo": "Senado aprova o PL do pacote fiscal com mudanças, e o texto volta à Câmara",
+   "o_que": "Em 10/12, o Senado aprovou por 47 a 25 o PL 6155/2026, relatado por Renan Filho. Ficaram a CSLL dos bancos de 20% para 25% e o IR de 5% na fonte, a partir de 2027, sobre LCI, LCA, CRI, CRA e LIG; papéis emitidos até 31/12/2026 seguem isentos, assim como FII e Fiagro. O Senado estendeu o desconto da Cide-Digital a empresas de \"serviços essenciais\", a definir em regulamento, o que abre a porta para aplicativos de entrega e transporte, e limitou as operações de crédito rural que os bancos podem converter em crédito tributário. Como o conteúdo mudou, o projeto volta à Câmara.",
+   "por_que": "Para quem distribui e estrutura títulos isentos, a regra está quase fechada: a corrida é por emissões até 31/12. A arrecadação prevista, de R$ 18 bilhões em 2027, tende a cair com as concessões, e o Senado não publicou nova estimativa.",
+   "nota_checagem": "Ainda não é lei: falta a nova votação na Câmara e a sanção.",
    "relevancia": "alta",
    "checagem": "confirmado",
    "fontes": [
     {
-     "nome": "Agência Brasil, PEC no Senado",
+     "nome": "RIC",
+     "url": "https://ric.com.br/politica/senado-altera-ajuste-fiscal-e-abre-brecha-para-aplicativos-de-entrega-texto-volta-a-camara/"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/invest/mercados/ibovespa-hoje-10-12-2026/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "politica",
+   "conexoes": [
+    "mercado_br"
+   ],
+   "titulo": "PEC do ajuste passa no Senado e no 1º turno da Câmara; mercado vê ajuste diluído",
+   "o_que": "Em 10/12, o Senado aprovou a PEC do ajuste fiscal por 68 a 7 e 66 a 8, e à noite a Câmara a aprovou em primeiro turno por 356 a 116; o segundo turno ficou para 11/12. O texto limita o crescimento das despesas a 1,8% ao ano quando a dívida sobe em relação ao PIB e corta 30% das despesas administrativas (fora saúde e educação) e do fundo eleitoral. O corte de emendas caiu de 30% para 10%, e saíram a mudança no Fundeb e o imposto mínimo sobre renda rural. A XP calcula efeito líquido de R$ 17,3 bilhões, cerca de 0,1% do PIB; a Ativa, R$ 41 bilhões. O Ibovespa caiu 1,51%, a 165.566 pontos, e o dólar subiu 1,69%, a R$ 5,78.",
+   "por_que": "O governo anunciou R$ 161,2 bilhões de impacto em 2027, mas só R$ 100,4 bilhões eram medidas novas, e parte delas encolheu no Congresso. A queda do real mostra que o mercado conta com um ajuste bem menor. Luiz Carlos Trabuco, futuro ministro da Fazenda, disse que o pacote não é \"bala de prata\" e prevê nova rodada depois do Carnaval.",
+   "nota_checagem": "Os R$ 78,4 bilhões de economia em 2027 eram a estimativa antes das mudanças; o governo ainda recalcula.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/senado-aprova-proposta-que-cria-mecanismos-para-cortes-de-gastos"
     },
     {
-     "nome": "Agência Brasil, projeto de lei",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo"
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/pec-do-ajuste-fiscal-veja-como-votou-cada-deputado-e-partido/"
     },
     {
-     "nome": "Tribuna Online",
-     "url": "https://tribunaonline.com.br/economia/camara-inicia-votacao-da-pec-do-ajuste-e-excluira-trava-a-fundos-dos-estados-e-municipios/"
-    },
-    {
-     "nome": "BPMoney",
-     "url": "https://bpmoney.com.br/mercado/ibovespa-cai-151-dolar-sobe-169-quinta/"
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/10/por-que-pacote-fiscal-diluido-derrubou-bolsa-real"
     }
    ],
    "via_x": false
@@ -1103,6 +1122,28 @@
     }
    ],
    "via_x": false
+  },
+  {
+   "categoria": "juros",
+   "conexoes": [
+    "mercado_br"
+   ],
+   "titulo": "IPCA sobe 0,36% em novembro e vai a 4,82% em 12 meses, acima do teto da meta",
+   "o_que": "Em 11/12, o IBGE informou alta de 0,36% em novembro, depois de 0,14% em outubro, quase em linha com o esperado (0,35%). Em 12 meses, a inflação foi a 4,82%, acima do teto de 4,5%. Alimentação e bebidas subiram 1,70%, a maior alta desde abril de 2022, com o tomate subindo 43%; passagens aéreas e gasolina caíram.",
+   "por_que": "Com a Selic em 13,75%, o juro real segue perto de 8,5% ao ano. Inflação acima do teto e expectativas em alta reduzem o espaço para cortes no início de 2027 e mantêm o CDI alto por mais tempo.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "IBGE",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+    }
+   ],
+   "via_x": false
   }
  ],
  "sinais_x": [
@@ -1195,15 +1236,15 @@
   "Matemática por IA: trate como resultado só quando houver prova pública e revisão de especialistas."
  ],
  "acompanhar": [
-  "Câmara: conclusão da votação da PEC do ajuste fiscal, em dois turnos, e promulgação",
-  "Senado: votação do PL 6155/2026 (CSLL dos bancos, IR em LCI e LCA, Cide-Digital)",
-  "11/12: IPCA de novembro (IBGE)",
+  "11/12: segundo turno da PEC do ajuste fiscal na Câmara; depois, promulgação",
+  "Câmara: nova votação do PL 6155/2026, alterado pelo Senado; depois, sanção",
   "11/12, após o fechamento: entrada prevista da Anthropic nos índices Russell",
   "15/12: ata do Copom",
   "15/12: cerca de 303 milhões de ações da Anthropic, 21% das ações em circulação, ficam livres para venda (fim do lock-up)",
   "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
   "21/12: entrada prevista da Anthropic no Nasdaq-100",
   "10/01: fim da trégua comercial entre EUA e China",
+  "12/01: IPCA de dezembro",
   "13/01: inflação de dezembro nos EUA",
   "08/02: fim da consulta do NIST sobre o guia de risco 2.0",
   "1º trimestre de 2027: prazo da Nscale para fechar o financiamento do campus Monarch",
@@ -1300,6 +1341,10 @@
   {
    "termo": "Lock-up",
    "definicao": "Período após a abertura de capital em que acionistas antigos não podem vender suas ações"
+  },
+  {
+   "termo": "Juro real",
+   "definicao": "Taxa de juros descontada a inflação; mostra quanto o dinheiro rende de fato"
   }
  ]
 }
