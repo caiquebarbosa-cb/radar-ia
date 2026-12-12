@@ -13,8 +13,8 @@
    "texto": "Segundo o New York Times, a Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque a curvas elípticas que dispensa computador quântico; o alcance segue sem confirmação. Em 08/12, a Anthropic proibiu o uso do Claude para atacar criptografia em uso, e ações de cibersegurança subiram até 11%."
   },
   {
-   "titulo": "Pacote fiscal sai diluído do Senado, e o real sente",
-   "texto": "Em 10/12, o Senado aprovou o PL 6155/2026 com mudanças, mantendo CSLL dos bancos a 25% e IR de 5% em LCI, LCA, CRI e CRA emitidas a partir de 2027; o texto volta à Câmara. A PEC do ajuste passou no Senado e no 1º turno da Câmara, com corte de emendas menor. A XP estima efeito de só 0,1% do PIB, e o dólar subiu a R$ 5,78."
+   "titulo": "Ajuste fiscal sai do Congresso menor do que foi anunciado",
+   "texto": "Em 11/12, o Congresso promulgou a Emenda 143, com cortes acionados quando a dívida sobe, e o PL 6155/2026 foi à sanção com CSLL dos bancos a 25% e IR de 5% sobre títulos isentos emitidos a partir de 2027, inclusive quando comprados por FII e Fiagro. O corte de emendas caiu para 10% e a XP estima efeito de só 0,1% do PIB; o Ibovespa perdeu 3% na semana."
   },
   {
    "titulo": "Fed sobe, Copom segura e a inflação passa do teto",
@@ -1292,6 +1292,172 @@
     }
    ],
    "via_x": true
+  },
+  {
+   "categoria": "politica",
+   "conexoes": [
+    "mercado_br",
+    "juros"
+   ],
+   "titulo": "Congresso promulga a Emenda 143, a do ajuste fiscal, e libera de novo doação de empresas a campanhas",
+   "o_que": "Em 11/12, a Câmara concluiu a PEC do ajuste em segundo turno, por 362 a 121, e o Congresso a promulgou à tarde como Emenda Constitucional 143/2026. Quando a dívida pública sobe em relação ao PIB, a despesa federal só pode crescer até 1,8% ao ano acima da inflação e são acionados cortes de 30% no custeio administrativo (fora saúde e ensino) e no fundo eleitoral, de 20% nos benefícios tributários e de 10% nas emendas parlamentares. A Câmara tirou o limite aos repasses a estados, municípios e Fundeb e as travas ao financiamento empresarial de campanhas, que volta a ser permitido, proibido desde 2015 pelo STF, com condições a definir em lei.",
+   "por_que": "Fecha a parte constitucional do pacote: as regras valem a partir de agora, mas só mordem se a dívida continuar subindo. Para a curva de juros, o que conta é quanto o gatilho de fato corta, e as estimativas do mercado ficaram bem abaixo das do governo.",
+   "nota_checagem": "O R$ 1 trilhão em dez anos citado pelo Senado é a estimativa do relator e supõe o gatilho acionado; a XP calculou efeito líquido de cerca de 0,1% do PIB para o pacote.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+    },
+    {
+     "nome": "WSCOM",
+     "url": "https://wscom.com.br/economia/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-2o-turno-por-362-votos-a-121-promulgacao-ocorre-as-17h-no-senado/"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "conexoes": [
+    "politica"
+   ],
+   "titulo": "PL do pacote vai à sanção, e o IR de 5% alcança o que FII e Fiagro aplicam em títulos isentos",
+   "o_que": "Na madrugada de 11/12, a Câmara concluiu o PL 6155/2026 e aceitou só uma das mudanças do Senado: o IR de 5% na fonte sobre títulos hoje isentos, como LCI, LCA e LIG, passa a valer também quando o comprador é um FII ou um Fiagro. Os rendimentos que esses fundos distribuem a pessoas físicas seguem isentos nas condições atuais. Títulos emitidos e integralizados até 31/12/2026 continuam isentos, inclusive se vendidos depois no mercado secundário. Ficam a CSLL dos bancos de 20% para 25% e a Cide-Digital de 5% sobre big techs, ambas a partir de abril de 2027, e a parcela retida pela Receita sobre o Sistema S sobe de 3,5% para 7%.",
+   "por_que": "Para gestores de FII e Fiagro, papel novo comprado a partir de 2027 rende 5% menos no fundo; para quem distribui e estrutura, a data de emissão e integralização vira o dado que separa o papel isento do tributado. A Agência Senado estima arrecadação de cerca de R$ 20 bilhões com o projeto.",
+   "nota_checagem": "Ainda falta a sanção, com possíveis vetos. As fontes divergem sobre a lista exata de títulos (se CRI e CRA entram): conferir no texto sancionado. Corrige a leitura anterior de que FII e Fiagro ficariam fora da cobrança.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    },
+    {
+     "nome": "Gazeta do Povo",
+     "url": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/"
+    },
+    {
+     "nome": "Contábeis",
+     "url": "https://www.contabeis.com.br/noticias/81710/fii-e-fiagro-projeto-preve-irrf-de-5-em-aplicacoes"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "politica",
+   "conexoes": [
+    "negocios",
+    "juros"
+   ],
+   "titulo": "Petróleo cai 6% com novo governo em Israel, e a Petrobras puxa a bolsa para baixo",
+   "o_que": "Em 11/12, o Brent para fevereiro caiu 6%, a US$ 84,77, o menor nível desde agosto. Pesaram a posse de Gadi Eisenkot como primeiro-ministro de Israel em 10/12, no lugar de Benjamin Netanyahu, o que reforçou a aposta num desfecho para a guerra contra o Irã, e a quarta votação da Câmara dos EUA, por 213 a 208, para encerrar o envolvimento militar americano, de efeito em grande parte simbólico. No Brasil, PRIO caiu 6,5% e Petrobras ON 4,1%; o Ibovespa recuou 0,24%, a 165.174 pontos, e perdeu 3% na semana. O dólar caiu 0,56%, a R$ 5,75.",
+   "por_que": "Petróleo mais barato ajuda a segurar combustíveis num momento de IPCA acima do teto, mas reduz receita de petroleiras e de royalties. O prêmio de guerra embutido no preço desde o começo do conflito começa a sair.",
+   "relevancia": "alta",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Bora Investir (B3)",
+     "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/"
+    },
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/12/11/oil-prices-global-energy-iran"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "modelos",
+   "titulo": "OpenAI lança o GPT-6.3 Astra três semanas depois de um 6.2 que decepcionou",
+   "o_que": "Em 11/12, a OpenAI começou a liberar o GPT-6.3 Astra para os planos pagos do ChatGPT e no Codex. O modelo passa a perceber som e movimento diretamente e ganha um modo persistente para tarefas de horas, às vezes mais de um dia. Na API, o preço segue o do 6.2: US$ 8 por milhão de tokens de entrada e US$ 40 de saída. Segundo a CNBC, a versão anterior foi recebida com decepção pelos usuários.",
+   "por_que": "O ritmo de versões mostra a pressão competitiva entre os laboratórios. A conta que importa para empresas é custo por tarefa, e é aí que a OpenAI concentra a comparação.",
+   "nota_checagem": "Os números de desempenho são da própria OpenAI: no Terminal-Bench 4.1, ela diz superar o Gemini 4 Neon e o Claude Fable 5.2, a US$ 4,40 por tarefa contra US$ 49,98 do Fable. Sem avaliação independente até agora.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+    },
+    {
+     "nome": "Slashdot, com CNBC",
+     "url": "https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "negocios",
+   "conexoes": [
+    "modelos"
+   ],
+   "titulo": "Anthropic entra no Russell 1000, e a Nasdaq recupera parte da queda com a Broadcom",
+   "o_que": "Após o fechamento de 11/12, a Anthropic entrou no Russell 1000 e no Russell Top 200, valendo a partir da abertura de 14/12; é o primeiro rebalanceamento de dezembro desde 1988. A entrada no Nasdaq-100 está marcada para 21/12. No dia, a Nasdaq subiu 1,09%, com a Broadcom em alta de 8,7%, o S&P 500 0,28% e o Dow caiu 0,31%.",
+   "por_que": "A entrada nos índices obriga fundos passivos a comprar a ação, e o fim do lock-up em 15/12 aumenta a oferta. A recuperação de sexta foi parcial depois da queda de 3% de 10/12.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/"
+    },
+    {
+     "nome": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "regulacao",
+   "conexoes": [
+    "politica",
+    "negocios"
+   ],
+   "titulo": "Câmara dos EUA trava o orçamento de defesa, e com ele as novas restrições a chips para a China",
+   "o_que": "Em 10/12, a Câmara rejeitou por 197 a 224 a regra para votar o orçamento anual de defesa (NDAA), com 14 republicanos contra, numa disputa sobre anexar a renovação de um programa de vigilância (FISA 702). Ficam parados três projetos dentro do pacote, AI Overwatch Act, MATCH Act e Chip Security Act, que exigiriam licença e rastreamento na exportação de chips e negariam licenças para chips avançados à China. Parlamentares querem retomar o tema antes do recesso.",
+   "por_que": "As regras ganharam força depois das denúncias de desvio de chips da Nvidia para a China. O atraso dá fôlego às fabricantes, mas o risco regulatório continua em cima delas.",
+   "relevancia": "media",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Daily Caller",
+     "url": "https://dailycaller.com/2026/12/10/house-debate-fisa-ndaa-fails/"
+    },
+    {
+     "nome": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/congress-stalls-ai-chip-export-bills-ndaa/"
+    }
+   ],
+   "via_x": false
+  },
+  {
+   "categoria": "mercado_br",
+   "titulo": "CMN amplia em R$ 1 bilhão o espaço de crédito para estados e municípios",
+   "o_que": "Em reunião extraordinária em 11/12, o CMN editou a Resolução 5.354, que altera a 4.995 e vale desde a publicação. O teto de crédito ao setor público em 2026 vai a R$ 32,6 bilhões, R$ 1 bilhão a mais, e o sublimite com garantia da União sobe de R$ 11 bilhões para R$ 12 bilhões. Os R$ 8 bilhões dos Correios não mudam.",
+   "por_que": "Bancos ganham espaço para emprestar a governos locais com garantia federal, de baixo risco, no fim do ano. Segundo a Fazenda, não é dinheiro novo, e sim margem remanejada.",
+   "relevancia": "baixa",
+   "checagem": "confirmado",
+   "fontes": [
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/bcb/noticias/cmn-altera-resolucao-4-995-e-atualiza-limites-de-credito-do-110144"
+    },
+    {
+     "nome": "CartaCapital",
+     "url": "https://www.cartacapital.com.br/economia/cmn-amplia-em-r-1-bilhao-limite-de-credito-para-estados-e-municipios/"
+    }
+   ],
+   "via_x": false
   }
  ],
  "sinais_x": [
@@ -1424,20 +1590,23 @@
   "Matemática por IA: trate como resultado só quando houver prova pública e revisão de especialistas."
  ],
  "acompanhar": [
-  "11/12: segundo turno da PEC do ajuste fiscal na Câmara; depois, promulgação",
-  "Câmara: nova votação do PL 6155/2026, alterado pelo Senado; depois, sanção",
-  "11/12, após o fechamento: entrada prevista da Anthropic nos índices Russell",
+  "Sanção do PL 6155/2026 e eventuais vetos (prazo de 15 dias úteis)",
+  "14/12: Anthropic passa a contar no Russell 1000, na abertura",
   "15/12: ata do Copom",
   "15/12: cerca de 303 milhões de ações da Anthropic, 21% das ações em circulação, ficam livres para venda (fim do lock-up)",
   "18/12: fim da consulta da ANBIMA sobre classificação de FIDCs",
   "21/12: entrada prevista da Anthropic no Nasdaq-100",
+  "Antes do recesso: nova tentativa de votar o orçamento de defesa dos EUA, com as restrições a chips",
+  "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
   "10/01: fim da trégua comercial entre EUA e China",
   "12/01: IPCA de dezembro",
   "13/01: inflação de dezembro nos EUA",
   "08/02: fim da consulta do NIST sobre o guia de risco 2.0",
+  "Abril de 2027: CSLL dos bancos a 25% e Cide-Digital de 5%",
   "1º trimestre de 2027: prazo da Nscale para fechar o financiamento do campus Monarch",
   "Sem data: se o decreto do IOF sobre títulos incentivados ainda sai, depois que a Câmara aprovou IR de 5% para os mesmos títulos",
   "Sem data: prazo de comentários da proposta da SEC sobre custódia de cripto, de 60 dias após a publicação oficial",
+  "Sem data: lei que vai definir as condições do financiamento empresarial de campanhas",
   "Fim de janeiro: rascunhos da troca de criptografia do Bitcoin",
   "2028: início da migração pós-quântica da ICP-Brasil"
  ],
@@ -1533,6 +1702,22 @@
   {
    "termo": "Juro real",
    "definicao": "Taxa de juros descontada a inflação; mostra quanto o dinheiro rende de fato"
+  },
+  {
+   "termo": "Promulgação",
+   "definicao": "Ato que transforma em norma uma emenda à Constituição aprovada nas duas Casas; emenda não passa por sanção do presidente"
+  },
+  {
+   "termo": "Prêmio de risco geopolítico",
+   "definicao": "Parte do preço de um ativo, como o petróleo, que reflete o medo de guerra ou de interrupção da oferta, e não a oferta e a demanda do momento"
+  },
+  {
+   "termo": "Russell 1000",
+   "definicao": "Índice das cerca de mil maiores empresas americanas, seguido por fundos passivos que compram as ações que entram nele"
+  },
+  {
+   "termo": "NDAA",
+   "definicao": "Lei anual de autorização do orçamento de defesa dos EUA, que costuma levar junto outros temas, como controle de exportações"
   }
  ]
 }
