@@ -1,380 +1,482 @@
 {
- "atualizado_em": "2026-12-11",
- "hipoteses": [
-  {
-   "id": "cripto-ia",
-   "pergunta": "A IA quebrou a criptografia usada hoje?",
-   "categoria": "quantica",
-   "conexoes": [
-    "ciber",
-    "cripto"
-   ],
-   "status": "em_aberto",
-   "situacao": "As empresas confirmaram as fraquezas e o Congresso americano já reage com dinheiro para a NSA; o alcance prático do ataque segue sem confirmação.",
-   "aberta_em": "2026-11-30",
-   "historico": [
+  "atualizado_em": "2026-12-14",
+  "hipoteses": [
     {
-     "data": "2026-11-30",
-     "checagem": "nao_confirmado",
-     "titulo": "Rumor do RSA: Aaronson diz que o avanço é teórico",
-     "texto": "Boatos de fatoração rápida em OpenAI ou Anthropic; nenhum número fatorado, paper ou código.",
-     "fontes": [
-      {
-       "nome": "Aaronson, 25/11",
-       "url": "https://scottaaronson.blog/?p=10379"
-      },
-      {
-       "nome": "The Defiant",
-       "url": "https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors"
-      }
-     ],
-     "edicao": "2026-11-30"
+      "id": "riemann-abc-openai",
+      "pergunta": "A IA da OpenAI provou a conjectura abc e a hipótese de Riemann estendida?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "Os manuscritos estão publicados e a parte em Lean de Riemann passou na checagem independente de Andrew Sutherland (MIT); falta revisão das provas por matemáticos.",
+      "aberta_em": "2026-12-13",
+      "historico": [
+        {
+          "data": "2026-12-12",
+          "checagem": "nao_confirmado",
+          "titulo": "OpenAI publica 12 manuscritos com provas declaradas de abc, Riemann estendida e Schanuel",
+          "texto": "Os arquivos em Lean de Riemann passaram em todas as checagens de Sutherland, e os de abc na maior parte. A checagem confere os enunciados como escritos em Lean, não se eles correspondem aos manuscritos.",
+          "fontes": [
+            {
+              "nome": "OpenAI, histórico do repositório",
+              "url": "https://github.com/openai/math/blob/main/history.md"
+            },
+            {
+              "nome": "OpenAI, artigo sobre abc",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+            },
+            {
+              "nome": "Implicator, sobre a checagem de Sutherland",
+              "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+            },
+            {
+              "nome": "CellCog, o que foi checado",
+              "url": "https://cellcog.ai/blog/openai-abc-riemann-proofs/"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
     },
     {
-     "data": "2026-12-07",
-     "checagem": "confirmado",
-     "titulo": "OpenAI e Anthropic confirmam as descobertas",
-     "texto": "Em 05/12, as duas disseram que pesquisadores, testando modelos não lançados, acharam separadamente fraquezas na matemática de parte da criptografia da internet. Sem ameaça imediata, segundo elas; padrões pós-quânticos do NIST não afetados; migração própria até o 1º semestre de 2027.",
-     "fontes": [
-      {
-       "nome": "Declaração conjunta",
-       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-      },
-      {
-       "nome": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-      }
-     ],
-     "edicao": "2026-12-07"
+      "id": "goldman-juniores",
+      "pergunta": "O Goldman Sachs vai cortar a contratação de juniores por causa da IA?",
+      "categoria": "financas",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "A Bloomberg relata que o banco avalia corte de ao menos 10%; o plano não é final e o banco diz não ter mudado a contratação de verão.",
+      "aberta_em": "2026-12-13",
+      "historico": [
+        {
+          "data": "2026-12-11",
+          "checagem": "nao_confirmado",
+          "titulo": "Bloomberg: Goldman discute cortar ao menos 10% da contratação de juniores",
+          "texto": "O corte valeria para assessoria e financiamento, com menos contratações laterais e menos vagas de estágio em 2028, citando ganhos com IA. Os planos dependem do volume de negócios do próximo ano.",
+          "fontes": [
+            {
+              "nome": "Let’s Data Science, sobre a Bloomberg",
+              "url": "https://letsdatascience.com/news/goldman-sachs-reportedly-weighs-cutting-junior-banker-hiring-c522bb17"
+            },
+            {
+              "nome": "Tech Startups",
+              "url": "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work/"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
     },
     {
-     "data": "2026-12-07",
-     "checagem": "nao_confirmado",
-     "titulo": "Rumor: ataque mais eficiente a curvas elípticas",
-     "texto": "Circula no X um ataque com custo próximo a 2 elevado a n/3. Nenhuma fonte primária confirma.",
-     "fontes": [
-      {
-       "nome": "@P3b7_ no X",
-       "url": "https://x.com/P3b7_/status/2129152247799947571"
-      }
-     ],
-     "edicao": "2026-12-07"
+      "id": "cripto-ia",
+      "pergunta": "A IA quebrou a criptografia usada hoje?",
+      "categoria": "quantica",
+      "conexoes": [
+        "ciber",
+        "cripto"
+      ],
+      "status": "em_aberto",
+      "situacao": "As empresas confirmaram as fraquezas e o Congresso americano já reage com dinheiro para a NSA; o alcance prático do ataque segue sem confirmação.",
+      "aberta_em": "2026-11-30",
+      "historico": [
+        {
+          "data": "2026-11-30",
+          "checagem": "nao_confirmado",
+          "titulo": "Rumor do RSA: Aaronson diz que o avanço é teórico",
+          "texto": "Boatos de fatoração rápida em OpenAI ou Anthropic; nenhum número fatorado, paper ou código.",
+          "fontes": [
+            {
+              "nome": "Aaronson, 25/11",
+              "url": "https://scottaaronson.blog/?p=10379"
+            },
+            {
+              "nome": "The Defiant",
+              "url": "https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors"
+            }
+          ],
+          "edicao": "2026-11-30"
+        },
+        {
+          "data": "2026-12-07",
+          "checagem": "confirmado",
+          "titulo": "OpenAI e Anthropic confirmam as descobertas",
+          "texto": "Em 05/12, as duas disseram que pesquisadores, testando modelos não lançados, acharam separadamente fraquezas na matemática de parte da criptografia da internet. Sem ameaça imediata, segundo elas; padrões pós-quânticos do NIST não afetados; migração própria até o 1º semestre de 2027.",
+          "fontes": [
+            {
+              "nome": "Declaração conjunta",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "nome": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            }
+          ],
+          "edicao": "2026-12-07"
+        },
+        {
+          "data": "2026-12-07",
+          "checagem": "nao_confirmado",
+          "titulo": "Rumor: ataque mais eficiente a curvas elípticas",
+          "texto": "Circula no X um ataque com custo próximo a 2 elevado a n/3. Nenhuma fonte primária confirma.",
+          "fontes": [
+            {
+              "nome": "@P3b7_ no X",
+              "url": "https://x.com/P3b7_/status/2129152247799947571"
+            }
+          ],
+          "edicao": "2026-12-07"
+        },
+        {
+          "data": "2026-12-08",
+          "checagem": "nao_confirmado",
+          "titulo": "IA achou falha em curvas elípticas que não exige computador quântico, diz o NYT",
+          "texto": "Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque matemático sério a curvas elípticas. Algumas fontes dizem que é prático; uma diz que só uma versão mais fraca do padrão parece afetada. As empresas não comentaram. A reportagem é confirmada; o alcance do ataque, não.",
+          "fontes": [
+            {
+              "nome": "The Block, resumindo o NYT",
+              "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-08",
+          "checagem": "confirmado",
+          "titulo": "Anthropic proíbe uso do Claude para atacar criptografia em uso",
+          "texto": "A política de uso passou a vetar métodos novos para quebrar criptografia amplamente usada e a resolução dos problemas matemáticos que a sustentam. Travas ativas em todos os modelos de ponta da empresa.",
+          "fontes": [
+            {
+              "nome": "Anthropic, changelog",
+              "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-10",
+          "checagem": "nao_confirmado",
+          "titulo": "Custo do ataque estimado em centenas de milhões a bilhões de dólares",
+          "texto": "Segundo relato do New York Times, pesquisadores estimaram esse custo para executar o ataque em computadores comuns: fora do alcance de criminosos comuns, ao alcance de Estados. As empresas não confirmaram, e a curva afetada segue sem nome.",
+          "fontes": [
+            {
+              "nome": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/anthropic-ai-encryption-attack-cost-billions"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-11",
+          "checagem": "confirmado",
+          "titulo": "Congresso dos EUA quer US$ 2 bilhões para a NSA depois de reuniões sigilosas sobre IA e criptografia",
+          "texto": "Parlamentares saíram de reuniões fechadas sobre o uso de IA para achar falhas em criptografia e passaram a defender US$ 2 bilhões a mais para a NSA, segundo o Politico. OpenAI e Anthropic também apresentaram suas descobertas a deputados na quarta (09/12). O projeto de orçamento provisório aprovado pela Câmara inclui US$ 2 bilhões para cibersegurança e IA na Defesa e ainda depende do Senado.",
+          "fontes": [
+            {
+              "nome": "Politico via Yahoo",
+              "url": "https://www.yahoo.com/news/politics/articles/congress-asks-billions-nsa-encryption-011936872.html"
+            },
+            {
+              "nome": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
     },
     {
-     "data": "2026-12-08",
-     "checagem": "nao_confirmado",
-     "titulo": "IA achou falha em curvas elípticas que não exige computador quântico, diz o NYT",
-     "texto": "Anthropic achou em outubro, e a OpenAI reproduziu em novembro, um ataque matemático sério a curvas elípticas. Algumas fontes dizem que é prático; uma diz que só uma versão mais fraca do padrão parece afetada. As empresas não comentaram. A reportagem é confirmada; o alcance do ataque, não.",
-     "fontes": [
-      {
-       "nome": "The Block, resumindo o NYT",
-       "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
-      }
-     ],
-     "edicao": "2026-12-14"
+      "id": "abc-alpoge",
+      "pergunta": "Alpöge provou a conjectura abc com o Claude?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "Só os enunciados foram publicados, sem as provas.",
+      "aberta_em": "2026-12-08",
+      "historico": [
+        {
+          "data": "2026-12-08",
+          "checagem": "nao_confirmado",
+          "titulo": "Alpöge diz ter provado a conjectura abc com o Claude",
+          "texto": "Ele e um colega anônimo dizem ter obtido abc sobre corpos de números, Roth e Mordell efetivos e Vojta. Publicou 41 enunciados em Lean, todos sem prova.",
+          "fontes": [
+            {
+              "nome": "Post de Alpöge",
+              "url": "https://x.com/__alpoge__/status/2130080183470411888"
+            },
+            {
+              "nome": "i10x",
+              "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-12",
+          "checagem": "nao_confirmado",
+          "titulo": "OpenAI publica a própria prova de abc; a de Alpöge segue sem texto",
+          "texto": "A OpenAI pôs no GitHub um manuscrito com prova declarada de abc, cinco dias depois do anúncio de Alpöge. As provas de Alpöge continuam sem publicação, e não está claro quanto o trabalho dele influenciou o da OpenAI.",
+          "fontes": [
+            {
+              "nome": "Runtime Wire",
+              "url": "https://runtimewire.com/article/openai-claims-proofs-of-12-open-problems-in-new-math-repository-release"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
     },
     {
-     "data": "2026-12-08",
-     "checagem": "confirmado",
-     "titulo": "Anthropic proíbe uso do Claude para atacar criptografia em uso",
-     "texto": "A política de uso passou a vetar métodos novos para quebrar criptografia amplamente usada e a resolução dos problemas matemáticos que a sustentam. Travas ativas em todos os modelos de ponta da empresa.",
-     "fontes": [
-      {
-       "nome": "Anthropic, changelog",
-       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-      }
-     ],
-     "edicao": "2026-12-14"
+      "id": "poincare-4d",
+      "pergunta": "A OpenAI derrubou a conjectura de Poincaré em 4 dimensões?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "confirmada",
+      "situacao": "Confirmada: a prova formal da existência de uma esfera exótica passou em verificadores independentes e foi aceita por especialista. A alegação de infinitas esferas e a rota por Khovanov ainda não foram conferidas.",
+      "aberta_em": "2026-12-07",
+      "historico": [
+        {
+          "data": "2026-12-07",
+          "checagem": "nao_confirmado",
+          "titulo": "OpenAI diz ter derrubado a conjectura de Poincaré em 4 dimensões",
+          "texto": "Seis manuscritos de um modelo não lançado afirmam existir infinitas esferas exóticas em 4D. A formalização em Lean cobre só uma das rotas.",
+          "fontes": [
+            {
+              "nome": "Nature",
+              "url": "https://www.nature.com/articles/d41586-026-03994-0"
+            },
+            {
+              "nome": "Repositório openai/math",
+              "url": "https://github.com/openai/math"
+            }
+          ],
+          "edicao": "2026-12-07"
+        },
+        {
+          "data": "2026-12-07",
+          "checagem": "confirmado",
+          "titulo": "Prova formal passa em checagens independentes",
+          "texto": "A prova em Lean de que existe uma esfera exótica em 4D foi aceita por três verificadores, entrou como conjectura derrubada no catálogo do Google DeepMind e foi aceita por Qiuyu Ren, de Stanford, que pesquisa o tema. A rota por Khovanov e as infinitas esferas seguem sem conferência.",
+          "fontes": [
+            {
+              "nome": "Blog de Qiuyu Ren (Stanford)",
+              "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+            },
+            {
+              "nome": "WinBuzzer",
+              "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
     },
     {
-     "data": "2026-12-10",
-     "checagem": "nao_confirmado",
-     "titulo": "Custo do ataque estimado em centenas de milhões a bilhões de dólares",
-     "texto": "Segundo relato do New York Times, pesquisadores estimaram esse custo para executar o ataque em computadores comuns: fora do alcance de criminosos comuns, ao alcance de Estados. As empresas não confirmaram, e a curva afetada segue sem nome.",
-     "fontes": [
-      {
-       "nome": "Crypto Briefing",
-       "url": "https://cryptobriefing.com/anthropic-ai-encryption-attack-cost-billions"
-      }
-     ],
-     "edicao": "2026-12-14"
+      "id": "subespaco-invariante",
+      "pergunta": "O Claude resolveu o problema do subespaço invariante?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "Prova aceita por verificadores automáticos e lida com simpatia por Terence Tao, que não conferiu o passo central; falta revisão por pares.",
+      "aberta_em": "2026-12-07",
+      "historico": [
+        {
+          "data": "2026-12-06",
+          "checagem": "nao_confirmado",
+          "titulo": "Terence Tao lê a prova em vídeo e diz que pode aceitá-la, com ressalvas",
+          "texto": "Numa leitura de pouco mais de uma hora, Tao disse aceitar que existe um contraexemplo e chamou a construção de bastante elementar, mas avisou que não conferiu o passo central nem o código em Lean. Não é revisão por pares.",
+          "fontes": [
+            {
+              "nome": "Transcrição da leitura",
+              "url": "https://sozai.app/transcript/negative-answer-invariant-subspace-problem/"
+            },
+            {
+              "nome": "NeoTeo",
+              "url": "https://www.neoteo.com/en/claude-invariant-subspace-proof-terence-taos-reported-reading-is-not-peer-review"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-07",
+          "checagem": "nao_confirmado",
+          "titulo": "Claude propõe contraexemplo ao problema do subespaço invariante",
+          "texto": "Artigo de 5 páginas com prova em Lean aceita por três verificadores; sem revisão humana.",
+          "fontes": [
+            {
+              "nome": "Four Week MBA",
+              "url": "https://fourweekmba.com/ai-claude-paper-claims-to-settle-the-invariant-subspace-problem/"
+            }
+          ],
+          "edicao": "2026-12-07"
+        }
+      ]
     },
     {
-     "data": "2026-12-11",
-     "checagem": "confirmado",
-     "titulo": "Congresso dos EUA quer US$ 2 bilhões para a NSA depois de reuniões sigilosas sobre IA e criptografia",
-     "texto": "Parlamentares saíram de reuniões fechadas sobre o uso de IA para achar falhas em criptografia e passaram a defender US$ 2 bilhões a mais para a NSA, segundo o Politico. OpenAI e Anthropic também apresentaram suas descobertas a deputados na quarta (09/12). O projeto de orçamento provisório aprovado pela Câmara inclui US$ 2 bilhões para cibersegurança e IA na Defesa e ainda depende do Senado.",
-     "fontes": [
-      {
-       "nome": "Politico via Yahoo",
-       "url": "https://www.yahoo.com/news/politics/articles/congress-asks-billions-nsa-encryption-011936872.html"
-      },
-      {
-       "nome": "Bitcoin Magazine",
-       "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa"
-      }
-     ],
-     "edicao": "2026-12-14"
+      "id": "minimax-m4",
+      "pergunta": "O MiniMax M4 quebrou esquemas criptográficos modernos?",
+      "categoria": "quantica",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "exagerada",
+      "situacao": "Encerrada como exagerada: o M4 achou falhas reais, mas em candidatos antigos e esquemas acadêmicos fora de uso; nenhuma criptografia em produção foi afetada, segundo a própria empresa.",
+      "aberta_em": "2026-12-08",
+      "historico": [
+        {
+          "data": "2026-11-20",
+          "checagem": "exagerado",
+          "titulo": "Alvos já nomeados pela MiniMax são candidatos antigos e esquemas acadêmicos",
+          "texto": "Em pesquisa anterior, o modelo interno da empresa quebrou candidatos antigos do NIST, como ROLLO-I e LAC-128, e esquemas acadêmicos como COLM e ARADI, com código publicado. A própria MiniMax diz que nenhum padrão em uso é afetado; não houve reprodução independente.",
+          "fontes": [
+            {
+              "nome": "MiniMax",
+              "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
+            },
+            {
+              "nome": "FourWeekMBA",
+              "url": "https://fourweekmba.com/ai-minimax-says-its-ai-broke-4-old-nist-crypto-candidates/"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-07",
+          "checagem": "confirmado",
+          "titulo": "MiniMax adia os pesos abertos do M4",
+          "texto": "O chefe de segurança da empresa disse ao South China Morning Post que a liberação do modelo foi adiada e que a criptoanálise avançada fica restrita a pesquisadores e instituições qualificados. Os esquemas quebrados pelo M4 seguem sem nome.",
+          "fontes": [
+            {
+              "nome": "South China Morning Post",
+              "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+            },
+            {
+              "nome": "Hardware Busters",
+              "url": "https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move/"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-08",
+          "checagem": "nao_confirmado",
+          "titulo": "MiniMax diz que modelo M4 quebrou esquemas criptográficos modernos",
+          "texto": "No anúncio de 03/12, a empresa chinesa diz que o M4 quebrou vários esquemas revisados por pares e limitou essa capacidade na versão pública. Os esquemas não foram nomeados.",
+          "fontes": [
+            {
+              "nome": "MiniMax",
+              "url": "https://minimax.io/blog/m4"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-13",
+          "checagem": "exagerado",
+          "titulo": "Relatório técnico mostra que os alvos eram esquemas fora de uso",
+          "texto": "O relatório lista candidatos antigos do NIST (ROLLO-I, LOCKER), candidatas ao SHA-3 (Waterfall, Blender-256) e esquemas acadêmicos (COLM, ARADI). A MiniMax diz que nada disso afeta criptografia padronizada ou em produção.",
+          "fontes": [
+            {
+              "nome": "MiniMax",
+              "url": "https://minimax.io/blog/m4"
+            },
+            {
+              "nome": "MiniMax, pesquisa de criptoanálise",
+              "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
+            },
+            {
+              "nome": "Concordia AI, Brief #34",
+              "url": "https://aisafetychina.substack.com/p/brief-34-is-ai-breaking-cryptography"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "einstein-ia",
+      "pergunta": "O ataque ao Hospital Albert Einstein foi coordenado por IA?",
+      "categoria": "ciber",
+      "conexoes": [],
+      "status": "em_aberto",
+      "situacao": "O vazamento foi confirmado pelo hospital; o uso de IA no ataque segue sem confirmação.",
+      "aberta_em": "2026-12-07",
+      "historico": [
+        {
+          "data": "2026-12-07",
+          "checagem": "nao_confirmado",
+          "titulo": "Hospital Albert Einstein investiga suposto ataque coordenado por IA",
+          "texto": "Criminosos dizem ter 164 GB de dados; vazamento e uso de IA não confirmados.",
+          "fontes": [
+            {
+              "nome": "Baguete",
+              "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
+            }
+          ],
+          "edicao": "2026-12-07"
+        },
+        {
+          "data": "2026-12-09",
+          "checagem": "confirmado",
+          "titulo": "Einstein confirma acesso indevido e retirada de dados",
+          "texto": "O hospital confirmou que criminosos acessaram e retiraram dados de parte de sua base, incluindo dados cadastrais e de saúde, após extorsão recebida em 02/12. A nota não menciona IA, e os números do grupo criminoso não foram confirmados.",
+          "fontes": [
+            {
+              "nome": "SBT News",
+              "url": "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "pwc-nvidia",
+      "pergunta": "A PwC vai deixar de auditar a Nvidia?",
+      "categoria": "negocios",
+      "conexoes": [],
+      "status": "em_aberto",
+      "situacao": "A PwC segue como auditora até agora, mas a própria Nvidia diz que o parecer dela sobre os controles de 2026 não vale mais; a renúncia continua sem confirmação.",
+      "aberta_em": "2026-12-09",
+      "historico": [
+        {
+          "data": "2026-12-09",
+          "checagem": "nao_confirmado",
+          "titulo": "PwC estaria pensando em deixar a auditoria da Nvidia",
+          "texto": "Uma casa de pesquisa citada pela Crypto Briefing diz que a PwC, auditora da Nvidia desde 2004, avalia renunciar. Nem a PwC nem a Nvidia comentaram. O pano de fundo é real: em 03/12 a Nvidia disse que as avaliações anteriores dos controles internos não valem mais e atrasou o balanço trimestral, com prazo até 09/12. Fonte única e sem confirmação das partes; os fatos de contexto estão no documento entregue à SEC.",
+          "fontes": [
+            {
+              "nome": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/pwc-reportedly-weighs-resigning-nvidia-auditor/"
+            },
+            {
+              "nome": "Nvidia na SEC (NT 10-Q)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+            }
+          ],
+          "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-09",
+          "checagem": "confirmado",
+          "titulo": "Nvidia entrega o 10-Q; parecer da PwC sobre controles perde validade",
+          "texto": "No balanço entregue em 09/12, a Nvidia diz que o parecer da PwC sobre a eficácia dos controles internos do ano fiscal de 2026 não deve mais ser considerado. O documento não fala em troca de auditor, e nenhuma renúncia da PwC foi comunicada até a noite de 09/12.",
+          "fontes": [
+            {
+              "nome": "Nvidia, 10-Q na SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+            }
+          ],
+          "edicao": "2026-12-14"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "abc-alpoge",
-   "pergunta": "Alpöge provou a conjectura abc com o Claude?",
-   "categoria": "ciencia",
-   "conexoes": [
-    "modelos"
-   ],
-   "status": "em_aberto",
-   "situacao": "Só os enunciados foram publicados, sem as provas.",
-   "aberta_em": "2026-12-08",
-   "historico": [
-    {
-     "data": "2026-12-08",
-     "checagem": "nao_confirmado",
-     "titulo": "Alpöge diz ter provado a conjectura abc com o Claude",
-     "texto": "Ele e um colega anônimo dizem ter obtido abc sobre corpos de números, Roth e Mordell efetivos e Vojta. Publicou 41 enunciados em Lean, todos sem prova.",
-     "fontes": [
-      {
-       "nome": "Post de Alpöge",
-       "url": "https://x.com/__alpoge__/status/2130080183470411888"
-      },
-      {
-       "nome": "i10x",
-       "url": "https://i10x.ai/news/abc-conjecture-proof-claim-claude-levent-alpoge-what-is-out"
-      }
-     ],
-     "edicao": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "poincare-4d",
-   "pergunta": "A OpenAI derrubou a conjectura de Poincaré em 4 dimensões?",
-   "categoria": "ciencia",
-   "conexoes": [
-    "modelos"
-   ],
-   "status": "confirmada",
-   "situacao": "Confirmada: a prova formal da existência de uma esfera exótica passou em verificadores independentes e foi aceita por especialista. A alegação de infinitas esferas e a rota por Khovanov ainda não foram conferidas.",
-   "aberta_em": "2026-12-07",
-   "historico": [
-    {
-     "data": "2026-12-07",
-     "checagem": "nao_confirmado",
-     "titulo": "OpenAI diz ter derrubado a conjectura de Poincaré em 4 dimensões",
-     "texto": "Seis manuscritos de um modelo não lançado afirmam existir infinitas esferas exóticas em 4D. A formalização em Lean cobre só uma das rotas.",
-     "fontes": [
-      {
-       "nome": "Nature",
-       "url": "https://www.nature.com/articles/d41586-026-03994-0"
-      },
-      {
-       "nome": "Repositório openai/math",
-       "url": "https://github.com/openai/math"
-      }
-     ],
-     "edicao": "2026-12-07"
-    },
-    {
-     "data": "2026-12-07",
-     "checagem": "confirmado",
-     "titulo": "Prova formal passa em checagens independentes",
-     "texto": "A prova em Lean de que existe uma esfera exótica em 4D foi aceita por três verificadores, entrou como conjectura derrubada no catálogo do Google DeepMind e foi aceita por Qiuyu Ren, de Stanford, que pesquisa o tema. A rota por Khovanov e as infinitas esferas seguem sem conferência.",
-     "fontes": [
-      {
-       "nome": "Blog de Qiuyu Ren (Stanford)",
-       "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
-      },
-      {
-       "nome": "WinBuzzer",
-       "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
-      }
-     ],
-     "edicao": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "subespaco-invariante",
-   "pergunta": "O Claude resolveu o problema do subespaço invariante?",
-   "categoria": "ciencia",
-   "conexoes": [
-    "modelos"
-   ],
-   "status": "em_aberto",
-   "situacao": "Prova aceita por verificadores automáticos e lida com simpatia por Terence Tao, que não conferiu o passo central; falta revisão por pares.",
-   "aberta_em": "2026-12-07",
-   "historico": [
-    {
-     "data": "2026-12-06",
-     "checagem": "nao_confirmado",
-     "titulo": "Terence Tao lê a prova em vídeo e diz que pode aceitá-la, com ressalvas",
-     "texto": "Numa leitura de pouco mais de uma hora, Tao disse aceitar que existe um contraexemplo e chamou a construção de bastante elementar, mas avisou que não conferiu o passo central nem o código em Lean. Não é revisão por pares.",
-     "fontes": [
-      {
-       "nome": "Transcrição da leitura",
-       "url": "https://sozai.app/transcript/negative-answer-invariant-subspace-problem/"
-      },
-      {
-       "nome": "NeoTeo",
-       "url": "https://www.neoteo.com/en/claude-invariant-subspace-proof-terence-taos-reported-reading-is-not-peer-review"
-      }
-     ],
-     "edicao": "2026-12-14"
-    },
-    {
-     "data": "2026-12-07",
-     "checagem": "nao_confirmado",
-     "titulo": "Claude propõe contraexemplo ao problema do subespaço invariante",
-     "texto": "Artigo de 5 páginas com prova em Lean aceita por três verificadores; sem revisão humana.",
-     "fontes": [
-      {
-       "nome": "Four Week MBA",
-       "url": "https://fourweekmba.com/ai-claude-paper-claims-to-settle-the-invariant-subspace-problem/"
-      }
-     ],
-     "edicao": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "id": "minimax-m4",
-   "pergunta": "O MiniMax M4 quebrou esquemas criptográficos modernos?",
-   "categoria": "quantica",
-   "conexoes": [
-    "modelos"
-   ],
-   "status": "em_aberto",
-   "situacao": "Os alvos que a empresa já nomeou são candidatos antigos do NIST e esquemas acadêmicos, fora de uso; o M4 não detalhou os seus, e a MiniMax adiou os pesos abertos e restringiu a criptoanálise a pesquisadores qualificados.",
-   "aberta_em": "2026-12-08",
-   "historico": [
-    {
-     "data": "2026-11-20",
-     "checagem": "exagerado",
-     "titulo": "Alvos já nomeados pela MiniMax são candidatos antigos e esquemas acadêmicos",
-     "texto": "Em pesquisa anterior, o modelo interno da empresa quebrou candidatos antigos do NIST, como ROLLO-I e LAC-128, e esquemas acadêmicos como COLM e ARADI, com código publicado. A própria MiniMax diz que nenhum padrão em uso é afetado; não houve reprodução independente.",
-     "fontes": [
-      {
-       "nome": "MiniMax",
-       "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"
-      },
-      {
-       "nome": "FourWeekMBA",
-       "url": "https://fourweekmba.com/ai-minimax-says-its-ai-broke-4-old-nist-crypto-candidates/"
-      }
-     ],
-     "edicao": "2026-12-14"
-    },
-    {
-     "data": "2026-12-07",
-     "checagem": "confirmado",
-     "titulo": "MiniMax adia os pesos abertos do M4",
-     "texto": "O chefe de segurança da empresa disse ao South China Morning Post que a liberação do modelo foi adiada e que a criptoanálise avançada fica restrita a pesquisadores e instituições qualificados. Os esquemas quebrados pelo M4 seguem sem nome.",
-     "fontes": [
-      {
-       "nome": "South China Morning Post",
-       "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
-      },
-      {
-       "nome": "Hardware Busters",
-       "url": "https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move/"
-      }
-     ],
-     "edicao": "2026-12-14"
-    },
-    {
-     "data": "2026-12-08",
-     "checagem": "nao_confirmado",
-     "titulo": "MiniMax diz que modelo M4 quebrou esquemas criptográficos modernos",
-     "texto": "No anúncio de 03/12, a empresa chinesa diz que o M4 quebrou vários esquemas revisados por pares e limitou essa capacidade na versão pública. Os esquemas não foram nomeados.",
-     "fontes": [
-      {
-       "nome": "MiniMax",
-       "url": "https://minimax.io/blog/m4"
-      }
-     ],
-     "edicao": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "einstein-ia",
-   "pergunta": "O ataque ao Hospital Albert Einstein foi coordenado por IA?",
-   "categoria": "ciber",
-   "conexoes": [],
-   "status": "em_aberto",
-   "situacao": "O vazamento foi confirmado pelo hospital; o uso de IA no ataque segue sem confirmação.",
-   "aberta_em": "2026-12-07",
-   "historico": [
-    {
-     "data": "2026-12-07",
-     "checagem": "nao_confirmado",
-     "titulo": "Hospital Albert Einstein investiga suposto ataque coordenado por IA",
-     "texto": "Criminosos dizem ter 164 GB de dados; vazamento e uso de IA não confirmados.",
-     "fontes": [
-      {
-       "nome": "Baguete",
-       "url": "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
-      }
-     ],
-     "edicao": "2026-12-07"
-    },
-    {
-     "data": "2026-12-09",
-     "checagem": "confirmado",
-     "titulo": "Einstein confirma acesso indevido e retirada de dados",
-     "texto": "O hospital confirmou que criminosos acessaram e retiraram dados de parte de sua base, incluindo dados cadastrais e de saúde, após extorsão recebida em 02/12. A nota não menciona IA, e os números do grupo criminoso não foram confirmados.",
-     "fontes": [
-      {
-       "nome": "SBT News",
-       "url": "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico"
-      }
-     ],
-     "edicao": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "pwc-nvidia",
-   "pergunta": "A PwC vai deixar de auditar a Nvidia?",
-   "categoria": "negocios",
-   "conexoes": [],
-   "status": "em_aberto",
-   "situacao": "A PwC segue como auditora até agora, mas a própria Nvidia diz que o parecer dela sobre os controles de 2026 não vale mais; a renúncia continua sem confirmação.",
-   "aberta_em": "2026-12-09",
-   "historico": [
-    {
-     "data": "2026-12-09",
-     "checagem": "nao_confirmado",
-     "titulo": "PwC estaria pensando em deixar a auditoria da Nvidia",
-     "texto": "Uma casa de pesquisa citada pela Crypto Briefing diz que a PwC, auditora da Nvidia desde 2004, avalia renunciar. Nem a PwC nem a Nvidia comentaram. O pano de fundo é real: em 03/12 a Nvidia disse que as avaliações anteriores dos controles internos não valem mais e atrasou o balanço trimestral, com prazo até 09/12. Fonte única e sem confirmação das partes; os fatos de contexto estão no documento entregue à SEC.",
-     "fontes": [
-      {
-       "nome": "Crypto Briefing",
-       "url": "https://cryptobriefing.com/pwc-reportedly-weighs-resigning-nvidia-auditor/"
-      },
-      {
-       "nome": "Nvidia na SEC (NT 10-Q)",
-       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
-      }
-     ],
-     "edicao": "2026-12-14"
-    },
-    {
-     "data": "2026-12-09",
-     "checagem": "confirmado",
-     "titulo": "Nvidia entrega o 10-Q; parecer da PwC sobre controles perde validade",
-     "texto": "No balanço entregue em 09/12, a Nvidia diz que o parecer da PwC sobre a eficácia dos controles internos do ano fiscal de 2026 não deve mais ser considerado. O documento não fala em troca de auditor, e nenhuma renúncia da PwC foi comunicada até a noite de 09/12.",
-     "fontes": [
-      {
-       "nome": "Nvidia, 10-Q na SEC",
-       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
-      }
-     ],
-     "edicao": "2026-12-14"
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,41 +1,50 @@
 {
- "edicoes": [
-  {
-   "id": "2026-12-14",
-   "titulo": "Radar IA & Economia — semana 07 a 13/12/2026 (em andamento, até 11/12)",
-   "periodo": {
-    "inicio": "2026-12-07",
-    "fim": "2026-12-13",
-    "atualizado_ate": "2026-12-11"
-   },
-   "resumo": "IA acha falha em curvas elípticas e a Anthropic barra o uso do Claude para isso; ajuste fiscal é promulgado e vai à sanção, com efeito menor que o anunciado; IPCA passa do teto, Fed sobe e o petróleo cai 6% com novo governo em Israel."
-  },
-  {
-   "id": "2026-12-07",
-   "titulo": "Radar IA & Economia — semana 30/11 a 06/12/2026",
-   "periodo": {
-    "inicio": "2026-11-30",
-    "fim": "2026-12-06"
-   },
-   "resumo": "OpenAI e Anthropic confirmam fraquezas em criptografia em uso; bitcoin despenca e cibersegurança dispara."
-  },
-  {
-   "id": "2026-11-30",
-   "titulo": "Radar IA & Economia — semana 23 a 29/11/2026",
-   "periodo": {
-    "inicio": "2026-11-23",
-    "fim": "2026-11-29"
-   },
-   "resumo": "CMN e BC mudam a cessão de crédito para FIDCs; rumor do RSA perde força."
-  },
-  {
-   "id": "2026-11-23",
-   "titulo": "Radar IA & Economia — semana 16 a 22/11/2026",
-   "periodo": {
-    "inicio": "2026-11-16",
-    "fim": "2026-11-22"
-   },
-   "resumo": "Prova da Hipótese de Riemann em Lean; IPO da Anthropic; reguladores cobram migração pós-quântica."
-  }
- ]
+  "edicoes": [
+    {
+      "id": "2026-12-21",
+      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 14/12)",
+      "periodo": {
+        "inicio": "2026-12-14",
+        "fim": "2026-12-20",
+        "atualizado_ate": "2026-12-14"
+      },
+      "resumo": "OpenAI, Google e DeepSeek lançam agentes que operam o computador; STF caminha para manter o fim da escala 6x1 em 16/12; Lula fala em bolha de IA no G20."
+    },
+    {
+      "id": "2026-12-14",
+      "titulo": "Radar IA & Economia — semana 07 a 13/12/2026",
+      "periodo": {
+        "inicio": "2026-12-07",
+        "fim": "2026-12-13"
+      },
+      "resumo": "IA aponta falha em curvas elípticas e a Anthropic barra o uso do Claude para isso; OpenAI diz ter provado abc e Riemann estendida; ajuste fiscal sai menor que o anunciado; Fed sobe e o IPCA passa do teto."
+    },
+    {
+      "id": "2026-12-07",
+      "titulo": "Radar IA & Economia — semana 30/11 a 06/12/2026",
+      "periodo": {
+        "inicio": "2026-11-30",
+        "fim": "2026-12-06"
+      },
+      "resumo": "OpenAI e Anthropic confirmam fraquezas em criptografia em uso; bitcoin despenca e cibersegurança dispara."
+    },
+    {
+      "id": "2026-11-30",
+      "titulo": "Radar IA & Economia — semana 23 a 29/11/2026",
+      "periodo": {
+        "inicio": "2026-11-23",
+        "fim": "2026-11-29"
+      },
+      "resumo": "CMN e BC mudam a cessão de crédito para FIDCs; rumor do RSA perde força."
+    },
+    {
+      "id": "2026-11-23",
+      "titulo": "Radar IA & Economia — semana 16 a 22/11/2026",
+      "periodo": {
+        "inicio": "2026-11-16",
+        "fim": "2026-11-22"
+      },
+      "resumo": "Prova da Hipótese de Riemann em Lean; IPO da Anthropic; reguladores cobram migração pós-quântica."
+    }
+  ]
 }

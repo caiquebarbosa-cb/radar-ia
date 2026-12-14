@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-21",
+  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 14/12)",
+  "periodo": {
+    "inicio": "2026-12-14",
+    "fim": "2026-12-20",
+    "atualizado_ate": "2026-12-14"
+  },
+  "publicado_em": "2026-12-14",
+  "destaques": [
+    {
+      "titulo": "Agentes que mexem no computador viram produto de massa",
+      "texto": "Em 14/12, a OpenAI lançou o Skydive, que opera o Mac por voz, o Google lançou de graça um agente do Gemini que age no Gmail, na Agenda e na web, e a DeepSeek soltou com pesos abertos um modelo que também opera o computador. Os ganhos de velocidade são das próprias empresas."
+    },
+    {
+      "titulo": "Fim da escala 6x1 deve começar na quarta",
+      "texto": "O STF tem 3 votos a 0 para manter a jornada de 42 horas e duas folgas a partir de 16/12. O julgamento virtual termina às 23h59 de 15/12."
+    },
+    {
+      "titulo": "G20 abre com alerta de Lula sobre bolha de IA",
+      "texto": "Na cúpula de Miami, Lula falou em bolha de IA e chamou a desregulação de \"receita para a catástrofe\". A declaração final e o jantar de Trump com Xi ficam para 15/12."
+    }
+  ],
+  "itens": [
+    {
+      "categoria": "modelos",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "OpenAI e Google lançam no mesmo dia agentes que operam o computador e os aplicativos do usuário",
+      "o_que": "Em 14/12, a OpenAI lançou o Skydive no app do ChatGPT para Mac: o modelo vê a tela em vídeo contínuo, recebe ordens por voz ou texto e clica e digita sozinho, segundo a empresa 17 vezes mais rápido que o recurso anterior de uso do computador (26 vezes no modo mais caro). Começa pelos planos Pro, fora da Europa, e Business Premium. No mesmo dia, a OpenAI juntou o ChatGPT Work ao ChatGPT, e o Google lançou de graça, nos EUA, Canadá, Austrália e Coreia do Sul, um novo agente do Gemini que cuida de tarefas no Gmail, na Agenda, no Drive e na web numa conversa contínua.",
+      "por_que": "A disputa saiu do chat e foi para a execução de tarefas no computador e nas contas do usuário. Para empresas do mercado financeiro, isso traz de volta a pergunta de controle: que agente pode ver telas, acessar e-mail e agir em sistemas internos, e com qual registro do que foi feito.",
+      "nota_checagem": "Os ganhos de velocidade são medidos pelas próprias empresas, sem avaliação independente.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "OpenAI no X",
+          "url": "https://x.com/OpenAI/status/2132557293476823050"
+        },
+        {
+          "nome": "Comunidade de desenvolvedores da OpenAI",
+          "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"
+        },
+        {
+          "nome": "Google, blog",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "nome": "Engadget",
+          "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+        }
+      ]
+    },
+    {
+      "categoria": "modelos",
+      "conexoes": [
+        "pesquisa"
+      ],
+      "titulo": "DeepSeek solta com pesos abertos um modelo que também opera o computador",
+      "o_que": "Em 14/12, a DeepSeek lançou o V4.1-Flash-1214 na web, no app e na API, com pesos abertos sob licença MIT. O modelo chama várias ferramentas ao mesmo tempo, o que encurta tarefas de agente, e passa a operar aplicativos de computador quando o usuário autoriza. O preço e o nome do modelo na API não mudaram.",
+      "por_que": "Uma capacidade que as americanas vendem como recurso pago chega, no mesmo dia, em modelo aberto e barato. Isso pressiona preço e facilita rodar agentes dentro de casa, sem mandar dados para fora.",
+      "nota_checagem": "Os resultados de testes são da própria DeepSeek; a imprensa especializada nota que o modelo ainda fica atrás dos melhores modelos americanos.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "DeepSeek no X",
+          "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+        },
+        {
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+        },
+        {
+          "nome": "VentureBeat",
+          "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "regulacao",
+        "negocios"
+      ],
+      "titulo": "No G20 de Miami, Lula fala em bolha de IA e chama a desregulação de \"receita para a catástrofe\"",
+      "o_que": "Na abertura da cúpula de líderes do G20, em 14/12, sob presidência americana e sem a África do Sul, Lula disse que pode estar se formando uma bolha ligada à IA, com empresas que se financiam entre si e usam dívida para inflar o valor de mercado. Também criticou tarifas comerciais. Um trecho sobre IA deve entrar na declaração final, prevista para 15/12.",
+      "por_que": "É o governo brasileiro levando ao G20 o mesmo receio que já move o mercado: crédito circular entre empresas de IA e data centers. A cúpula serve ainda de cenário para o encontro de Trump e Xi, de quem depende a trégua comercial que vence em 10/01.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "JOTA",
+          "url": "https://www.jota.info/internacional/no-g20-lula-alerta-para-bolha-no-mercado-de-ia-e-critica-unilateralismo"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/desregulamentacao-da-ia-e-uma-receita-para-a-catastrofe-diz-lula-no-g20"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/g20-em-discurso-lula-critica-tarifas-alerta-para-bolha-da-ia-e-condena-exclusao-da-africa-do-sul/"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "STF tem 3 votos a 0 para manter o fim da escala 6x1 a partir de quarta",
+      "o_que": "O relator Flávio Dino votou no domingo (13) contra adiar a transição, e Alexandre de Moraes e Cármen Lúcia o acompanharam em 14/12. Pelo calendário da Emenda 141/2026, a jornada máxima cai de 44 para 42 horas semanais, com duas folgas, a partir de 16/12. Entidades empresariais e a PGR pediram adiamento; a AGU defende o calendário. O plenário virtual vai até 23h59 de 15/12 e precisa de 6 votos para formar maioria.",
+      "por_que": "Comércio e serviços terão de reorganizar escalas em dias, com efeito em custo de pessoal e na margem de varejo e serviços. Para quem analisa crédito a essas empresas, é custo fixo que muda já no primeiro trimestre.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/470434/stf-dino-vota-por-manter-transicao-da-escala-6x1-a-partir-do-dia-16"
+        },
+        {
+          "nome": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
+        },
+        {
+          "nome": "Jornal GGN",
+          "url": "https://jornalggn.com.br/justica/stf-votos-contra-adiamento-fim-escala-6x/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Bancos do IPO da Anthropic começam a recomendar a ação na véspera do primeiro fim de lock-up",
+      "o_que": "Com o fim do período de silêncio em 14/12, Goldman Sachs, Morgan Stanley, UBS, Wells Fargo e BofA, entre os bancos que coordenaram a oferta, iniciaram cobertura com recomendação de compra. A ação caiu cerca de 3% no pré-mercado: em 15/12, até 303 milhões de ações ficam livres para venda, e o lançamento do Skydive pela OpenAI pesou no mesmo dia.",
+      "por_que": "É o primeiro teste de oferta extra de ações desde o IPO, na semana da entrada no Nasdaq-100 (21/12). Recomendação de quem vendeu a oferta é padrão e não deve ser lida como opinião independente.",
+      "nota_checagem": "O peso dessas ações varia conforme a base: cerca de um quarto das ações em circulação, ou 2,2% do total emitido.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+        },
+        {
+          "nome": "TipRanks",
+          "url": "https://www.tipranks.com/news/anthropic-stock-flooded-with-analyst-buy-ratings-as-lockup-expiry-looms"
+        },
+        {
+          "nome": "FinanceFeeds",
+          "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+        }
+      ]
+    }
+  ],
+  "sinais_x": [
+    {
+      "titulo": "Líderes do G20 \"concordam\" em regular a IA",
+      "texto": "Post de agregador durante a cúpula. Lula defendeu regulação, mas a declaração final só sai em 15/12 e os EUA resistem a esse tipo de texto.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2132560771662094519",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Goldman: recuo forte da IA tiraria 1,6 ponto do PIB americano em 2027",
+      "texto": "Post \"JUST IN\" sem link para o estudo. Não achamos a nota do banco; estudos anteriores do Goldman estimam efeito da IA no PIB bem menor.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2132538826266755570",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Nvidia ajudaria a financiar o data center parado da Anthropic",
+      "texto": "Post \"BREAKING\" sem fonte. Em outubro houve relato de conversas da Nvidia para garantir a dívida da Nscale; a obra parou em 10/12. Nada novo confirmado em 14/12.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2132563273660653846",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Dirigente do Fed pede \"mais algumas\" altas",
+      "texto": "Post sem nome do dirigente. O gráfico de projeções do Fed de 09/12 já aponta duas altas em 2027, e o mercado de previsões dá 78% de chance de alta em janeiro.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2132541127794274807",
+      "checagem": "nao_confirmado"
+    }
+  ],
+  "implicacoes": [],
+  "acompanhar": [
+    "15/12: ata do Copom; fim do lock-up de até 303 milhões de ações da Anthropic; PPI de novembro nos EUA",
+    "15/12: declaração final do G20 e jantar de Trump e Xi Jinping em Miami; a trégua comercial entre EUA e China vence em 10/01",
+    "15/12, 23h59: fim do julgamento virtual do STF sobre o calendário do fim da escala 6x1",
+    "16/12: começa a jornada de 42 horas semanais; vendas no varejo de novembro nos EUA",
+    "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE e do Banco da Inglaterra",
+    "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
+    "21/12: entrada prevista da Anthropic no Nasdaq-100",
+    "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
+    "Revisão por matemáticos dos manuscritos da OpenAI sobre abc e Riemann estendida",
+    "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
+    "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA"
+  ],
+  "glossario": [
+    {
+      "termo": "Uso do computador",
+      "definicao": "Recurso em que o modelo de IA vê a tela e controla mouse e teclado para fazer tarefas no lugar do usuário"
+    },
+    {
+      "termo": "Pesos abertos",
+      "definicao": "Modelo cujos parâmetros são publicados, o que permite rodá-lo em servidor próprio"
+    },
+    {
+      "termo": "Lock-up",
+      "definicao": "Período após a abertura de capital em que acionistas antigos não podem vender suas ações"
+    },
+    {
+      "termo": "Período de silêncio",
+      "definicao": "Prazo após o IPO em que os bancos que coordenaram a oferta não podem publicar análises da empresa"
+    },
+    {
+      "termo": "Escala 5x2",
+      "definicao": "Jornada de cinco dias de trabalho e dois de descanso por semana, que substitui a 6x1"
+    }
+  ]
+}
