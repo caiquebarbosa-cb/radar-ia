@@ -17,8 +17,8 @@
       "texto": "O STF tem 3 votos a 0 para manter a jornada de 42 horas e duas folgas a partir de 16/12. O julgamento virtual termina às 23h59 de 15/12."
     },
     {
-      "titulo": "G20 abre com alerta de Lula sobre bolha de IA",
-      "texto": "Na cúpula de Miami, Lula falou em bolha de IA e chamou a desregulação de \"receita para a catástrofe\". A declaração final e o jantar de Trump com Xi ficam para 15/12."
+      "titulo": "Oracle cresce, mas a carteira encolhe e o caixa queima",
+      "texto": "Em 14/12, a Oracle bateu as estimativas, com receita 38% maior, mas a carteira de contratos caiu de US$ 664 bilhões para US$ 638 bilhões e o fluxo de caixa livre foi de US$ 24,4 bilhões negativos. A empresa só prevê voltar a gerar caixa em 2028."
     }
   ],
   "itens": [
@@ -156,6 +156,137 @@
           "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
         }
       ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Oracle bate as estimativas, mas a carteira de contratos encolhe e o caixa queima US$ 24 bilhões no trimestre",
+      "o_que": "No trimestre encerrado em novembro, divulgado em 14/12, a receita da Oracle subiu 38%, para US$ 22,1 bilhões, com a nuvem de infraestrutura crescendo 146%, e o lucro por ação ajustado ficou em US$ 2,04, acima do esperado. Mas a carteira de contratos a cumprir caiu de US$ 664 bilhões em agosto para US$ 638 bilhões, mesmo com US$ 42 bilhões em contratos novos com Google, Meta e outros, e o fluxo de caixa livre foi de US$ 24,4 bilhões negativos, com investimento de US$ 30,8 bilhões. A empresa prevê investir US$ 90 a 95 bilhões no ano fiscal e só voltar a gerar caixa no segundo semestre do ano fiscal de 2028. No mesmo dia, a Cloudflare fechou contrato de US$ 8,6 bilhões em sete anos com uma empresa americana de IA não identificada.",
+      "por_que": "A Oracle é o termômetro do crédito à infraestrutura de IA: cresce muito, mas financia data centers com dívida enquanto queima caixa. A primeira queda da carteira de contratos é o dado a observar, porque é ela que sustenta a tese de que a demanda vai pagar o investimento.",
+      "nota_checagem": "O comunicado não explica por que a carteira caiu. A ação subiu no pregão estendido logo após o resultado, antes da teleconferência.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Oracle, comunicado de resultados",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "nome": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+        },
+        {
+          "nome": "Cloudflare, comunicado via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-announces-8-6-billion-211500592.html"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Focus eleva a inflação de 2026 pela quarta semana, e no Fed Musalem pede mais altas",
+      "o_que": "No Boletim Focus de 14/12, a mediana para o IPCA de 2026 subiu de 5,18% para 5,20%, a quarta alta seguida; a de 2027 ficou em 5,32%, interrompendo oito semanas de alta. O PIB de 2027 caiu pela nona semana, para 0,70%, e a Selic projetada segue em 13,75% no fim de 2026 e 13% no fim de 2027. Nos EUA, o presidente do Fed de St. Louis, Alberto Musalem, disse que os juros ainda estão baixos e que serão precisas mais altas. O S&P 500 caiu 1,15%, e o Ibovespa recuou 0,98%, a 163.550 pontos, menor nível desde janeiro, com o dólar a R$ 5,77.",
+      "por_que": "Inflação acima do teto com crescimento perdendo força deixa o Copom sem espaço para cortar, e juro americano em alta reforça a pressão sobre câmbio e bolsa. É o pano de fundo da ata do Copom de 15/12.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/"
+        },
+        {
+          "nome": "Central do Varejo",
+          "url": "https://centraldovarejo.com.br/boletim-focus-mercado-preve-inflacao-de-520-em-2026-e-reduz-pib-de-2027/"
+        },
+        {
+          "nome": "Yahoo Finance, cobertura do mercado",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        },
+        {
+          "nome": "Jovem Pan",
+          "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "titulo": "Desvio de chips da Nvidia à China vira briga dentro do governo americano antes de Lutnick depor no Senado",
+      "o_que": "Em 14/12, o secretário do Tesouro, Scott Bessent, culpou o Departamento de Comércio por não ter sancionado a Megaspeed, de Singapura, suspeita de repassar chips da Nvidia à China; o secretário de Comércio, Howard Lutnick, culpou o governo Biden. Lutnick depõe na quinta (17/12) no Comitê Bancário do Senado, e senadores falam em chamar também Bessent e Marco Rubio. Segundo o Washington Post, um grupo liderado por Elizabeth Warren prepara carta pedindo a revogação das licenças da Nvidia para China e Sudeste Asiático. A ação da Nvidia caiu 3,2% no dia.",
+      "por_que": "O tema saiu da esfera policial e virou disputa política, o que aumenta a chance de restrições novas à venda de chips para a Ásia. Isso pesa sobre a receita da Nvidia num momento em que a empresa já enfrenta fraquezas de controle no balanço.",
+      "nota_checagem": "A carta dos senadores ainda é rascunho, e carta não revoga licença: quem decide é o Bureau of Industry and Security, do Comércio.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Spectrum News",
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/14/lutnick-bessent-rubio-nvidia-testimony"
+        },
+        {
+          "nome": "Chip Dispatch, sobre o Washington Post",
+          "url": "https://chipdispatch.com/articles/senators-seek-nvidia-licenses-revoked-for-china-and-southeast-asia"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Athene, seguradora da Apollo, e a corretora AJ Bell relatam invasões; a onda contra financeiras continua",
+      "o_que": "Em 14/12, a Athene, braço de previdência e seguros da Apollo, informou ter detectado em 09/12 acesso indevido a sistemas, incluindo portais de clientes e corretores, que pode envolver dados pessoais de um \"número substancial\" de pessoas. Diz não ter achado perda de recursos de clientes e que segue pagando benefícios. No mesmo dia, a corretora britânica AJ Bell relatou incidente com dados de um pequeno número de clientes.",
+      "por_que": "É mais um caso numa sequência de ataques a gestoras, seguradoras e plataformas de investimento em dezembro (Principal, Hargreaves Lansdown, Munich Re). Para quem administra dados de cotistas e segurados, o vetor recorrente é o portal do cliente e o acesso de terceiros.",
+      "nota_checagem": "Nem a Athene nem a AJ Bell informaram quantas pessoas foram afetadas.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Financial Advisor, com Bloomberg",
+          "url": "https://fa-mag.com/news/athene-cyberattack-hit--substantial-number--of-individuals-89579.html"
+        },
+        {
+          "nome": "WHO13 via Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/athene-says-cyberattack-may-involve-181554124.html"
+        },
+        {
+          "nome": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "titulo": "Regulador bancário dos EUA abre pedidos de licença para emissores de stablecoin, a cinco semanas do prazo do GENIUS Act",
+      "o_que": "Em 14/12, o OCC, que supervisiona os bancos nacionais americanos, passou a receber pedidos de licença de emissores de stablecoin e pedidos de dispensa temporária para quem já emite. A lei GENIUS entra plenamente em vigor em 18/01, e o órgão pede que os emissores atuais solicitem a dispensa o quanto antes. Para ter a proteção temporária, o emissor precisa já operar com governança, compliance e gestão de risco.",
+      "por_que": "É o passo que transforma a lei de stablecoins em regra prática: quem não se licenciar ou não obtiver dispensa até janeiro fica irregular nos EUA. Isso afeta emissores globais que também circulam no Brasil e serve de referência para a regulação do BC sobre ativos virtuais.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "OCC, página do GENIUS Act",
+          "url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
+        },
+        {
+          "nome": "CoinDesk",
+          "url": "https://coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
+        },
+        {
+          "nome": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -194,17 +325,19 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "15/12: ata do Copom; fim do lock-up de até 303 milhões de ações da Anthropic; PPI de novembro nos EUA",
+    "15/12: ata do Copom; fim do lock-up de até 303 milhões de ações da Anthropic; PPI de novembro nos EUA; dados de atividade de novembro na China",
     "15/12: declaração final do G20 e jantar de Trump e Xi Jinping em Miami; a trégua comercial entre EUA e China vence em 10/01",
     "15/12, 23h59: fim do julgamento virtual do STF sobre o calendário do fim da escala 6x1",
     "16/12: começa a jornada de 42 horas semanais; vendas no varejo de novembro nos EUA",
+    "17/12: Howard Lutnick depõe no Comitê Bancário do Senado americano sobre o desvio de chips da Nvidia",
     "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE e do Banco da Inglaterra",
     "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
     "21/12: entrada prevista da Anthropic no Nasdaq-100",
     "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
     "Revisão por matemáticos dos manuscritos da OpenAI sobre abc e Riemann estendida",
     "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
-    "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA"
+    "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
+    "18/01: GENIUS Act em pleno vigor; emissores de stablecoin precisam de licença ou dispensa do OCC"
   ],
   "glossario": [
     {
@@ -226,6 +359,22 @@
     {
       "termo": "Escala 5x2",
       "definicao": "Jornada de cinco dias de trabalho e dois de descanso por semana, que substitui a 6x1"
+    },
+    {
+      "termo": "Carteira de contratos (RPO)",
+      "definicao": "Receita já contratada que a empresa ainda vai reconhecer nos próximos anos"
+    },
+    {
+      "termo": "Fluxo de caixa livre",
+      "definicao": "Caixa gerado pelas operações menos o investimento; negativo quando a empresa investe mais do que gera"
+    },
+    {
+      "termo": "Stablecoin",
+      "definicao": "Criptoativo atrelado a uma moeda, como o dólar, e lastreado em reservas"
+    },
+    {
+      "termo": "GENIUS Act",
+      "definicao": "Lei americana de 2025 que cria regras e licenças para emissores de stablecoin"
     }
   ]
 }
