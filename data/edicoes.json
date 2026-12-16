@@ -2,13 +2,13 @@
   "edicoes": [
     {
       "id": "2026-12-21",
-      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 15/12)",
+      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 16/12)",
       "periodo": {
         "inicio": "2026-12-14",
         "fim": "2026-12-20",
-        "atualizado_ate": "2026-12-15"
+        "atualizado_ate": "2026-12-16"
       },
-      "resumo": "STF mantém o fim da escala 6x1 a partir de 16/12; Nvidia dá até um ano para a Amazon pagar chips e o Dow apaga os ganhos do ano; Câmara aprova o Desenrola 3.0; agentes que operam o computador viram produto de massa."
+      "resumo": "Quatro estados processam laboratórios para parar a IA de fronteira; STF mantém o fim da escala 6x1; Oracle e Nvidia expõem quem financia a IA; agentes que operam o computador chegam ao público."
     },
     {
       "id": "2026-12-14",

@@ -1,16 +1,16 @@
 {
   "id": "2026-12-21",
-  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 15/12)",
+  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 16/12)",
   "periodo": {
     "inicio": "2026-12-14",
     "fim": "2026-12-20",
-    "atualizado_ate": "2026-12-15"
+    "atualizado_ate": "2026-12-16"
   },
   "publicado_em": "2026-12-14",
   "destaques": [
     {
-      "titulo": "Agentes que mexem no computador viram produto de massa",
-      "texto": "Em 14/12, a OpenAI lançou o Skydive, que opera o Mac por voz, o Google lançou de graça um agente do Gemini que age no Gmail, na Agenda e na web, e a DeepSeek soltou com pesos abertos um modelo que também opera o computador. Os ganhos de velocidade são das próprias empresas."
+      "titulo": "Estados vão à Justiça para parar a IA de fronteira",
+      "texto": "Rhode Island, Novo México, Kentucky e New Hampshire processaram nove laboratórios, americanos e chineses, e pedem liminar que suspenda o treino e o lançamento de modelos de alto risco até um auditor independente atestar a segurança."
     },
     {
       "titulo": "Fim da escala 6x1 começa nesta quarta",
@@ -502,6 +502,84 @@
           "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "modelos",
+        "politica"
+      ],
+      "titulo": "Quatro estados americanos processam nove laboratórios e pedem que a Justiça pare o treino de modelos de fronteira",
+      "o_que": "Em 16/12, os procuradores-gerais de Rhode Island, Novo México, Kentucky e New Hampshire, dois republicanos e dois democratas, processaram OpenAI, Anthropic, Google, Meta, SpaceX e as chinesas Alibaba, DeepSeek, Moonshot e Z.ai na Justiça federal de Rhode Island. Pedem uma liminar que suspenda o treino e o lançamento de modelos de \"alto risco\" até um terceiro independente atestar a segurança, com monitores pagos pelas empresas, aviso de incidentes e ao menos 10% da computação para pesquisa de segurança. Não pedem dinheiro.",
+      "por_que": "É a primeira tentativa de frear por via judicial o desenvolvimento dos modelos mais avançados, e une estados dos dois partidos. Se prosperar, mexe no calendário de lançamentos e nos planos de gasto com data centers, que sustentam boa parte da tese das ações de IA.",
+      "nota_checagem": "A tese de \"atividade ultraperigosa\" nunca foi aplicada a software, e não há data de audiência. Os chatbots já lançados não são alvo do pedido.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Nacionale, sobre a reportagem da Axios",
+          "url": "https://www.nacionale.com/en/articles/why-are-states-suing-openai-anthropic-google-meta-halt-frontier-ai-training-lawsuit"
+        },
+        {
+          "nome": "Daily Herald (AP)",
+          "url": "https://www.dailyherald.com/2026/12/16/ai-companies-four-states-lawsuit/"
+        },
+        {
+          "nome": "i10x, sobre o anúncio da procuradoria de Rhode Island",
+          "url": "https://i10x.ai/news/states-sue-ai-companies-openai-anthropic-google-meta-spacex-high-risk-ai-injunction"
+        }
+      ]
+    },
+    {
+      "categoria": "relatorios",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Anthropic: setores expostos à IA, como software e bancos, ganharam 20% de produtividade desde 2022",
+      "o_que": "Em 15/12, o novo relatório do Economic Index da Anthropic estima que a produtividade cresceu 20% desde 2022 nos setores mais expostos à IA, contra 3% nos demais. Até agora, a IA não afetou de forma visível o desemprego nem o salário por hora nos EUA. Na pesquisa com usuários do Claude, os trabalhadores dizem que a IA faria sozinha 44% de suas tarefas, contra 36% antes. Os dados passam a sair todo mês. No mesmo dia, a OpenAI publicou relatório em que as empresas mais avançadas usam agentes no navegador ou no computador sete vezes mais que as típicas.",
+      "por_que": "Bancos aparecem entre os setores de maior ganho, e o efeito no emprego segue abaixo da superfície, o que combina com a hipótese de corte via menos contratações de juniores. A série mensal vira um indicador a acompanhar.",
+      "nota_checagem": "São estudos das próprias empresas, com dados de seus usuários; a atribuição do ganho de produtividade à IA é estimativa.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Anthropic no X",
+          "url": "https://x.com/AnthropicAI/status/2132984863087059173"
+        },
+        {
+          "nome": "Anthropic no X, dados mensais",
+          "url": "https://x.com/AnthropicAI/status/2132984876642996438"
+        },
+        {
+          "nome": "OpenAI no X, Enterprise Signals",
+          "url": "https://x.com/OpenAI/status/2132901997800239446"
+        }
+      ]
+    },
+    {
+      "categoria": "ciencia",
+      "conexoes": [
+        "pesquisa"
+      ],
+      "titulo": "Google prova que tabelas hash precisam de aleatoriedade, encerrando questão de 35 anos",
+      "o_que": "Em 15/12, o Google Research anunciou a prova de que nenhuma estrutura determinística, com memória proporcional ao número de chaves, consegue inserir e consultar em tempo constante, nem em média. Ou seja, as tabelas hash, base de quase todo programa, precisam de funções aleatórias para ter o desempenho que têm. Para um conjunto que não muda, a aleatoriedade não é necessária.",
+      "por_que": "É um resultado de teoria da computação, sem efeito prático imediato, mas fecha uma pergunta clássica e reforça por que sistemas que dependem de hash precisam de boa geração de números aleatórios, assunto que toca segurança e criptografia.",
+      "nota_checagem": "O artigo está no arXiv, ainda sem revisão por pares.",
+      "relevancia": "baixa",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "arXiv",
+          "url": "https://arxiv.org/pdf/2612.15100"
+        },
+        {
+          "nome": "Google Research no X",
+          "url": "https://x.com/GoogleResearch/status/2132923152879759738"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -536,10 +614,51 @@
       "nivel": "C",
       "url": "https://x.com/PolymarketMoney/status/2132541127794274807",
       "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Anthropic passa Broadcom e Meta e vira a 7ª empresa mais valiosa do mundo",
+      "texto": "Posts de agregadores após a ação abrir em alta em 16/12, depois do fim do lock-up. Os números de valor de mercado variam conforme a contagem de ações usada; não achamos fonte primária para o ranking.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2133216409371226557",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Apple e Micron anunciam parceria de US$ 8,5 bilhões para memória feita nos EUA",
+      "texto": "Post \"JUST IN\" sem link. Não achamos comunicado das empresas até agora.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2133207298927423681",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Goldman passa a esperar alta do Fed em janeiro, não em março",
+      "texto": "Post de mercado de previsões. Em novembro, o Goldman já dizia que a alta de março poderia vir em janeiro; a mudança formal não foi confirmada.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2133194579868340734",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Polícia acha US$ 200 milhões em chips da Nvidia roubados em carreta na Califórnia",
+      "texto": "Post \"BREAKING\" sem fonte. Roubos de carga de chips são frequentes na Califórnia, mas não achamos registro policial deste caso.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2133225204381819296",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "WSJ: IA elimina dezenas de milhares de vagas por congelamento de contratações",
+      "texto": "Post atribuído ao WSJ, sem link para a reportagem de hoje. O padrão de corte via menos contratações já aparece em outros estudos e na hipótese sobre o Goldman.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2133200204124017078",
+      "checagem": "nao_confirmado"
     }
   ],
   "implicacoes": [],
   "acompanhar": [
+    "Ação dos quatro estados contra os laboratórios de IA: data de audiência e resposta das empresas",
     "16/12: começa a jornada de 42 horas semanais; vendas no varejo de novembro e prévias de PMI nos EUA",
     "17/12: Howard Lutnick depõe no Comitê Bancário do Senado americano sobre o desvio de chips da Nvidia",
     "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE e do Banco da Inglaterra",
