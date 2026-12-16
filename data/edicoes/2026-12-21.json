@@ -28,7 +28,7 @@
         "negocios"
       ],
       "titulo": "OpenAI e Google lançam no mesmo dia agentes que operam o computador e os aplicativos do usuário",
-      "o_que": "Em 14/12, a OpenAI lançou o Skydive no app do ChatGPT para Mac: o modelo vê a tela em vídeo contínuo, recebe ordens por voz ou texto e clica e digita sozinho, segundo a empresa 17 vezes mais rápido que o recurso anterior de uso do computador (26 vezes no modo mais caro). Começa pelos planos Pro, fora da Europa, e Business Premium. No mesmo dia, a OpenAI juntou o ChatGPT Work ao ChatGPT, e o Google lançou de graça, nos EUA, Canadá, Austrália e Coreia do Sul, um novo agente do Gemini que cuida de tarefas no Gmail, na Agenda, no Drive e na web numa conversa contínua.",
+      "o_que": "Em 14/12, a OpenAI lançou o Skydive no app do ChatGPT para Mac: o modelo vê a tela em vídeo contínuo, recebe ordens por voz ou texto e clica e digita sozinho, segundo a empresa 17 vezes mais rápido que o recurso anterior de uso do computador (26 vezes no modo mais caro). Começa pelos planos Pro, fora da Europa, e Business Premium. No mesmo dia, a OpenAI juntou o ChatGPT Work ao ChatGPT, e o Google lançou de graça, nos EUA, Canadá, Austrália e Coreia do Sul, um novo agente do Gemini que cuida de tarefas no Gmail, na Agenda, no Drive e na web numa conversa contínua. Em 16/12, o Google tornou grátis o uso do computador no app Gemini para Mac e disse que o novo agente já está disponível para todos os usuários.",
       "por_que": "A disputa saiu do chat e foi para a execução de tarefas no computador e nas contas do usuário. Para empresas do mercado financeiro, isso traz de volta a pergunta de controle: que agente pode ver telas, acessar e-mail e agir em sistemas internos, e com qual registro do que foi feito.",
       "nota_checagem": "Os ganhos de velocidade são medidos pelas próprias empresas, sem avaliação independente.",
       "relevancia": "alta",
@@ -50,6 +50,10 @@
         {
           "nome": "Engadget",
           "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/"
+        },
+        {
+          "nome": "Gemini no X",
+          "url": "https://x.com/GeminiApp/status/2133238511910396355"
         }
       ]
     },
@@ -580,6 +584,37 @@
           "url": "https://x.com/GoogleResearch/status/2132923152879759738"
         }
       ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Google lança o Gemini Titanium, modelo de cibersegurança que diz superar OpenAI e Anthropic em achar falhas",
+      "o_que": "Em 16/12, o Google DeepMind apresentou o Gemini Titanium, treinado com a Wiz para achar falhas, testar ataques e escrever correções. No teste SEC-bench Pro, marcou 92,2%, contra 89,9% do GPT-6.3 Astra; no código do Chrome, achou cinco vezes mais falhas confirmadas que modelos concorrentes. O acesso fica restrito a organizações aprovadas, num nível chamado Fairwind Beacon.",
+      "por_que": "Os três grandes laboratórios agora têm modelos próprios para ataque e defesa, poucas semanas depois de o FBI alertar para ferramentas de invasão autônomas. Para bancos e gestoras, o recado é que a janela entre a descoberta de uma falha e o ataque está encolhendo.",
+      "nota_checagem": "Os resultados são do Google e de parceiros; não há avaliação independente.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Google, blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "nome": "Wiz",
+          "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+        },
+        {
+          "nome": "Neowin",
+          "url": "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/"
+        },
+        {
+          "nome": "Google DeepMind no X",
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -653,6 +688,46 @@
       "conta": "Polymarket",
       "nivel": "C",
       "url": "https://x.com/Polymarket/status/2133200204124017078",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Anthropic buscaria US$ 17 bilhões em financiamento para comprar chips da Nvidia",
+      "texto": "Post \"URGENTE\" sem fonte. Há acordos anteriores de computação com apoio da Nvidia, mas nada confirmado sobre este valor.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2133337179799630044",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "OpenAI não consegue fechar rodada de US$ 20 bilhões e investidores preferem a Anthropic",
+      "texto": "A dificuldade em fechar a rodada foi noticiada pelo FT em 01/12; o post reaproveita a notícia. A parte sobre investidores migrando para a Anthropic não tem fonte.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2133311615806173343",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "SpaceX desenvolve chip de IA próprio com a Broadcom",
+      "texto": "Posts de agregadores atribuídos a reportagem paga. A Broadcom disse em 09/12 trabalhar com os cinco grandes laboratórios americanos sem nomear um deles; a parceria com a SpaceX não foi confirmada.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2133305096729727428",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Bessent diz que os EUA venderão H200 da Nvidia à China",
+      "texto": "Post sem link. Em novembro, Bessent disse que não eram precisas mais restrições a chips antigos, e a Nvidia parou de embarcar H200 para a China; não achamos declaração nova de 16/12.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2133312711836549260",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Allstate diz ser atacada \"quase continuamente\" por ferramentas de invasão com IA",
+      "texto": "Post sem fonte. A onda de ataques com IA é real (alertas do FBI, sistemas de 17 estados americanos atingidos), mas não achamos a declaração da seguradora.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2133332341330423909",
       "checagem": "nao_confirmado"
     }
   ],
