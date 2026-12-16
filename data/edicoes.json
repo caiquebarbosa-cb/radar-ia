@@ -2,13 +2,13 @@
   "edicoes": [
     {
       "id": "2026-12-21",
-      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 14/12)",
+      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 15/12)",
       "periodo": {
         "inicio": "2026-12-14",
         "fim": "2026-12-20",
-        "atualizado_ate": "2026-12-14"
+        "atualizado_ate": "2026-12-15"
       },
-      "resumo": "OpenAI, Google e DeepSeek lançam agentes que operam o computador; STF caminha para manter o fim da escala 6x1 em 16/12; Oracle bate estimativas, mas a carteira de contratos encolhe e o caixa queima."
+      "resumo": "STF mantém o fim da escala 6x1 a partir de 16/12; Nvidia dá até um ano para a Amazon pagar chips e o Dow apaga os ganhos do ano; Câmara aprova o Desenrola 3.0; agentes que operam o computador viram produto de massa."
     },
     {
       "id": "2026-12-14",

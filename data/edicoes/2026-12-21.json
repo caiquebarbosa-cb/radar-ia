@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21",
-  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 14/12)",
+  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 15/12)",
   "periodo": {
     "inicio": "2026-12-14",
     "fim": "2026-12-20",
-    "atualizado_ate": "2026-12-14"
+    "atualizado_ate": "2026-12-15"
   },
   "publicado_em": "2026-12-14",
   "destaques": [
@@ -13,12 +13,12 @@
       "texto": "Em 14/12, a OpenAI lançou o Skydive, que opera o Mac por voz, o Google lançou de graça um agente do Gemini que age no Gmail, na Agenda e na web, e a DeepSeek soltou com pesos abertos um modelo que também opera o computador. Os ganhos de velocidade são das próprias empresas."
     },
     {
-      "titulo": "Fim da escala 6x1 deve começar na quarta",
-      "texto": "O STF tem 3 votos a 0 para manter a jornada de 42 horas e duas folgas a partir de 16/12. O julgamento virtual termina às 23h59 de 15/12."
+      "titulo": "Fim da escala 6x1 começa nesta quarta",
+      "texto": "O STF formou maioria em 15/12 para manter o calendário: a jornada máxima cai para 42 horas semanais, com duas folgas, a partir de 16/12, e empresas sem acordo coletivo podem usar dias de até 8h24."
     },
     {
-      "titulo": "Oracle cresce, mas a carteira encolhe e o caixa queima",
-      "texto": "Em 14/12, a Oracle bateu as estimativas, com receita 38% maior, mas a carteira de contratos caiu de US$ 664 bilhões para US$ 638 bilhões e o fluxo de caixa livre foi de US$ 24,4 bilhões negativos. A empresa só prevê voltar a gerar caixa em 2028."
+      "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
+      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre e viu a carteira de contratos encolher; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e seus recebíveis dobraram em nove meses. Em 15/12, a Nvidia fechou no menor nível desde maio de 2025 e o Dow apagou os ganhos do ano."
     }
   ],
   "itens": [
@@ -112,31 +112,35 @@
       "conexoes": [
         "negocios"
       ],
-      "titulo": "STF tem 3 votos a 0 para manter o fim da escala 6x1 a partir de quarta",
-      "o_que": "O relator Flávio Dino votou no domingo (13) contra adiar a transição, e Alexandre de Moraes e Cármen Lúcia o acompanharam em 14/12. Pelo calendário da Emenda 141/2026, a jornada máxima cai de 44 para 42 horas semanais, com duas folgas, a partir de 16/12. Entidades empresariais e a PGR pediram adiamento; a AGU defende o calendário. O plenário virtual vai até 23h59 de 15/12 e precisa de 6 votos para formar maioria.",
+      "titulo": "STF forma maioria e mantém o fim da escala 6x1 a partir de quarta",
+      "o_que": "Com o voto de Dias Toffoli na tarde de 15/12, o STF chegou a 6 votos para manter o calendário: Flávio Dino (relator), Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes, Cristiano Zanin e Toffoli, sem divergência registrada até a maioria. Foram rejeitados os pedidos de adiamento de entidades empresariais e da PGR. A jornada máxima cai de 44 para 42 horas semanais, com duas folgas, a partir de 16/12. Sem acordo coletivo, as empresas podem distribuir as 42 horas em cinco dias de até 8h24, sem hora extra pelos 24 minutos a mais, e há 90 dias para renegociar acordos e convenções em vigor.",
       "por_que": "Comércio e serviços terão de reorganizar escalas em dias, com efeito em custo de pessoal e na margem de varejo e serviços. Para quem analisa crédito a essas empresas, é custo fixo que muda já no primeiro trimestre.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": true,
       "fontes": [
         {
+          "nome": "Conjur",
+          "url": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
+        },
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-16/"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7554900-stf-forma-maioria-e-confirma-fim-imediato-da-escala-6x1.html"
+        },
+        {
           "nome": "Migalhas",
           "url": "https://www.migalhas.com.br/quentes/470434/stf-dino-vota-por-manter-transicao-da-escala-6x1-a-partir-do-dia-16"
-        },
-        {
-          "nome": "SBT News",
-          "url": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1"
-        },
-        {
-          "nome": "Jornal GGN",
-          "url": "https://jornalggn.com.br/justica/stf-votos-contra-adiamento-fim-escala-6x/"
         }
       ]
     },
     {
       "categoria": "negocios",
       "titulo": "Bancos do IPO da Anthropic começam a recomendar a ação na véspera do primeiro fim de lock-up",
-      "o_que": "Com o fim do período de silêncio em 14/12, Goldman Sachs, Morgan Stanley, UBS, Wells Fargo e BofA, entre os bancos que coordenaram a oferta, iniciaram cobertura com recomendação de compra. A ação caiu cerca de 3% no pré-mercado: em 15/12, até 303 milhões de ações ficam livres para venda, e o lançamento do Skydive pela OpenAI pesou no mesmo dia.",
+      "o_que": "Com o fim do período de silêncio em 14/12, Goldman Sachs, Morgan Stanley, UBS, Wells Fargo e BofA, entre os bancos que coordenaram a oferta, iniciaram cobertura com recomendação de compra. A ação caiu cerca de 3% no pré-mercado: em 15/12, até 303 milhões de ações ficam livres para venda, e o lançamento do Skydive pela OpenAI pesou no mesmo dia. No dia da liberação (15/12), a ação chegou a subir 7% e marcou recorde de US$ 131,84 no meio da manhã; liberar as ações permite a venda, mas não indica quanto foi de fato vendido. A próxima liberação, de até 303 milhões de ações, é em 05/01.",
       "por_que": "É o primeiro teste de oferta extra de ações desde o IPO, na semana da entrada no Nasdaq-100 (21/12). Recomendação de quem vendeu a oferta é padrão e não deve ser lida como opinião independente.",
       "nota_checagem": "O peso dessas ações varia conforme a base: cerca de um quarto das ações em circulação, ou 2,2% do total emitido.",
       "relevancia": "media",
@@ -154,6 +158,10 @@
         {
           "nome": "FinanceFeeds",
           "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+        },
+        {
+          "nome": "The Defiant",
+          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-on-day-of-ipo-lockup-release"
         }
       ]
     },
@@ -287,6 +295,213 @@
           "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
         }
       ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Ata do Copom eleva a inflação projetada para 2027 e não dá data para cortar a Selic",
+      "o_que": "A ata da reunião que manteve a Selic em 13,75%, por unanimidade, saiu em 15/12. A projeção do BC para o IPCA de 2027 subiu de 4,7% para 5,1%, e a do horizonte relevante (segundo trimestre de 2028) de 3,5% para 3,6%, com o câmbio de referência passando de R$ 5,20 para R$ 5,70. O comitê diz que a atividade desacelera mais do que o esperado, chama os juros de substancialmente contracionistas e pede \"serenidade e cautela\", sem indicar o próximo passo. Entre os riscos externos, cita uma possível reprecificação de ativos de tecnologia.",
+      "por_que": "Com a inflação projetada acima da meta mesmo em 2028, o BC não abre espaço para cortes no início de 2027. Para crédito e renda fixa, o cenário é de juro alto por mais tempo com a economia esfriando, combinação que costuma pressionar a inadimplência.",
+      "nota_checagem": "Os números vêm da cobertura da imprensa sobre a ata. A leitura do tom varia entre economistas: há quem a veja mais branda.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "BM&C News",
+          "url": "https://bmcnews.com.br/economia/bc-divulga-ata-copom-detalha-manutencao-selic-13-75/"
+        },
+        {
+          "nome": "Acionista",
+          "url": "https://acionista.com.br/ata-copom-dezembro-2026/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Nvidia dá até um ano para a Amazon pagar chips, segundo o FT; recebíveis dobram em nove meses",
+      "o_que": "Segundo o Financial Times, citado pela Reuters em 15/12, a Nvidia deu à Amazon 364 dias para pagar dezenas de bilhões de dólares em chips, e à Meta, 90 dias, quando o padrão é pagar logo após a entrega. O balanço trimestral entregue à SEC em 09/12 já mostrava o efeito sem nomear clientes: contas a receber de US$ 81 bilhões em outubro, contra US$ 38,5 bilhões em janeiro, prazo médio de recebimento de 64 dias (eram 51) e prazos de 90 dias a um ano para clientes com grau de investimento. As três empresas não comentaram.",
+      "por_que": "Na prática, a fornecedora financia os clientes para manter as vendas: reconhece a receita agora e recebe depois. Somado à queima de caixa da Oracle e à obra parada da Nscale, reforça a dúvida sobre quem paga a conta da infraestrutura de IA, tema central para quem analisa crédito do setor.",
+      "nota_checagem": "Os nomes e prazos de Amazon e Meta vêm de fontes anônimas. O aumento dos recebíveis e a política de prazos longos estão no documento da própria Nvidia.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Nvidia, 10-Q na SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "nome": "TrendForce, sobre Reuters e FT",
+          "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-gives-amazon-up-to-a-year-meta-90-days-to-pay-for-gpus-as-ai-funding-pressures-mount/"
+        },
+        {
+          "nome": "FinancialMarkets.com",
+          "url": "https://www.financialmarkets.com/article/nvidia-gave-amazon-up-to-a-year-to-pay-a-report-says-its-own-filing-already-show"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Inflação ao produtor acima do esperado nos EUA leva o Dow a apagar os ganhos do ano; Ibovespa cai pela quarta vez",
+      "o_que": "Em 15/12, o núcleo do índice de preços ao produtor americano de novembro subiu 0,4%, o dobro do previsto, enquanto o índice cheio caiu 0,1%. O Dow Jones recuou 1,6%, para 47.714 pontos, e ficou negativo em 2026; o S&P 500 caiu 1,3%, com todos os setores em baixa, e a Nvidia caiu 3,6%, ao menor fechamento desde maio de 2025, com perda de mais de um terço no ano. Contratos futuros passaram a indicar cerca de 83% de chance de nova alta do Fed em janeiro. Aqui, o Ibovespa caiu 0,66%, a 162.466 pontos, e o dólar fechou estável em R$ 5,77. Na China, varejo e indústria de novembro vieram abaixo do esperado, e o investimento acumula queda de 8,9% no ano.",
+      "por_que": "Inflação persistente nos EUA reforça a chance de mais altas do Fed, o que pesa sobre ações de tecnologia e moedas emergentes. A queda da Nvidia mostra que o mercado passou a cobrar retorno do investimento em IA, enquanto a China fraca tira demanda de commodities exportadas pelo Brasil.",
+      "nota_checagem": "Os números do PPI e as probabilidades do Fed vêm de cobertura de mercado; o comunicado do BLS não foi aberto nesta rodada.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+        },
+        {
+          "nome": "Diário do Sudoeste",
+          "url": "https://diariodosudoeste.com.br/ibovespa-cai-066-e-fecha-aos-162-mil-dolar-em-r-577/"
+        },
+        {
+          "nome": "TradingView, dados da China",
+          "url": "https://www.tradingview.com/news/seekingalpha:a4e85c4e9094b:0-china-s-nov-retail-sales-and-industrial-production-miss-estimates-fixed-asset-investment-drops-8-9/"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "mercado_br"
+      ],
+      "titulo": "Câmara aprova o Desenrola 3.0: União poderá comprar dívidas atrasadas com desconto mínimo de 90%",
+      "o_que": "Em 15/12, a Câmara aprovou por 365 a 105 a medida provisória do Desenrola 3.0. A União poderá gastar até R$ 15 bilhões comprando, em disputa por maior desconto, carteiras de dívidas de bancos, comércio e serviços com deságio mínimo de 90%, para depois renegociar com os devedores; o governo estima renegociar até R$ 150 bilhões. Entram dívidas de pessoas físicas e MEIs de até R$ 10 mil, em atraso entre 720 e 1.645 dias, com exceções, e o programa vale até 30/06/2028. No mesmo dia, a Câmara aprovou projeto com R$ 1,54 bilhão em benefícios tributários sem compensação, quatro dias depois de o Congresso concluir o ajuste fiscal. Os dois textos vão ao Senado.",
+      "por_que": "O governo vira comprador de carteiras inadimplidas, concorrendo com FIDCs e securitizadoras de crédito não performado, e o preço dos leilões pode virar referência para essas carteiras. Para bancos e varejistas, é a chance de vender dívida antiga; para o fiscal, é gasto novo logo depois de um ajuste menor que o anunciado.",
+      "nota_checagem": "Ainda havia destaques pendentes na Câmara na noite de 15/12, e o texto pode mudar no Senado.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "A Gazeta",
+          "url": "https://www.agazeta.com.br/economia/por-365-a-105-camara-aprova-mp-do-desenrola-3-texto-vai-ao-senado-1226"
+        },
+        {
+          "nome": "Metrópoles, Desenrola 3.0",
+          "url": "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas"
+        },
+        {
+          "nome": "Atlas Público, tramitação",
+          "url": "https://atlaspublico.com.br/camara/noticias/camara-aprova-mp-do-desenrola-brasil-3-0-em-votacao-111185"
+        },
+        {
+          "nome": "Metrópoles, renúncias",
+          "url": "https://www.metropoles.com/brasil/apos-ajuste-fiscal-camara-aprova-projeto-com-renuncias-de-r-15-bilhao"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "regulacao"
+      ],
+      "titulo": "G20 fecha com declaração que troca \"IA\" por \"superinteligência\" e pede menos regras; Brasil não reconhece o texto",
+      "o_que": "A Declaração de Doral, divulgada pela presidência americana no fim da cúpula, em 15/12, chama a IA de \"superinteligência\" por deferência à presidência, deixa cada país definir sua política, recomenda cortar regras consideradas excessivas e cita riscos de cibersegurança. O Itamaraty disse não reconhecer o documento como declaração dos líderes: segundo a nota, o texto silencia sobre clima e transição energética, e trechos sobre trabalho forçado legitimam investigações comerciais americanas que levaram à tarifa de 12,5% sobre o Brasil. Trump e Xi jantaram no encerramento, com a trégua comercial vencendo em 10/01.",
+      "por_que": "Não sai do G20 nenhum compromisso comum de regulação de IA, e a linha americana de desregular prevalece no texto. A recusa brasileira expõe o atrito comercial com os EUA, que já custa uma tarifa ao país.",
+      "nota_checagem": "A Ucrânia, segundo relatos, não aparece no texto. Não conferimos a lista completa de quem endossou o documento.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-12/brasil-rejeita-declaracao-do-g20-divulgada-pelos-estados-unidos"
+        },
+        {
+          "nome": "Antena 1, com Reuters",
+          "url": "https://www.antena1.com.br/noticias/brasil-nao-reconhece-documento-divulgado-pela-presidencia-do-g20-como-declaracao-dos-lideres"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/g20-adopts-doral-declaration-calling-ai-super-intelligence-at-us-request/"
+        },
+        {
+          "nome": "TASS",
+          "url": "https://tass.com/world/2235863"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "titulo": "Hackers usam IA para explorar falha da Microsoft e atingem NASA, Departamento de Energia e cerca de 80 órgãos americanos",
+      "o_que": "Segundo a Reuters, em reportagem de 14/12, uma dupla de hackers usou IA para explorar uma falha no IIS, servidor web da Microsoft, e invadiu nos dias anteriores sistemas de cerca de 80 órgãos federais, estaduais e locais, entre eles NASA, Departamento de Energia e o escritório de patentes. As invasões vieram à tona porque os próprios hackers publicaram por engano dados da operação; empresas de segurança apontam mais de 300 possíveis vítimas.",
+      "por_que": "É um caso concreto de IA acelerando a exploração em massa de uma falha conhecida, o risco que o presidente do Fed, Kevin Warsh, apontou em 09/12 para o sistema financeiro. Para quem mantém servidores expostos à internet, o tempo entre a falha ser conhecida e o ataque ficou mais curto.",
+      "nota_checagem": "A Reuters confirmou cerca de 80 vítimas; as 300 são estimativa de empresas de segurança. A reportagem não cita instituições financeiras entre os alvos.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889"
+        },
+        {
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/"
+        },
+        {
+          "nome": "Security Affairs",
+          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+        }
+      ]
+    },
+    {
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "OpenAI publica prova declarada da conjectura de Beal, com o enunciado central conferido em Lean",
+      "o_que": "Em 14/12, a OpenAI pôs no repositório openai/math um manuscrito de 45 páginas, gerado por um modelo interno, que diz provar a conjectura de Beal, generalização do Último Teorema de Fermat com prêmio de US$ 1 milhão. Uma formalização em Lean, com argumento diferente do manuscrito, verifica o enunciado principal e também deriva Fermat. A empresa chama o material de dados brutos de pesquisa e avisa que as partes não formalizadas podem ter erros.",
+      "por_que": "É mais um resultado matemático de peso declarado pela OpenAI em dezembro, depois de Poincaré em 4D e de abc. A verificação por máquina reduz o risco de erro lógico, mas não substitui conferir se o enunciado em Lean é de fato a conjectura, nem a revisão por pares exigida para o prêmio.",
+      "nota_checagem": "Até 15/12, nenhum matemático independente havia revisado a prova; o prêmio exige publicação em revista com revisão por pares.",
+      "relevancia": "media",
+      "checagem": "nao_confirmado",
+      "hipotese": "beal-openai",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Unite.AI",
+          "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/"
+        },
+        {
+          "nome": "OfficeChai",
+          "url": "https://officechai.com/ai/openai-beals-conjecture/"
+        },
+        {
+          "nome": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-openai-says-its-model-proved-beals-conjecture-a-1m-prize/"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "titulo": "OpenAI leva a Washington a proposta de uma agência federal para regular a IA",
+      "o_que": "Em 15/12, Sam Altman e Greg Brockman foram a Washington defender uma agência federal americana dedicada à IA, que trabalharia com um novo órgão internacional semelhante, segundo a Associated Press. A empresa diz que quer trabalhar com o Congresso, que em breve terá maioria democrata, e com o governo Trump, e que seguirá atuando nos estados que buscam regras mais duras.",
+      "por_que": "A maior empresa de IA passa a pedir um regulador próprio no mesmo dia em que o G20, sob presidência americana, recomenda cortar regras. Um regulador federal tende a substituir a colcha de leis estaduais e mudaria as exigências sobre os modelos que bancos e gestoras contratam.",
+      "relevancia": "baixa",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Associated Press via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -325,19 +540,20 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "15/12: ata do Copom; fim do lock-up de até 303 milhões de ações da Anthropic; PPI de novembro nos EUA; dados de atividade de novembro na China",
-    "15/12: declaração final do G20 e jantar de Trump e Xi Jinping em Miami; a trégua comercial entre EUA e China vence em 10/01",
-    "15/12, 23h59: fim do julgamento virtual do STF sobre o calendário do fim da escala 6x1",
-    "16/12: começa a jornada de 42 horas semanais; vendas no varejo de novembro nos EUA",
+    "16/12: começa a jornada de 42 horas semanais; vendas no varejo de novembro e prévias de PMI nos EUA",
     "17/12: Howard Lutnick depõe no Comitê Bancário do Senado americano sobre o desvio de chips da Nvidia",
     "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE e do Banco da Inglaterra",
     "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
     "21/12: entrada prevista da Anthropic no Nasdaq-100",
+    "Senado: MP do Desenrola 3.0 e projeto de R$ 1,54 bilhão em benefícios tributários, aprovados pela Câmara em 15/12",
     "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
-    "Revisão por matemáticos dos manuscritos da OpenAI sobre abc e Riemann estendida",
+    "Revisão por matemáticos dos manuscritos da OpenAI sobre abc, Riemann estendida e Beal",
     "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
+    "05/01: próximo fim de lock-up da Anthropic, de até 303 milhões de ações",
+    "10/01: vence a trégua comercial entre EUA e China",
     "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
-    "18/01: GENIUS Act em pleno vigor; emissores de stablecoin precisam de licença ou dispensa do OCC"
+    "18/01: GENIUS Act em pleno vigor; emissores de stablecoin precisam de licença ou dispensa do OCC",
+    "26 e 27/01: reunião do Fed; contratos futuros apontam alta provável"
   ],
   "glossario": [
     {
@@ -375,6 +591,34 @@
     {
       "termo": "GENIUS Act",
       "definicao": "Lei americana de 2025 que cria regras e licenças para emissores de stablecoin"
+    },
+    {
+      "termo": "Horizonte relevante",
+      "definicao": "Período à frente, hoje o segundo trimestre de 2028, em que o BC mira a meta de inflação ao decidir os juros"
+    },
+    {
+      "termo": "Índice de preços ao produtor (PPI)",
+      "definicao": "Mede a variação dos preços cobrados pelas empresas, antes de chegar ao consumidor; o núcleo exclui alimentos e energia"
+    },
+    {
+      "termo": "Prazo médio de recebimento",
+      "definicao": "Número médio de dias que uma empresa leva para receber o que vendeu a prazo"
+    },
+    {
+      "termo": "Deságio",
+      "definicao": "Desconto sobre o valor de face na compra de uma dívida ou título"
+    },
+    {
+      "termo": "Medida provisória",
+      "definicao": "Norma do presidente com força de lei imediata, que perde validade se o Congresso não a aprovar no prazo"
+    },
+    {
+      "termo": "Conjectura de Beal",
+      "definicao": "Problema de teoria dos números que generaliza o Último Teorema de Fermat; tem prêmio de US$ 1 milhão"
+    },
+    {
+      "termo": "Lean",
+      "definicao": "Linguagem em que provas matemáticas são escritas para serem conferidas por computador"
     }
   ]
 }
