@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-12-16",
   "sites": [
     {
       "nome": "Anthropic",
@@ -219,6 +219,12 @@
     {
       "conta": "xai",
       "nome": "xAI",
+      "nivel": "A",
+      "area": "Laboratório de IA"
+    },
+    {
+      "conta": "axiommathai",
+      "nome": "Axiom",
       "nivel": "A",
       "area": "Laboratório de IA"
     },
