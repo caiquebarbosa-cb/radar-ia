@@ -817,6 +817,33 @@
           "url": "https://www.financialreporter.co.uk/uk-inflation-holds-at-36-ahead-of-rate-decision.html"
         }
       ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "pesquisa"
+      ],
+      "titulo": "Axiom diz ter provado em Lean que o cliente TLS 1.3 do OpenSSL faz o que a especificação manda",
+      "o_que": "Em 16/12, a startup Axiom publicou relatório técnico em que seus agentes de IA provam, em Lean 4, que o cliente TLS 1.3 do OpenSSL, biblioteca que protege a maior parte das conexões seguras da internet, produz exatamente os mesmos bytes que um modelo formal do protocolo escrito a partir da norma, mesmo diante de um servidor malicioso. A prova vale para o código C de produção compilado para WebAssembly, numa configuração fixa. Segundo a empresa, o trabalho levou menos de um mês, gerou mais de 11 milhões de linhas de prova e achou falhas que os testes não pegavam, ainda sem detalhes por estarem em correção com os mantenedores do OpenSSL.",
+      "por_que": "É o outro lado da corrida de IA em cibersegurança: em vez de achar falhas para atacar, provar matematicamente que um software crítico não tem certos tipos de erro. Se o método escalar, bancos e fornecedores poderão exigir provas formais de componentes críticos, como já se discute na migração para criptografia pós-quântica.",
+      "nota_checagem": "Postagens falam em verificar \"o TLS do OpenSSL\", mas a prova cobre só o cliente TLS 1.3, numa configuração fixa, sem canais laterais, tempo de execução ou falta de memória. O OpenSSL não se manifestou publicamente sobre a parceria, e as falhas encontradas não têm número, gravidade nem correção divulgados.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Axiom, relatório técnico",
+          "url": "https://axiommath.ai/research/technical-report-openssl"
+        },
+        {
+          "nome": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/76794"
+        },
+        {
+          "nome": "Axiom no X",
+          "url": "https://x.com/axiommathai/status/2133246736760242215"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -1036,6 +1063,10 @@
     {
       "termo": "Criptografia pós-quântica",
       "definicao": "Algoritmos desenhados para resistir a ataques de computadores quânticos e que substituem os baseados em curvas elípticas e RSA"
+    },
+    {
+      "termo": "Verificação formal",
+      "definicao": "Prova matemática, conferida por computador, de que um programa se comporta exatamente como sua especificação em todos os casos cobertos"
     }
   ]
 }
