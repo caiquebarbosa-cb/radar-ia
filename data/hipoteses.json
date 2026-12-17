@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "hipoteses": [
     {
       "id": "beal-openai",
@@ -9,7 +9,7 @@
         "modelos"
       ],
       "status": "em_aberto",
-      "situacao": "Manuscrito e formalização em Lean publicados; falta conferir de forma independente o enunciado formal e a revisão por matemáticos.",
+      "situacao": "A formalização em Lean passou na checagem independente de Andrew Sutherland (MIT); falta a revisão do manuscrito por matemáticos.",
       "aberta_em": "2026-12-15",
       "historico": [
         {
@@ -25,6 +25,23 @@
             {
               "nome": "OfficeChai",
               "url": "https://officechai.com/ai/openai-beals-conjecture/"
+            }
+          ],
+          "edicao": "2026-12-21"
+        },
+        {
+          "data": "2026-12-15",
+          "checagem": "nao_confirmado",
+          "titulo": "Andrew Sutherland (MIT) aprova a formalização em Lean",
+          "texto": "O relatório de Sutherland mostra os 925 módulos compilando, só os três axiomas padrão do Lean e o enunciado igual ao da biblioteca de problemas do Google DeepMind. A checagem não cobre o manuscrito de 45 páginas, que segue outro caminho e não teve revisão de matemáticos.",
+          "fontes": [
+            {
+              "nome": "Kingy AI",
+              "url": "https://kingy.ai/blog/openai-beal-conjecture-proof/"
+            },
+            {
+              "nome": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
             }
           ],
           "edicao": "2026-12-21"
@@ -108,7 +125,7 @@
         "cripto"
       ],
       "status": "em_aberto",
-      "situacao": "As empresas confirmaram as fraquezas e o Congresso americano já reage com dinheiro para a NSA; o alcance prático do ataque segue sem confirmação.",
+      "situacao": "As empresas confirmaram as fraquezas e o governo americano coordena a resposta, com bancos sob prazo acelerado; o alcance prático do ataque segue sem confirmação independente.",
       "aberta_em": "2026-11-30",
       "historico": [
         {
@@ -213,6 +230,23 @@
             }
           ],
           "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-14",
+          "checagem": "confirmado",
+          "titulo": "Governo atrasou o alerta em seis semanas; criptógrafos pedem fim das restrições",
+          "texto": "Segundo a Axios, a coordenação com o governo americano atrasou em cerca de seis semanas os avisos das empresas à indústria, e uma fonte diz que os bancos aceitaram prazo de quatro meses para trocar a criptografia. Mais de 200 pesquisadores assinaram carta pública contra as restrições ao estudo de criptografia com os modelos. O alcance prático do ataque segue sem revisão independente.",
+          "fontes": [
+            {
+              "nome": "Axios",
+              "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+            },
+            {
+              "nome": "Futurism",
+              "url": "https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government"
+            }
+          ],
+          "edicao": "2026-12-21"
         }
       ]
     },
@@ -314,7 +348,7 @@
         "modelos"
       ],
       "status": "em_aberto",
-      "situacao": "Prova aceita por verificadores automáticos e lida com simpatia por Terence Tao, que não conferiu o passo central; falta revisão por pares.",
+      "situacao": "Especialistas em teoria de operadores já refazem e estendem a construção, e Tao segue estudando a prova; falta revisão por pares.",
       "aberta_em": "2026-12-07",
       "historico": [
         {
@@ -346,6 +380,27 @@
             }
           ],
           "edicao": "2026-12-07"
+        },
+        {
+          "data": "2026-12-14",
+          "checagem": "nao_confirmado",
+          "titulo": "Especialistas em teoria de operadores refazem e estendem a construção",
+          "texto": "Catalin Badea (Universidades de Reading e Lille) publicou no arXiv um artigo que adapta a construção do Claude e refaz a prova das partes que usa, e outro, com pesquisadores da Unicamp e de Bonn, que parte dela; os autores anunciam uma prova escrita por humanos. Tao disse à Quanta que ainda estuda o contraexemplo. Não há revisão por pares.",
+          "fontes": [
+            {
+              "nome": "arXiv, Badea",
+              "url": "https://arxiv.org/abs/2612.11974"
+            },
+            {
+              "nome": "arXiv, Badea, Calderaro, Noor e Reis",
+              "url": "https://arxiv.org/abs/2612.15738"
+            },
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"
+            }
+          ],
+          "edicao": "2026-12-21"
         }
       ]
     },

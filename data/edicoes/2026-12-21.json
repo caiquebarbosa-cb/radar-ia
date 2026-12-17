@@ -18,7 +18,7 @@
     },
     {
       "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
-      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre e viu a carteira de contratos encolher; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e seus recebíveis dobraram em nove meses. Em 15/12, a Nvidia fechou no menor nível desde maio de 2025 e o Dow apagou os ganhos do ano."
+      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre e viu a carteira de contratos encolher; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e, segundo o Semafor, também financia até US$ 15,7 bilhões em equipamentos da Oracle. Em 15/12, a Nvidia fechou no menor nível desde maio de 2025 e o Dow apagou os ganhos do ano."
     }
   ],
   "itens": [
@@ -330,9 +330,9 @@
     {
       "categoria": "negocios",
       "titulo": "Nvidia dá até um ano para a Amazon pagar chips, segundo o FT; recebíveis dobram em nove meses",
-      "o_que": "Segundo o Financial Times, citado pela Reuters em 15/12, a Nvidia deu à Amazon 364 dias para pagar dezenas de bilhões de dólares em chips, e à Meta, 90 dias, quando o padrão é pagar logo após a entrega. O balanço trimestral entregue à SEC em 09/12 já mostrava o efeito sem nomear clientes: contas a receber de US$ 81 bilhões em outubro, contra US$ 38,5 bilhões em janeiro, prazo médio de recebimento de 64 dias (eram 51) e prazos de 90 dias a um ano para clientes com grau de investimento. As três empresas não comentaram.",
+      "o_que": "Segundo o Financial Times, citado pela Reuters em 15/12, a Nvidia deu à Amazon 364 dias para pagar dezenas de bilhões de dólares em chips, e à Meta, 90 dias, quando o padrão é pagar logo após a entrega. O balanço trimestral entregue à SEC em 09/12 já mostrava o efeito sem nomear clientes: contas a receber de US$ 81 bilhões em outubro, contra US$ 38,5 bilhões em janeiro, prazo médio de recebimento de 64 dias (eram 51) e prazos de 90 dias a um ano para clientes com grau de investimento. As três empresas não comentaram. Em 15/12, o Semafor relatou que a Nvidia também está por trás da linha de até US$ 15,7 bilhões que a Oracle revelou para comprar equipamentos, com juro fixo de 5,5% em cinco anos; a Oracle não nomeou o credor.",
       "por_que": "Na prática, a fornecedora financia os clientes para manter as vendas: reconhece a receita agora e recebe depois. Somado à queima de caixa da Oracle e à obra parada da Nscale, reforça a dúvida sobre quem paga a conta da infraestrutura de IA, tema central para quem analisa crédito do setor.",
-      "nota_checagem": "Os nomes e prazos de Amazon e Meta vêm de fontes anônimas. O aumento dos recebíveis e a política de prazos longos estão no documento da própria Nvidia.",
+      "nota_checagem": "Os nomes e prazos de Amazon e Meta vêm de fontes anônimas. O aumento dos recebíveis e a política de prazos longos estão no documento da própria Nvidia. O papel da Nvidia no financiamento da Oracle também vem de fontes anônimas e não foi confirmado pelas empresas.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -348,6 +348,10 @@
         {
           "nome": "FinancialMarkets.com",
           "url": "https://www.financialmarkets.com/article/nvidia-gave-amazon-up-to-a-year-to-pay-a-report-says-its-own-filing-already-show"
+        },
+        {
+          "nome": "Reuters, via Yahoo Finance, sobre o Semafor",
+          "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html"
         }
       ]
     },
@@ -470,9 +474,9 @@
         "modelos"
       ],
       "titulo": "OpenAI publica prova declarada da conjectura de Beal, com o enunciado central conferido em Lean",
-      "o_que": "Em 14/12, a OpenAI pôs no repositório openai/math um manuscrito de 45 páginas, gerado por um modelo interno, que diz provar a conjectura de Beal, generalização do Último Teorema de Fermat com prêmio de US$ 1 milhão. Uma formalização em Lean, com argumento diferente do manuscrito, verifica o enunciado principal e também deriva Fermat. A empresa chama o material de dados brutos de pesquisa e avisa que as partes não formalizadas podem ter erros.",
+      "o_que": "Em 14/12, a OpenAI pôs no repositório openai/math um manuscrito de 45 páginas, gerado por um modelo interno, que diz provar a conjectura de Beal, generalização do Último Teorema de Fermat com prêmio de US$ 1 milhão. Uma formalização em Lean, com argumento diferente do manuscrito, verifica o enunciado principal e também deriva Fermat. A empresa chama o material de dados brutos de pesquisa e avisa que as partes não formalizadas podem ter erros. Em 15/12, Andrew Sutherland, do MIT, publicou relatório em que a formalização passa em todas as suas checagens.",
       "por_que": "É mais um resultado matemático de peso declarado pela OpenAI em dezembro, depois de Poincaré em 4D e de abc. A verificação por máquina reduz o risco de erro lógico, mas não substitui conferir se o enunciado em Lean é de fato a conjectura, nem a revisão por pares exigida para o prêmio.",
-      "nota_checagem": "Até 15/12, nenhum matemático independente havia revisado a prova; o prêmio exige publicação em revista com revisão por pares.",
+      "nota_checagem": "A checagem de Sutherland confere o código em Lean, não o manuscrito. Nenhum matemático revisou o texto, e o prêmio exige publicação com revisão por pares.",
       "relevancia": "media",
       "checagem": "nao_confirmado",
       "hipotese": "beal-openai",
@@ -489,6 +493,10 @@
         {
           "nome": "FourWeekMBA",
           "url": "https://fourweekmba.com/ai-openai-says-its-model-proved-beals-conjecture-a-1m-prize/"
+        },
+        {
+          "nome": "Kingy AI, sobre o relatório de Sutherland",
+          "url": "https://kingy.ai/blog/openai-beal-conjecture-proof/"
         }
       ]
     },
@@ -615,6 +623,200 @@
           "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Câmara aprova urgência para o marco legal da IA, que pode ir a voto já nesta quinta",
+      "o_que": "Em 16/12, o plenário da Câmara aprovou por 298 votos a 154 o regime de urgência do PL 2338/2023, que regula a IA no Brasil e já passou pelo Senado. Com isso, o projeto pode ser votado direto em plenário, sem passar pela comissão especial. O relator, Aguinaldo Ribeiro (PP-PB), ainda não apresentou o parecer formal, e a expectativa é levá-lo a voto em 17/12, último dia do esforço concentrado. Na mesma sessão, a Câmara deu urgência ao acordo que cria a Organização Mundial de Cooperação em IA (WAICO), assinado pelo Brasil em julho.",
+      "por_que": "O texto do Senado classifica os sistemas de IA por grau de risco, com mais obrigações para os de alto risco, e prevê remuneração a titulares de direitos autorais pelo uso de obras no treino de modelos. Bancos, seguradoras e gestoras que usam IA em crédito, prevenção a fraude e atendimento terão de se adaptar ao que sair. Se a Câmara mudar o texto, ele volta ao Senado antes da sanção.",
+      "nota_checagem": "Foi aprovada só a urgência, não o mérito. Deputados dizem que o parecer tem mais de 400 páginas, e não se sabe se ficará pronto a tempo.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe"
+        },
+        {
+          "nome": "Mobile Time",
+          "url": "https://www.mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia/"
+        },
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2026/12/16/camara-aprova-urgencia-da-ia-por-298-votos-a-154-contra/"
+        }
+      ]
+    },
+    {
+      "categoria": "financas",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Nubank abre a conta a ChatGPT e Claude: o agente prepara o Pix, o cliente aprova",
+      "o_que": "Em 14/12, o Nubank lançou o Nubank para IAs, que liga assistentes de terceiros, como ChatGPT e Claude, à conta do cliente pelo MCP, padrão aberto de conexão entre modelos e sistemas. O agente consulta saldo, extrato e fatura e prepara pagamentos via Pix em compras online, mas cada pagamento precisa ser aprovado com senha no app, dentro de limites por operação e diários. Ficam de fora Pix a pessoas, cartão e empréstimos. O acesso começa por parte dos clientes Ultravioleta e Croma, com lista de espera para os demais.",
+      "por_que": "É um grande banco abrindo oficialmente a conta a agentes externos, no sentido oposto ao de JPMorgan e Citi, que restringem esse acesso e põem a responsabilidade no cliente. Para instituições brasileiras, a questão passa a ser como autorizar, limitar e registrar o que um agente faz em nome do cliente.",
+      "nota_checagem": "O banco não divulgou cronograma de ampliação. A chave que liga o assistente à conta fica guardada na ferramenta de IA, não no Nubank.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "StartSe",
+          "url": "https://www.startse.com/artigos/nubank-para-ias-agente-prepara-o-pix-cliente-aprova-1/"
+        },
+        {
+          "nome": "Times Brasil, com Estadão Conteúdo",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/bancos-fintechs/nubank-vai-integrar-contas-bancarias-a-agentes-de-ia/"
+        },
+        {
+          "nome": "TheStreet, sobre bancos americanos",
+          "url": "https://www.thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "ciber",
+        "financas"
+      ],
+      "titulo": "Governo americano segurou por seis semanas o alerta das empresas de IA sobre criptografia, diz a Axios",
+      "o_que": "Segundo a Axios, em 14/12, a coordenação com o governo americano atrasou em cerca de seis semanas os avisos de OpenAI e Anthropic à indústria sobre fraquezas em criptografia achadas por seus modelos; alguns especialistas de fora só souberam em 23/11. Mais de 200 pesquisadores de criptografia e segurança assinaram carta pedindo que as empresas aliviem as novas restrições ao uso dos modelos para estudar falhas em criptografia. Uma fonte disse à Axios que os bancos aceitaram um cronograma acelerado de quatro meses para atualizar a criptografia.",
+      "por_que": "O atraso encurtou a janela de preparação das empresas, e o prazo de quatro meses, se confirmado, põe a troca de criptografia na agenda do primeiro semestre de 2027 de bancos e fornecedores. As restrições dos laboratórios também dificultam que pesquisadores independentes meçam o tamanho real do problema.",
+      "nota_checagem": "A carta é pública; o tamanho do atraso e o prazo dos bancos vêm de fontes anônimas. As descobertas seguem com pouca revisão independente.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "hipotese": "cripto-ia",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+        },
+        {
+          "nome": "Futurism",
+          "url": "https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government"
+        },
+        {
+          "nome": "Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/15/us-withheld-ai-labs-findings-behind-bitcoins-quantum-scare-for-6-weeks/"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "conexoes": [
+        "quantica"
+      ],
+      "titulo": "Corretoras tiram 919 mil bitcoins de endereços expostos, e a Circle marca março de 2027 para chaves pós-quânticas",
+      "o_que": "Segundo a CryptoQuant, em dados publicados pela The Block em 16/12, o volume de bitcoins em endereços com chave pública visível caiu de 7,27 milhões para 6,35 milhões entre 03/12 e 13/12, sobretudo porque Binance e Upbit moveram moedas para carteiras novas, por precaução. Em 14/12, a Circle, emissora do USDC, fixou 31/03/2027 como meta para proteger com criptografia pós-quântica suas chaves mais sensíveis, de emissão e custódia, e pediu ao setor que siga o mesmo prazo.",
+      "por_que": "Grandes custodiantes já agem como se a ameaça às curvas elípticas fosse séria, mesmo sem confirmação pública de um ataque prático. Gestoras e custodiantes com cripto em carteira devem perguntar a seus prestadores qual é o plano de migração.",
+      "nota_checagem": "A CryptoQuant diz que o número é um teto, não uma contagem de moedas em risco hoje. O 1,1 milhão de bitcoins atribuído a Satoshi Nakamoto segue exposto.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "The Block, sobre a CryptoQuant",
+          "url": "https://theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839"
+        },
+        {
+          "nome": "Circle, blog",
+          "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "titulo": "Banco da Inglaterra fecha as regras de stablecoins em libra e mantém teto de £ 40 bilhões por produto",
+      "o_que": "Em 15/12, o Banco da Inglaterra publicou a versão final das regras para stablecoins sistêmicas em libra. Cada produto pode emitir no máximo £ 40 bilhões, limite provisório mantido apesar das críticas do setor. Ao menos 30% das reservas ficam em depósitos sem juros no próprio banco central e até 70% em títulos públicos de até seis meses; o resgate pelo valor de face tem de sair em até 24 horas, e é proibido pagar juros aos detentores.",
+      "por_que": "É um banco central grande fechando regime próprio para stablecoins sistêmicas, com teto de emissão, algo que o GENIUS Act americano não tem. Serve de referência para o debate brasileiro sobre o uso de stablecoins em pagamentos.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "The Block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+        },
+        {
+          "nome": "Regulation Tomorrow",
+          "url": "https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice/"
+        },
+        {
+          "nome": "Banco da Inglaterra",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "OpenAI mostra exploit guiado por IA que muda de tática no meio do ataque",
+      "o_que": "A OpenAI publicou pesquisa em que o GPT-6 Cyber entra no ciclo de um exploit, código que aproveita uma falha, e ajusta o ataque em tempo real conforme o que lê na memória do alvo. No teste com uma falha do servidor web NGINX, o exploit comum parava ao achar um dado inesperado; com o modelo, mudou de abordagem e conseguiu executar código em todas as tentativas, segundo a empresa. A The Register noticiou o estudo em 16/12.",
+      "por_que": "Falhas consideradas difíceis de explorar, e por isso deixadas para depois, podem virar risco imediato. Junto com o Gemini Titanium, reforça que bancos e gestoras precisam rever a fila de correções dos sistemas expostos à internet.",
+      "nota_checagem": "Os resultados são da OpenAI, sem número de tentativas nem condições de teste divulgados.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        },
+        {
+          "nome": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Atividade americana desacelera em dezembro, e Bowman contesta a leitura de emprego forte no Fed",
+      "o_que": "Em 16/12, a prévia do PMI composto da S&P Global para os EUA caiu de 53,7 para 51,3, com serviços e indústria abaixo do esperado; as vendas no varejo de novembro ficaram estáveis e a produção industrial caiu 0,1%. No mesmo dia, Michelle Bowman, vice-presidente de supervisão do Fed, disse que a taxa de desemprego exagera a saúde do emprego e que boa parte da alta da inflação no ano veio da energia, um dia depois de John Williams, do Fed de Nova York, defender mais altas em 2027. As bolsas subiram puxadas por chips, com o Nasdaq 100 em alta de 2%, e o juro de dez anos foi a 4,89%.",
+      "por_que": "Dados mais fracos e a divergência dentro do Fed deixam menos certa a alta de juros em janeiro que o mercado e o Goldman passaram a esperar. Para o Brasil, juros americanos altos por mais tempo seguem pesando sobre câmbio e curva.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo Finance, vendas no varejo",
+          "url": "https://finance.yahoo.com/economy/articles/us-retail-sales-remain-unchanged-170329393.html"
+        },
+        {
+          "nome": "StockAnalysis, PMI",
+          "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+        },
+        {
+          "nome": "Axios, sobre Bowman e Williams",
+          "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Zona do euro cresce no menor ritmo em seis meses e inflação britânica fica em 3,6% na véspera de BCE e Banco da Inglaterra",
+      "o_que": "Em 16/12, a prévia do PMI composto da zona do euro caiu de 51,9 para 51,3, abaixo dos 52 esperados e no menor nível em seis meses, com serviços a 50,9. No Reino Unido, a inflação ao consumidor de novembro ficou estável em 3,6% em 12 meses, com o núcleo em 2,8%. Na quinta (17/12), o BCE deve subir os juros para 2,75%, e o Banco da Inglaterra decide com a taxa em 4%.",
+      "por_que": "A Europa sobe juros com a economia perdendo fôlego, o que pode limitar novas altas depois desta. O euro caiu quase 0,9% frente ao dólar no dia, mais um sinal da força da moeda americana, que pesa sobre emergentes.",
+      "relevancia": "baixa",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "FinScans",
+          "url": "https://finscans.com/news/2026/12/16/eurozone-composite-pmi-slips-to-513-in-december-as-growth"
+        },
+        {
+          "nome": "Financial Reporter",
+          "url": "https://www.financialreporter.co.uk/uk-inflation-holds-at-36-ahead-of-rate-decision.html"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -734,9 +936,9 @@
   "implicacoes": [],
   "acompanhar": [
     "Ação dos quatro estados contra os laboratórios de IA: data de audiência e resposta das empresas",
-    "16/12: começa a jornada de 42 horas semanais; vendas no varejo de novembro e prévias de PMI nos EUA",
     "17/12: Howard Lutnick depõe no Comitê Bancário do Senado americano sobre o desvio de chips da Nvidia",
-    "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE e do Banco da Inglaterra",
+    "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE (alta esperada para 2,75%) e do Banco da Inglaterra; balanço da Micron",
+    "17/12: Câmara pode votar o mérito do marco legal da IA (PL 2338/2023); Congresso vota o Orçamento de 2027 e a LDO em sessão conjunta",
     "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
     "21/12: entrada prevista da Anthropic no Nasdaq-100",
     "Senado: MP do Desenrola 3.0 e projeto de R$ 1,54 bilhão em benefícios tributários, aprovados pela Câmara em 15/12",
@@ -747,7 +949,8 @@
     "10/01: vence a trégua comercial entre EUA e China",
     "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
     "18/01: GENIUS Act em pleno vigor; emissores de stablecoin precisam de licença ou dispensa do OCC",
-    "26 e 27/01: reunião do Fed; contratos futuros apontam alta provável"
+    "26 e 27/01: reunião do Fed; contratos futuros apontam alta provável",
+    "31/03/2027: meta da Circle para proteger com criptografia pós-quântica as chaves mais sensíveis do USDC"
   ],
   "glossario": [
     {
@@ -813,6 +1016,26 @@
     {
       "termo": "Lean",
       "definicao": "Linguagem em que provas matemáticas são escritas para serem conferidas por computador"
+    },
+    {
+      "termo": "Regime de urgência",
+      "definicao": "Instrumento que deixa um projeto pular as comissões e ser votado direto no plenário da Câmara"
+    },
+    {
+      "termo": "MCP (Model Context Protocol)",
+      "definicao": "Padrão aberto, criado pela Anthropic, que permite a um modelo de IA se conectar a sistemas externos, como uma conta bancária"
+    },
+    {
+      "termo": "Exploit",
+      "definicao": "Código que aproveita uma falha de software para invadir ou controlar um sistema"
+    },
+    {
+      "termo": "PMI",
+      "definicao": "Índice de gerentes de compras: pesquisa mensal com empresas; acima de 50 indica expansão da atividade"
+    },
+    {
+      "termo": "Criptografia pós-quântica",
+      "definicao": "Algoritmos desenhados para resistir a ataques de computadores quânticos e que substituem os baseados em curvas elípticas e RSA"
     }
   ]
 }
