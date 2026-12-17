@@ -18,7 +18,7 @@
     },
     {
       "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
-      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre e viu a carteira de contratos encolher; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e, segundo o Semafor, também financia até US$ 15,7 bilhões em equipamentos da Oracle. Em 15/12, a Nvidia fechou no menor nível desde maio de 2025 e o Dow apagou os ganhos do ano."
+      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre e viu a carteira de contratos encolher; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e, segundo o Semafor, também financia até US$ 15,7 bilhões em equipamentos da Oracle. Em 16/12, Bloomberg e Reuters relataram que a Anthropic negocia US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia, dentro da plataforma em que a própria Nvidia pode garantir parte do risco."
     }
   ],
   "itens": [
@@ -253,12 +253,13 @@
     {
       "categoria": "ciber",
       "conexoes": [
-        "negocios"
+        "negocios",
+        "financas"
       ],
-      "titulo": "Athene, seguradora da Apollo, e a corretora AJ Bell relatam invasões; a onda contra financeiras continua",
-      "o_que": "Em 14/12, a Athene, braço de previdência e seguros da Apollo, informou ter detectado em 09/12 acesso indevido a sistemas, incluindo portais de clientes e corretores, que pode envolver dados pessoais de um \"número substancial\" de pessoas. Diz não ter achado perda de recursos de clientes e que segue pagando benefícios. No mesmo dia, a corretora britânica AJ Bell relatou incidente com dados de um pequeno número de clientes.",
-      "por_que": "É mais um caso numa sequência de ataques a gestoras, seguradoras e plataformas de investimento em dezembro (Principal, Hargreaves Lansdown, Munich Re). Para quem administra dados de cotistas e segurados, o vetor recorrente é o portal do cliente e o acesso de terceiros.",
-      "nota_checagem": "Nem a Athene nem a AJ Bell informaram quantas pessoas foram afetadas.",
+      "titulo": "Athene, Allstate e AJ Bell relatam invasões; Allstate atribui a pane do feriado a ataques guiados por IA",
+      "o_que": "Em 14/12, a Athene, braço de previdência e seguros da Apollo, informou ter detectado em 09/12 acesso indevido a sistemas, incluindo portais de clientes e corretores, que pode envolver dados pessoais de um \"número substancial\" de pessoas. Diz não ter achado perda de recursos de clientes e que segue pagando benefícios. No mesmo dia, a corretora britânica AJ Bell relatou incidente com dados de um pequeno número de clientes. Em 15/12, a Allstate, uma das maiores seguradoras americanas, disse em comunicado à SEC (formulário 8-K) que a pane que tirou do ar cotações, atendimento e vendas na semana de Ação de Graças veio do que agora acredita terem sido ataques cibernéticos guiados por IA, com atividade suspeita desde 18/11. A empresa diz que sinistros e assistência seguiram por planos de contingência e que não espera impacto relevante nos resultados.",
+      "por_que": "É mais um caso numa sequência de ataques a gestoras, seguradoras e plataformas de investimento em dezembro (Principal, Hargreaves Lansdown, Munich Re). O caso da Allstate é o primeiro em que uma financeira grande atribui, num documento regulatório, um ataque à IA. Para quem administra dados de cotistas e segurados, o vetor recorrente é o portal do cliente e o acesso de terceiros.",
+      "nota_checagem": "Nem a Athene nem a AJ Bell informaram quantas pessoas foram afetadas. A Allstate não diz quais dados foram acessados nem como concluiu que houve uso de IA; a investigação continua.",
       "relevancia": "media",
       "checagem": "confirmado",
       "via_x": false,
@@ -274,6 +275,10 @@
         {
           "nome": "Reuters via Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751"
+        },
+        {
+          "nome": "Allstate, 8-K na SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
         }
       ]
     },
@@ -387,10 +392,10 @@
       "conexoes": [
         "mercado_br"
       ],
-      "titulo": "Câmara aprova o Desenrola 3.0: União poderá comprar dívidas atrasadas com desconto mínimo de 90%",
-      "o_que": "Em 15/12, a Câmara aprovou por 365 a 105 a medida provisória do Desenrola 3.0. A União poderá gastar até R$ 15 bilhões comprando, em disputa por maior desconto, carteiras de dívidas de bancos, comércio e serviços com deságio mínimo de 90%, para depois renegociar com os devedores; o governo estima renegociar até R$ 150 bilhões. Entram dívidas de pessoas físicas e MEIs de até R$ 10 mil, em atraso entre 720 e 1.645 dias, com exceções, e o programa vale até 30/06/2028. No mesmo dia, a Câmara aprovou projeto com R$ 1,54 bilhão em benefícios tributários sem compensação, quatro dias depois de o Congresso concluir o ajuste fiscal. Os dois textos vão ao Senado.",
+      "titulo": "Câmara e Senado aprovam o Desenrola 3.0: União poderá comprar dívidas atrasadas com desconto mínimo de 90%",
+      "o_que": "Em 15/12, a Câmara aprovou por 365 a 105 a medida provisória do Desenrola 3.0. A União poderá gastar até R$ 15 bilhões comprando, em disputa por maior desconto, carteiras de dívidas de bancos, comércio e serviços com deságio mínimo de 90%, para depois renegociar com os devedores; o governo estima renegociar até R$ 150 bilhões. Entram dívidas de pessoas físicas e MEIs de até R$ 10 mil, em atraso entre 720 e 1.645 dias, com exceções, e o programa vale até 30/06/2028. No mesmo dia, a Câmara aprovou projeto com R$ 1,54 bilhão em benefícios tributários sem compensação, quatro dias depois de o Congresso concluir o ajuste fiscal. Em 16/12, o Senado aprovou a MP em votação simbólica, mas derrubou trechos sobre combustíveis incluídos pela Câmara, como a interdição de postos e distribuidoras por preço abusivo e a multa a administradores; por isso, o texto volta à Câmara antes da sanção. A MP vale até 04/03/2027.",
       "por_que": "O governo vira comprador de carteiras inadimplidas, concorrendo com FIDCs e securitizadoras de crédito não performado, e o preço dos leilões pode virar referência para essas carteiras. Para bancos e varejistas, é a chance de vender dívida antiga; para o fiscal, é gasto novo logo depois de um ajuste menor que o anunciado.",
-      "nota_checagem": "Ainda havia destaques pendentes na Câmara na noite de 15/12, e o texto pode mudar no Senado.",
+      "nota_checagem": "O texto final depende de a Câmara aceitar ou não as mudanças do Senado. O programa de compra de dívidas não foi alterado pelos senadores.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -410,6 +415,10 @@
         {
           "nome": "Metrópoles, renúncias",
           "url": "https://www.metropoles.com/brasil/apos-ajuste-fiscal-camara-aprova-projeto-com-renuncias-de-r-15-bilhao"
+        },
+        {
+          "nome": "O Tempo, votação no Senado",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/16/senado-aprova-desenrola-3-0-mas-derruba-interdicao-de-empresas-por-preco-abusivo-de-combustivel"
         }
       ]
     },
@@ -844,6 +853,62 @@
           "url": "https://x.com/axiommathai/status/2133246736760242215"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Senado aprova regras de concorrência para big techs, e o Cade ganha poder de impor obrigações antes de provar abuso",
+      "o_que": "Em 16/12, o Senado aprovou por 39 votos a 34, sem mudanças, o PL 4.675/2025, já aprovado pela Câmara em 03/12, e o texto vai à sanção. O projeto cria no Cade uma superintendência para mercados digitais, que poderá designar como de \"relevância sistêmica\", por até seis anos, grupos com faturamento acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no mundo que cumpram outros critérios, como controlar um canal do qual outras empresas dependem. Para essas plataformas, o tribunal do Cade poderá exigir, em processo próprio, transparência, portabilidade de dados, interoperabilidade e vedar que favoreçam produtos próprios. O governo estima de cinco a dez empresas enquadradas.",
+      "por_que": "É a versão brasileira da lei europeia de mercados digitais: o Cade passa a agir antes do dano, não só depois. Para bancos, fintechs e varejistas que dependem de lojas de aplicativos, buscadores e sistemas de pagamento das grandes plataformas, pode abrir espaço para contestar taxas e regras de acesso. Também chega quando assistentes de IA começam a operar contas e compras, o que pode levar esses canais à mira do Cade.",
+      "nota_checagem": "O texto não nomeia empresas, e nenhuma é enquadrada automaticamente: cada designação exige processo, com direito de defesa e recurso. Após a sanção, o Cade diz precisar de 60 dias para montar a nova área. A estimativa de ganho de R$ 15 bilhões a R$ 50 bilhões por ano é do Ministério da Fazenda.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "O Tempo, votação no Senado",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/16/senado-aprova-projeto-que-permite-ao-cade-impor-regras-de-concorrencia-as-big-techs"
+        },
+        {
+          "nome": "Acorda DF",
+          "url": "https://acordadf.com.br/noticias/brasil/senado-aprova-regras-para-big-techs-e-envia-a-sancao/"
+        },
+        {
+          "nome": "Cade, sobre o texto aprovado na Câmara",
+          "url": "https://www.gov.br/cade/en/matters/news/digital-markets-bill-approval-expands-cades-role-in-competition-enforcement-1"
+        },
+        {
+          "nome": "Congresso Nacional, tramitação",
+          "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4675-2025"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Anthropic negocia US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia",
+      "o_que": "Segundo a Bloomberg e a Reuters, em 16/12, a Anthropic negocia levantar cerca de US$ 17 bilhões com Goldman Sachs, Apollo e Blackstone para comprar chips da Nvidia. Seria a primeira operação da plataforma anunciada pela Nvidia em agosto para atrair mais de US$ 500 bilhões de capital de terceiros para infraestrutura com seu hardware, na qual a Nvidia disse poder garantir até 25% dos negócios. Segundo a Reuters, o acordo deve sair no ano novo; a Bloomberg diz que valor e estrutura podem mudar. A Anthropic não comentou.",
+      "por_que": "Fecha o círculo da semana: depois de dar prazo longo a Amazon e Meta e, segundo o Semafor, financiar a Oracle, a Nvidia agora vende a um laboratório com dinheiro de gestoras de crédito privado e pode garantir parte do risco. Para quem analisa crédito, a pergunta é quanto da demanda por chips depende de dívida e de garantias do próprio fornecedor. A Anthropic já declarou cerca de US$ 895 bilhões em compromissos futuros, a maior parte com computação.",
+      "nota_checagem": "As conversas foram relatadas por fontes anônimas; não há acordo assinado, e nenhuma das empresas confirmou. A estrutura da operação e a parcela que a Nvidia garantiria não foram divulgadas.",
+      "relevancia": "alta",
+      "checagem": "nao_confirmado",
+      "hipotese": "anthropic-nvidia-17bi",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+        },
+        {
+          "nome": "Reuters, via WHTC",
+          "url": "https://whtc.com/2026/12/16/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports/"
+        },
+        {
+          "nome": "TipRanks, sobre a Bloomberg",
+          "url": "https://www.tipranks.com/news/anthropic-wants-to-buy-17-billion-worth-of-nvidia-ai-chips-on-credit-from-goldman-apollo-and-blackstone"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -968,10 +1033,12 @@
     "17/12: Câmara pode votar o mérito do marco legal da IA (PL 2338/2023); Congresso vota o Orçamento de 2027 e a LDO em sessão conjunta",
     "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
     "21/12: entrada prevista da Anthropic no Nasdaq-100",
-    "Senado: MP do Desenrola 3.0 e projeto de R$ 1,54 bilhão em benefícios tributários, aprovados pela Câmara em 15/12",
+    "Câmara vota as mudanças do Senado na MP do Desenrola 3.0, que vale até 04/03/2027; Senado analisa o projeto de R$ 1,54 bilhão em benefícios tributários aprovado pela Câmara em 15/12",
     "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
+    "Sanção ou vetos do PL 4.675/2025, de mercados digitais; depois, o Cade estima 60 dias para montar a nova superintendência",
     "Revisão por matemáticos dos manuscritos da OpenAI sobre abc, Riemann estendida e Beal",
     "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
+    "Negociação da Anthropic para financiar US$ 17 bilhões em chips da Nvidia, com acordo previsto para o ano novo segundo a Reuters",
     "05/01: próximo fim de lock-up da Anthropic, de até 303 milhões de ações",
     "10/01: vence a trégua comercial entre EUA e China",
     "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
@@ -1067,6 +1134,18 @@
     {
       "termo": "Verificação formal",
       "definicao": "Prova matemática, conferida por computador, de que um programa se comporta exatamente como sua especificação em todos os casos cobertos"
+    },
+    {
+      "termo": "Relevância sistêmica (mercados digitais)",
+      "definicao": "Classificação que o Cade poderá dar a grandes plataformas digitais para impor obrigações específicas de concorrência, como portabilidade de dados e interoperabilidade"
+    },
+    {
+      "termo": "Crédito privado",
+      "definicao": "Empréstimos feitos por gestoras e fundos fora do sistema bancário tradicional, hoje uma das principais fontes de dinheiro para data centers e chips de IA"
+    },
+    {
+      "termo": "Formulário 8-K",
+      "definicao": "Comunicado que empresas listadas nos EUA entregam à SEC para informar fatos relevantes, como um incidente cibernético, em poucos dias"
     }
   ]
 }

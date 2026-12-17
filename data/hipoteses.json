@@ -2,6 +2,30 @@
   "atualizado_em": "2026-12-16",
   "hipoteses": [
     {
+      "id": "anthropic-nvidia-17bi",
+      "pergunta": "A Anthropic vai financiar US$ 17 bilhões em chips da Nvidia com Goldman, Apollo e Blackstone?",
+      "categoria": "negocios",
+      "conexoes": [],
+      "status": "em_aberto",
+      "situacao": "Bloomberg e Reuters relatam negociação com fontes anônimas; não há acordo assinado nem confirmação das empresas.",
+      "aberta_em": "2026-12-16",
+      "historico": [
+        {
+          "data": "2026-12-16",
+          "checagem": "nao_confirmado",
+          "titulo": "Bloomberg e Reuters relatam negociação de US$ 17 bilhões",
+          "texto": "Seria a primeira operação da plataforma de financiamento da Nvidia, que pode garantir até 25% dos negócios. A Reuters diz que o acordo deve sair no ano novo; a Bloomberg, que valor e estrutura podem mudar. A Anthropic não comentou.",
+          "fontes": [
+            {
+              "nome": "Reuters, via Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+            }
+          ],
+          "edicao": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "beal-openai",
       "pergunta": "A IA da OpenAI provou a conjectura de Beal?",
       "categoria": "ciencia",
