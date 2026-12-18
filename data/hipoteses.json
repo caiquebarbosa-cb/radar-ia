@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "hipoteses": [
     {
       "id": "anthropic-nvidia-17bi",
@@ -372,7 +372,7 @@
         "modelos"
       ],
       "status": "em_aberto",
-      "situacao": "Especialistas em teoria de operadores já refazem e estendem a construção, e Tao segue estudando a prova; falta revisão por pares.",
+      "situacao": "Especialistas em teoria de operadores refazem e estendem a construção, e Tao publicou um guia comentado da prova, sem ainda dar aval completo; falta revisão por pares.",
       "aberta_em": "2026-12-07",
       "historico": [
         {
@@ -422,6 +422,23 @@
             {
               "nome": "The Next Web",
               "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"
+            }
+          ],
+          "edicao": "2026-12-21"
+        },
+        {
+          "data": "2026-12-15",
+          "checagem": "nao_confirmado",
+          "titulo": "Terence Tao publica guia de 35 páginas sobre o contraexemplo",
+          "texto": "Tao pôs no arXiv uma explicação de como uma construção como a do Claude poderia ter sido achada. Ele chama o artigo da Anthropic de denso e sem motivação e diz que ainda não conferiu com cuidado alguns passos pequenos. O texto é uma leitura comentada, não revisão por pares.",
+          "fontes": [
+            {
+              "nome": "arXiv, Tao",
+              "url": "https://arxiv.org/abs/2612.21477"
+            },
+            {
+              "nome": "MLQ.ai",
+              "url": "https://mlq.ai/news/terence-tao-posts-35-page-guide-to-claudes-invariant-subspace-disproof/"
             }
           ],
           "edicao": "2026-12-21"

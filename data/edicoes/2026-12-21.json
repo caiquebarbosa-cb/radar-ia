@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21",
-  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 16/12)",
+  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 17/12)",
   "periodo": {
     "inicio": "2026-12-14",
     "fim": "2026-12-20",
-    "atualizado_ate": "2026-12-16"
+    "atualizado_ate": "2026-12-17"
   },
   "publicado_em": "2026-12-14",
   "destaques": [
@@ -13,12 +13,12 @@
       "texto": "Rhode Island, Novo México, Kentucky e New Hampshire processaram nove laboratórios, americanos e chineses, e pedem liminar que suspenda o treino e o lançamento de modelos de alto risco até um auditor independente atestar a segurança."
     },
     {
-      "titulo": "Fim da escala 6x1 começa nesta quarta",
-      "texto": "O STF formou maioria em 15/12 para manter o calendário: a jornada máxima cai para 42 horas semanais, com duas folgas, a partir de 16/12, e empresas sem acordo coletivo podem usar dias de até 8h24."
+      "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
+      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e a Anthropic negocia, segundo Bloomberg e Reuters, US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia. Em 17/12, a Bloomberg relatou que a Nvidia quer alugar, em vez de vender, servidores fora dos EUA, e a ação subiu 12%; a Micron faturou US$ 63,6 bilhões, mas caiu 9% com a dúvida sobre o pico do ciclo."
     },
     {
-      "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
-      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre e viu a carteira de contratos encolher; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e, segundo o Semafor, também financia até US$ 15,7 bilhões em equipamentos da Oracle. Em 16/12, Bloomberg e Reuters relataram que a Anthropic negocia US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia, dentro da plataforma em que a própria Nvidia pode garantir parte do risco."
+      "titulo": "Juros altos por mais tempo, aqui e lá fora",
+      "texto": "A ata do Copom não deu data para cortar a Selic, e o Relatório de Política Monetária de 17/12 cortou o PIB de 2027 para 0,7% e prevê inflação de 5,1% no ano, acima da meta até 2029. No mesmo dia, o BCE subiu os juros para 2,75%, uma semana depois da alta do Fed."
     }
   ],
   "itens": [
@@ -909,6 +909,206 @@
           "url": "https://www.tipranks.com/news/anthropic-wants-to-buy-17-billion-worth-of-nvidia-ai-chips-on-credit-from-goldman-apollo-and-blackstone"
         }
       ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "BC corta pela metade o PIB previsto para 2027, a 0,7%, e só vê a inflação na meta depois de 2029",
+      "o_que": "No Relatório de Política Monetária de 17/12, o Banco Central reduziu a projeção de crescimento de 2027 de 1,4% para 0,7% e a de 2026 de 1,8% para 1,7%. A inflação projetada é de 5,5% em 2026 e 5,1% em 2027, só voltando ao intervalo de tolerância no primeiro trimestre de 2028; no horizonte relevante (segundo trimestre de 2028), a projeção subiu de 3,1% para 3,6%. O dólar usado como ponto de partida passou de R$ 5,15 para R$ 5,70. Gabriel Galípolo disse que a economia mais fraca mostra que os juros altos estão funcionando e não deu sinal de quando os cortes voltam.",
+      "por_que": "Juntos, ata e relatório desenham uma economia quase parada com inflação acima da meta, o pior cenário para quem espera queda rápida da Selic, hoje em 13,75%. Para crédito, crescimento perto de zero em 2027 com juro real alto aumenta o risco de inadimplência de empresas e famílias, e pesa na conta de carteiras e FIDCs.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/economia/bc-reduz-a-metade-previsao-do-pib-de-2027/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/economia-perde-folego-inflacao-desafia-bc-e-galipolo-evita-sinalizar-novos-cortes-da-selic/"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "BCE sobe os juros para 2,75% e vê inflação acima da meta até 2029; Banco da Inglaterra surpreende e mantém 4%",
+      "o_que": "Em 17/12, o Banco Central Europeu elevou a taxa de depósito de 2,50% para 2,75%, a terceira alta do ano, em vigor a partir de 23/12. A equipe técnica passou a projetar inflação de 3,1% em 2027 (antes 2,5%) e só 2,0% em 2029, citando o choque de energia de março, que durou mais que o esperado; o banco não prometeu novas altas. No mesmo dia, o Banco da Inglaterra manteve a taxa em 4% por 5 votos a 4, contra a expectativa da maioria dos economistas de alta, e disse que um aumento em fevereiro segue possível.",
+      "por_que": "Com o Fed subindo juros na semana anterior e o BCE agora também, o ciclo global de aperto segue vivo, o que limita o espaço para o real se valorizar e para o Copom cortar. O placar apertado em Londres mostra o quanto os bancos centrais estão divididos entre inflação de energia e crescimento fraco.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Stock Analysis, sobre o BCE",
+          "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
+        },
+        {
+          "nome": "Stock Analysis, sobre o Banco da Inglaterra",
+          "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+        },
+        {
+          "nome": "Banco da Inglaterra",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "titulo": "Lutnick se defende no Senado e prevê indiciamento na Megaspeed; Nvidia sobe 12% com plano de alugar chips fora dos EUA",
+      "o_que": "Em 17/12, o secretário de Comércio, Howard Lutnick, disse ao Comitê Bancário do Senado que espera que a Justiça acuse \"muito em breve\" dois executivos ligados à Megaspeed, de Singapura, chamou de falsas as reportagens de que travou a fiscalização e prometeu entregar mensagens trocadas com Jensen Huang, da Nvidia. Senadores dos dois partidos citaram um telegrama do Departamento de Estado, de junho, que estimou em ao menos US$ 1,2 bilhão os chips contrabandeados para a China em 18 meses. No mesmo dia, a Bloomberg relatou que a Nvidia propõe manter a posse dos servidores fora dos EUA e dividir a receita de aluguel com as nuvens; a ação subiu 11,9%, e o Nasdaq, 4,1%.",
+      "por_que": "O mercado leu o depoimento como sem novidade grave contra a Nvidia, e o modelo de aluguel pode ser a resposta da empresa ao contrabando. Mas ele muda o perfil do negócio: a Nvidia passaria a carregar servidores no balanço e a depender do preço da hora de GPU, o que soma risco ao que já se vê nas vendas a prazo e nos financiamentos a clientes.",
+      "nota_checagem": "Lutnick não controla a acusação, que cabe ao Departamento de Justiça; ninguém foi indiciado até agora. Os termos do aluguel vêm da Bloomberg e, segundo a reportagem, ainda podem mudar. Em 03/01, os democratas assumem o controle do Senado.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "HNGN",
+          "url": "https://www.hngn.com/articles/274160/20261217/lutnick-expects-megaspeed-indictments-defends-nvidia-chip-record.htm"
+        },
+        {
+          "nome": "Tech Policy Press, transcrição do depoimento",
+          "url": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/"
+        },
+        {
+          "nome": "Yahoo Finance, sobre a Bloomberg",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-mulls-rev-sharing-non-192112006.html"
+        },
+        {
+          "nome": "CoinDesk, mercados do dia",
+          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Micron fatura US$ 63,6 bilhões no trimestre, com margem de 87%, mas a ação cai 9% depois do pregão",
+      "o_que": "Em 17/12, a Micron, fabricante de memórias, informou receita de US$ 63,6 bilhões no trimestre encerrado em 03/12, contra US$ 13,6 bilhões um ano antes, com margem bruta de 86,7% e lucro líquido de US$ 47,2 bilhões. Para o trimestre seguinte, projeta receita de US$ 68 bilhões, com margem perto de 87%. Os números vieram acima do consenso, mas a ação, que tinha subido 7,2% no dia, caiu cerca de 9% no pós-mercado.",
+      "por_que": "A demanda dos data centers por memória segue explosiva, e a Micron é um termômetro do gasto com IA. A queda mesmo com resultado recorde mostra o mercado discutindo se a margem já está no pico de um setor historicamente cíclico, como alertou o Wells Fargo ao rebaixar a ação no mesmo dia.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Micron, comunicado de resultados (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+        },
+        {
+          "nome": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/micron-stock-rises-ahead-of-earnings-falls-after-hours-2026-12-17"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "titulo": "Congresso aprova o Orçamento de 2027 com meta de superávit de 0,5% do PIB e R$ 57,4 bilhões em emendas; Desenrola 3.0 vai à sanção",
+      "o_que": "Na noite de 17/12, o Congresso aprovou o Orçamento de 2027, com despesas totais de R$ 7,5 trilhões, meta de superávit primário de R$ 73,2 bilhões (0,5% do PIB, com margem de R$ 36,6 bilhões para cima ou para baixo), salário mínimo de R$ 1.743 e R$ 57,4 bilhões em emendas parlamentares. Na madrugada do mesmo dia, a Câmara derrubou as mudanças do Senado na MP do Desenrola 3.0 e mandou à sanção o texto que permite à União gastar até R$ 15 bilhões para comprar até R$ 150 bilhões em dívidas atrasadas.",
+      "por_que": "A meta de superávit em ano eleitoral será testada por um crescimento que o próprio BC agora vê em 0,7%, o que reduz a arrecadação. Para bancos e fundos de crédito, o Desenrola sancionado abre caminho para vender carteiras inadimplentes à União com deságio de ao menos 90%.",
+      "nota_checagem": "Dois programas incluídos no Orçamento, o Pé-de-Meia Universitário e o PixMEI, ainda dependem de leis não aprovadas.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
+        },
+        {
+          "nome": "CNN Brasil, sobre o Desenrola",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "titulo": "CMN exige sede física exclusiva e dá 12 meses para nova instituição financeira começar a operar",
+      "o_que": "Em 17/12, o Conselho Monetário Nacional aprovou a Resolução CMN 5.359, que muda as regras de autorização de instituições financeiras (Resolução 4.970). A sede passa a ter de ser de uso efetivo e exclusivo, sem escritório virtual ou espaço compartilhado fora do mesmo conglomerado; a autorização caduca se a instituição não entrar em funcionamento em 12 meses, prorrogáveis por mais 12; e o BC pode exigir certificação técnica dos administradores. Vigência em 15/02/2027. Na mesma reunião, a Resolução 5.358 permitiu que, nos dois primeiros anos de obrigatoriedade, o relatório previsto no art. 12-A da Resolução 4.818 tenha só asseguração limitada do auditor.",
+      "por_que": "Mira instituições autorizadas que existem só no papel ou que operam sem estrutura própria, e dá ao BC mais instrumentos para recusar ou cancelar licenças. Quem tem pedido de autorização em andamento ou licença parada precisa rever o plano antes de fevereiro.",
+      "nota_checagem": "Conferido na reprodução do normativo pelo Atlas Público, que cita o BC; a página oficial do BC não abriu nesta rodada.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Atlas Público, Resolução CMN 5.359",
+          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-exige-sede-de-uso-exclusivo-e-muda-regras-de-112506"
+        },
+        {
+          "nome": "Atlas Público, Resolução CMN 5.358",
+          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-faculta-asseguracao-limitada-por-auditor-independente-112503"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Relator do marco da IA propõe multa de até 2% do faturamento global e pagamento a autores; voto pode ficar para segunda",
+      "o_que": "Na noite de 16/12, o relator Aguinaldo Ribeiro (PP-PB) apresentou o parecer ao PL 2338/2023. O texto prevê multa de até 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões por infração do texto do Senado; obriga desenvolvedores de IA generativa a remunerar autores de obras usadas no treino; cria um conselho de IA presidido pela Casa Civil, com a ANPD como secretaria-executiva; e lista como alto risco sistemas usados em contratação, avaliação de funcionários e decisões médicas e judiciais. Em 17/12, a votação não aconteceu e, segundo a imprensa, pode ficar para segunda (21/12).",
+      "por_que": "A multa sobre o faturamento global, sem teto, é o ponto que mais muda o risco para as big techs e deve concentrar a pressão até o voto. Para bancos e gestoras, o recorte de alto risco em decisões sobre pessoas indica onde vão cair as exigências de documentação e supervisão humana.",
+      "nota_checagem": "A data de 21/12 ainda não foi confirmada pela Mesa da Câmara. Se o texto for aprovado com mudanças, volta ao Senado.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Congresso em Foco, com a íntegra do parecer",
+          "url": "https://www.congressoemfoco.com.br/noticia/132550/aguinaldo-ribeiro-apresenta-parecer-ao-marco-legal-da-ia-veja-integra"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/relator-do-marco-da-ia-quer-remunerar-autores-de-livros-musicas-e-noticias"
+        },
+        {
+          "nome": "Tribuna do Sertão, sobre a data",
+          "url": "https://www.tribunadosertao.com.br/politica/2026/12/17/1048172-votacao-do-marco-da-inteligencia-artificial-na-camara-pode-ficar-para-segunda-feira"
+        }
+      ]
+    },
+    {
+      "categoria": "financas",
+      "conexoes": [
+        "ciber"
+      ],
+      "titulo": "JPMorgan dá mais de 25 agentes de IA a seus assessores de alta renda; HSBC proíbe agentes de terceiros nas contas dos clientes",
+      "o_que": "Em 17/12, o J.P. Morgan Private Bank lançou a terceira geração do seu assistente para os cerca de 11 mil assessores do private e do wealth management: mais de 25 agentes que preparam reuniões, acompanham mercado e pesquisa, cuidam de e-mail, fazem apresentações e geram um resumo diário de ideias por cliente, sempre com aprovação do assessor. Na véspera, o HSBC informou que não permite que agentes de IA de terceiros acessem contas ou façam transações nos seus canais digitais até que os riscos possam ser controlados.",
+      "por_que": "Os dois movimentos mostram o desenho que os grandes bancos estão adotando: agentes dentro de casa, sob controle e supervisão, e porta fechada para o agente do cliente. É o caminho oposto ao do Nubank, que abriu a conta a ChatGPT e Claude nesta semana, e antecipa a discussão sobre quem responde por uma ordem dada por um agente.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo Finance, sobre o J.P. Morgan",
+          "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-private-bank-155400364.html"
+        },
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+        },
+        {
+          "nome": "CTOL Digital, sobre o HSBC",
+          "url": "https://www.ctol.digital/news/jpmorgan-ai-agents-hsbc-account-access-banking-safeguards/"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -1027,13 +1227,11 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "Ação dos quatro estados contra os laboratórios de IA: data de audiência e resposta das empresas",
-    "17/12: Howard Lutnick depõe no Comitê Bancário do Senado americano sobre o desvio de chips da Nvidia",
-    "17/12: Relatório de Política Monetária do BC, reunião do CMN e decisões de juros do BCE (alta esperada para 2,75%) e do Banco da Inglaterra; balanço da Micron",
-    "17/12: Câmara pode votar o mérito do marco legal da IA (PL 2338/2023); Congresso vota o Orçamento de 2027 e a LDO em sessão conjunta",
+    "Ação dos quatro estados contra os laboratórios de IA: data de audiência e resposta das empresas; em 16/12, quatro ex-pesquisadores da OpenAI e da Anthropic juntaram ao processo declarações sob juramento dizendo que as empresas afrouxaram checagens de segurança antes de lançamentos",
     "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
-    "21/12: entrada prevista da Anthropic no Nasdaq-100",
-    "Câmara vota as mudanças do Senado na MP do Desenrola 3.0, que vale até 04/03/2027; Senado analisa o projeto de R$ 1,54 bilhão em benefícios tributários aprovado pela Câmara em 15/12",
+    "21/12: possível votação do marco legal da IA (PL 2338/2023) na Câmara; entrada prevista da Anthropic no Nasdaq-100",
+    "Departamento de Justiça americano: Lutnick disse esperar acusação contra executivos ligados à Megaspeed; em 03/01, os democratas assumem o Senado",
+    "Sanção do Orçamento de 2027 e da MP do Desenrola 3.0; Senado analisa o projeto de R$ 1,54 bilhão em benefícios tributários aprovado pela Câmara em 15/12",
     "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
     "Sanção ou vetos do PL 4.675/2025, de mercados digitais; depois, o Cade estima 60 dias para montar a nova superintendência",
     "Revisão por matemáticos dos manuscritos da OpenAI sobre abc, Riemann estendida e Beal",
@@ -1044,6 +1242,8 @@
     "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
     "18/01: GENIUS Act em pleno vigor; emissores de stablecoin precisam de licença ou dispensa do OCC",
     "26 e 27/01: reunião do Fed; contratos futuros apontam alta provável",
+    "04/02/2027: próximas decisões do BCE e do Banco da Inglaterra, que admitiu alta em fevereiro",
+    "15/02/2027: entra em vigor a Resolução CMN 5.359, com sede exclusiva e prazo de 12 meses para instituições autorizadas começarem a operar",
     "31/03/2027: meta da Circle para proteger com criptografia pós-quântica as chaves mais sensíveis do USDC"
   ],
   "glossario": [
@@ -1146,6 +1346,34 @@
     {
       "termo": "Formulário 8-K",
       "definicao": "Comunicado que empresas listadas nos EUA entregam à SEC para informar fatos relevantes, como um incidente cibernético, em poucos dias"
+    },
+    {
+      "termo": "Relatório de Política Monetária (RPM)",
+      "definicao": "Publicação trimestral do Banco Central com suas projeções de inflação e crescimento e a explicação das decisões do Copom"
+    },
+    {
+      "termo": "Taxa de depósito do BCE",
+      "definicao": "Juro que o Banco Central Europeu paga sobre o dinheiro que os bancos deixam com ele; é a principal referência da política monetária na zona do euro"
+    },
+    {
+      "termo": "Divisão de receita (revenue sharing)",
+      "definicao": "Modelo em que o fornecedor mantém a posse do equipamento e fica com parte do que o cliente fatura com ele, em vez de vendê-lo de uma vez"
+    },
+    {
+      "termo": "Margem bruta",
+      "definicao": "Quanto sobra da receita depois do custo direto de produzir o que foi vendido, em percentual da receita"
+    },
+    {
+      "termo": "Asseguração limitada",
+      "definicao": "Revisão de um relatório por auditor independente com escopo menor que a auditoria completa; o auditor diz apenas que não encontrou nada que indique erro relevante"
+    },
+    {
+      "termo": "Caducidade (de autorização)",
+      "definicao": "Perda automática de uma licença quando a condição exigida, como começar a operar em certo prazo, não é cumprida"
+    },
+    {
+      "termo": "Meta de resultado primário",
+      "definicao": "Diferença entre receitas e despesas do governo sem contar os juros da dívida que o Orçamento se compromete a atingir no ano"
     }
   ]
 }
