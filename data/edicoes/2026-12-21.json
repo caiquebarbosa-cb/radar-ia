@@ -1,10 +1,10 @@
 {
   "id": "2026-12-21",
-  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 17/12)",
+  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 18/12)",
   "periodo": {
     "inicio": "2026-12-14",
     "fim": "2026-12-20",
-    "atualizado_ate": "2026-12-17"
+    "atualizado_ate": "2026-12-18"
   },
   "publicado_em": "2026-12-14",
   "destaques": [
@@ -14,11 +14,11 @@
     },
     {
       "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
-      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e a Anthropic negocia, segundo Bloomberg e Reuters, US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia. Em 17/12, a Bloomberg relatou que a Nvidia quer alugar, em vez de vender, servidores fora dos EUA, e a ação subiu 12%; a Micron faturou US$ 63,6 bilhões, mas caiu 9% com a dúvida sobre o pico do ciclo."
+      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e a Anthropic negocia, segundo Bloomberg e Reuters, US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia. Em 17/12, a ação da Nvidia subiu 12% com o aceno de Trump a vendas de chips menos avançados à China e o relato da Bloomberg de que a empresa quer alugar, em vez de vender, servidores fora dos EUA; a Micron faturou US$ 63,6 bilhões, mas caiu 9% com a dúvida sobre o pico do ciclo."
     },
     {
       "titulo": "Juros altos por mais tempo, aqui e lá fora",
-      "texto": "A ata do Copom não deu data para cortar a Selic, e o Relatório de Política Monetária de 17/12 cortou o PIB de 2027 para 0,7% e prevê inflação de 5,1% no ano, acima da meta até 2029. No mesmo dia, o BCE subiu os juros para 2,75%, uma semana depois da alta do Fed."
+      "texto": "A ata do Copom não deu data para cortar a Selic, e o Relatório de Política Monetária de 17/12 cortou o PIB de 2027 para 0,7% e prevê inflação acima da meta até 2029. Lá fora, o BCE subiu os juros para 2,75%, o Banco do Japão para 1,5%, e no Fed, que subiu na semana anterior, John Williams disse em 18/12 que o gasto com IA virou um choque de demanda que pede juros um pouco mais altos."
     }
   ],
   "itens": [
@@ -969,10 +969,10 @@
         "negocios",
         "politica"
       ],
-      "titulo": "Lutnick se defende no Senado e prevê indiciamento na Megaspeed; Nvidia sobe 12% com plano de alugar chips fora dos EUA",
-      "o_que": "Em 17/12, o secretário de Comércio, Howard Lutnick, disse ao Comitê Bancário do Senado que espera que a Justiça acuse \"muito em breve\" dois executivos ligados à Megaspeed, de Singapura, chamou de falsas as reportagens de que travou a fiscalização e prometeu entregar mensagens trocadas com Jensen Huang, da Nvidia. Senadores dos dois partidos citaram um telegrama do Departamento de Estado, de junho, que estimou em ao menos US$ 1,2 bilhão os chips contrabandeados para a China em 18 meses. No mesmo dia, a Bloomberg relatou que a Nvidia propõe manter a posse dos servidores fora dos EUA e dividir a receita de aluguel com as nuvens; a ação subiu 11,9%, e o Nasdaq, 4,1%.",
+      "titulo": "Lutnick se defende no Senado e prevê indiciamento na Megaspeed; Nvidia sobe 12% com aceno de Trump à China e plano de alugar chips fora dos EUA",
+      "o_que": "Em 17/12, o secretário de Comércio, Howard Lutnick, disse ao Comitê Bancário do Senado que espera que a Justiça acuse \"muito em breve\" dois executivos ligados à Megaspeed, de Singapura, chamou de falsas as reportagens de que travou a fiscalização e prometeu entregar mensagens trocadas com Jensen Huang, da Nvidia. Senadores dos dois partidos citaram um telegrama do Departamento de Estado, de junho, que estimou em ao menos US$ 1,2 bilhão os chips contrabandeados para a China em 18 meses. No mesmo dia, a Bloomberg relatou que a Nvidia propõe manter a posse dos servidores fora dos EUA e dividir a receita de aluguel com as nuvens; a ação subiu 11,9%, e o Nasdaq, 4,1%. Parte da imprensa atribuiu a alta sobretudo a uma fala de Trump, relatada pela Reuters, de que aceitaria vender à China chips que não sejam os mais avançados.",
       "por_que": "O mercado leu o depoimento como sem novidade grave contra a Nvidia, e o modelo de aluguel pode ser a resposta da empresa ao contrabando. Mas ele muda o perfil do negócio: a Nvidia passaria a carregar servidores no balanço e a depender do preço da hora de GPU, o que soma risco ao que já se vê nas vendas a prazo e nos financiamentos a clientes.",
-      "nota_checagem": "Lutnick não controla a acusação, que cabe ao Departamento de Justiça; ninguém foi indiciado até agora. Os termos do aluguel vêm da Bloomberg e, segundo a reportagem, ainda podem mudar. Em 03/01, os democratas assumem o controle do Senado.",
+      "nota_checagem": "Lutnick não controla a acusação, que cabe ao Departamento de Justiça; ninguém foi indiciado até agora. Os termos do aluguel vêm da Bloomberg e, segundo a reportagem, ainda podem mudar. Em 03/01, os democratas assumem o controle do Senado. Corrigido em 18/12: a versão anterior atribuía a alta da Nvidia só ao plano de aluguel; a fala de Trump sobre chips para a China também foi apontada como motivo, sem mudança nas regras de exportação até agora.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -992,6 +992,14 @@
         {
           "nome": "CoinDesk, mercados do dia",
           "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+        },
+        {
+          "nome": "Seoul Economic Daily, sobre a fala de Trump",
+          "url": "https://en.sedaily.com/world/2026/12/18/nasdaq-jumps-4-percent-on-china-chip-export-hopes-nvidia"
+        },
+        {
+          "nome": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/nvidia-rallies-12-to-137-77-on-trump-china-chip-remark"
         }
       ]
     },
@@ -1107,6 +1115,122 @@
         {
           "nome": "CTOL Digital, sobre o HSBC",
           "url": "https://www.ctol.digital/news/jpmorgan-ai-agents-hsbc-account-access-banking-safeguards/"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "No Fed, Williams trata o gasto com IA como choque de demanda e pede juros um pouco mais altos",
+      "o_que": "Em 18/12, o presidente do Fed de Nova York, John Williams, que vota nas decisões de juros, disse em entrevista que o investimento e o gasto ligados à IA formam um choque de demanda relevante e mais duradouro, que deve pressionar a inflação nos próximos dois anos, e que isso pede juros \"um pouco mais altos\", sem dizer quanto nem quando. No mesmo dia, a pesquisa final de dezembro da Universidade de Michigan mostrou confiança do consumidor em 56,4 pontos, a maior desde fevereiro, e a inflação esperada para 12 meses caindo de 3,7% para 3,5%.",
+      "por_que": "É um dos dirigentes mais próximos do comando do Fed dizendo que a corrida de investimentos em IA gera inflação antes de gerar produtividade, porque a demanda chega antes da oferta. Se essa leitura prevalecer, o ciclo de data centers passa a sustentar juros americanos altos por mais tempo, com o Treasury de 10 anos já perto de 5%, e isso pesa sobre o custo de capital no mundo todo, inclusive no Brasil.",
+      "nota_checagem": "Williams não indicou tamanho nem data de nova alta. Na mesma pesquisa de Michigan, pelo menos 65% dos consumidores esperam juros maiores em 12 meses pelo quarto mês seguido.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Financial Markets, com a pesquisa de Michigan",
+          "url": "https://www.financialmarkets.com/article/a-fed-voter-says-ai-spending-calls-for-somewhat-higher-rates-households-just-low"
+        },
+        {
+          "nome": "Quartz, sobre a Bloomberg",
+          "url": "https://qz.com/ny-fed-williams-higher-rates-ai-demand-121826"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Banco do Japão sobe os juros para 1,5%, maior nível em 31 anos, com dois votos contra",
+      "o_que": "Em 18/12, o Banco do Japão elevou a taxa básica de 1,25% para 1,5%, a terceira alta de 2026, por 7 votos a 2: Toichiro Asada queria esperar o efeito das altas anteriores, e Ayano Sato via riscos crescentes nos dois sentidos. O banco disse que seguirá subindo os juros, mas o presidente Kazuo Ueda não deu ritmo nem data e apontou as negociações salariais da primavera e o câmbio como peças-chave. O iene quase não reagiu e seguiu perto de 161 por dólar.",
+      "por_que": "Fed, BCE e agora o Banco do Japão subiram juros em dezembro, o que encarece o dinheiro no mundo e tende a pressionar moedas emergentes como o real. Juros japoneses maiores também reduzem a atratividade das operações financiadas em iene, que costumam alimentar ativos de risco lá fora.",
+      "nota_checagem": "Parte da imprensa ligou a alta japonesa à queda do bitcoin no dia; essa relação não está comprovada.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Babypips",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+        },
+        {
+          "nome": "Newsquawk, resumo do dia na Europa",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Grandes bancos americanos atribuem a Estados, como a China, parte dos ataques com IA, segundo o WSJ",
+      "o_que": "Em 18/12, o Wall Street Journal relatou que vários dos maiores bancos dos EUA concluíram internamente, com alta probabilidade, que atores estatais estão por trás de parte relevante dos ataques guiados por IA que vêm sofrendo, muitos com a ferramenta aberta Artex, e que parte deles parece coletar informações sobre o sistema financeiro. Em público, o presidente do PNC, Bill Demchak, disse estar muito assustado com esses ataques, e o Controlador da Moeda, Jonathan Gould, disse no Senado que o sistema bancário está entre os setores mais protegidos. A embaixada chinesa negou apoiar ataques.",
+      "por_que": "Se a autoria estatal se confirmar, o risco deixa de ser só fraude e vira questão de segurança nacional, com mais cobrança de reguladores sobre bancos, custódia e pagamentos. É o mesmo padrão visto em dezembro em seguradoras e plataformas de investimento: ataques automatizados que encurtam para horas o caminho até o acesso privilegiado.",
+      "nota_checagem": "A atribuição vem de fontes anônimas, os bancos não são nomeados e nenhuma autoridade americana confirmou em público a autoria estatal. O uso da Artex, que é aberta, não prova quem comandou os ataques. A comparação com o nível máximo de alerta militar, repetida em manchetes, também é de fontes anônimas.",
+      "relevancia": "alta",
+      "checagem": "nao_confirmado",
+      "hipotese": "bancos-ia-estados",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "The Next Web, sobre o WSJ",
+          "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+        },
+        {
+          "nome": "Futurism",
+          "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "cripto",
+        "pesquisa"
+      ],
+      "titulo": "Pesquisador de Tsinghua usa o GPT-6.3 Astra para criar ataque teórico às curvas elípticas; chaves de 256 bits seguem intactas",
+      "o_que": "Em 15 e 16/12, Kaiyi Zhang, pós-doutorando da Universidade Tsinghua, publicou um preprint que descreve um algoritmo clássico, sem computador quântico, contra o logaritmo discreto em curvas elípticas, base das assinaturas do bitcoin e de parte do TLS; ele diz que o GPT-6.3 Astra, via Codex, fez a maior parte do desenho e das provas. É o primeiro ataque público que escala melhor que o método conhecido (rho de Pollard) conforme a chave cresce, mas numa chave de 256 bits custaria cerca de 2^151 operações, contra 2^128 do método atual. Um dia depois, o criptógrafo Eike Kiltz publicou uma versão com constante menor, também com ajuda de IA.",
+      "por_que": "Na prática, o resultado não aproxima a quebra das chaves usadas hoje: nesse tamanho, o ataque é milhões de vezes mais lento que o já existente. Em teoria, porém, abre uma rota nova, e dois avanços em dois dias, ambos com IA, mostram que esse tipo de ataque pode ser otimizado rápido, o que reforça a pressa na migração para criptografia pós-quântica.",
+      "nota_checagem": "Manchetes de que a IA achou uma nova forma de atacar o bitcoin exageram: o próprio autor diz que não há ameaça prática, e desenvolvedores do bitcoin, como Adam Back, disseram o mesmo. As provas principais ainda não foram conferidas por humanos, e só parte está verificada em Lean. A OpenAI suspendeu a conta de Zhang em 15/12 sem explicar publicamente.",
+      "relevancia": "alta",
+      "checagem": "exagerado",
+      "hipotese": "cripto-ia",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang"
+        },
+        {
+          "nome": "ReasonCore, sobre os preprints de Zhang e Kiltz",
+          "url": "https://reasoncore.dev/post/new-l12-algorithms-for-elliptic-curve-discrete-logs-leave-p-256-and-secp256k1-intact"
+        },
+        {
+          "nome": "Cryptonews",
+          "url": "https://cryptonews.net/news/security/33915479/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciencia",
+      "titulo": "Anthropic publica 270 hipóteses de biologia levantadas pelo Claude e oferece até US$ 100 milhões para testá-las",
+      "o_que": "Em 17/12, a Anthropic lançou o Claude Conjectures, catálogo aberto de 270 hipóteses biológicas que agentes do Claude extraíram de bases públicas de genomas e estruturas de proteínas, a partir de cerca de 2,3 milhões de pistas iniciais filtradas por cientistas. Laboratórios acadêmicos e sem fins lucrativos podem pedir bolsas de US$ 120 mil em dinheiro mais US$ 100 mil em créditos do Claude, num total de até US$ 100 milhões; a análise dos pedidos começa na primeira semana de janeiro.",
+      "por_que": "Diferente das provas matemáticas, que um verificador como o Lean consegue conferir, hipóteses de biologia só se confirmam em bancada, e a empresa decidiu pagar para que laboratórios de fora façam esse teste. O resultado vai medir quanto das descobertas atribuídas à IA sobrevive ao experimento.",
+      "nota_checagem": "Só quatro hipóteses têm resultado preliminar de laboratório, e três delas vieram de modelos mais antigos; nenhuma passou por revisão por pares. A própria Anthropic diz que parte vai se mostrar falsa ou já conhecida, e registrou patentes provisórias sobre dois resultados. Os US$ 100 milhões são um teto.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "nome": "Tech Times",
+          "url": "https://www.techtimes.com/articles/332744/20261218/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-older-models.htm"
         }
       ]
     }
@@ -1228,8 +1352,10 @@
   "implicacoes": [],
   "acompanhar": [
     "Ação dos quatro estados contra os laboratórios de IA: data de audiência e resposta das empresas; em 16/12, quatro ex-pesquisadores da OpenAI e da Anthropic juntaram ao processo declarações sob juramento dizendo que as empresas afrouxaram checagens de segurança antes de lançamentos",
-    "18/12: decisão do Banco do Japão; fim da consulta da ANBIMA sobre classificação de FIDCs",
     "21/12: possível votação do marco legal da IA (PL 2338/2023) na Câmara; entrada prevista da Anthropic no Nasdaq-100",
+    "23/12: IPCA-15 de dezembro; na mesma semana, inflação PCE nos EUA e taxas de referência (LPR) na China",
+    "Ataques com IA a bancos americanos: se alguma autoridade confirma em público a autoria estatal relatada pelo WSJ",
+    "Revisão independente dos preprints de Kaiyi Zhang e Eike Kiltz sobre ataques clássicos a curvas elípticas",
     "Departamento de Justiça americano: Lutnick disse esperar acusação contra executivos ligados à Megaspeed; em 03/01, os democratas assumem o Senado",
     "Sanção do Orçamento de 2027 e da MP do Desenrola 3.0; Senado analisa o projeto de R$ 1,54 bilhão em benefícios tributários aprovado pela Câmara em 15/12",
     "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
@@ -1237,6 +1363,7 @@
     "Revisão por matemáticos dos manuscritos da OpenAI sobre abc, Riemann estendida e Beal",
     "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
     "Negociação da Anthropic para financiar US$ 17 bilhões em chips da Nvidia, com acordo previsto para o ano novo segundo a Reuters",
+    "Primeira semana de janeiro: Anthropic começa a analisar os pedidos de bolsa para testar as hipóteses do Claude Conjectures",
     "05/01: próximo fim de lock-up da Anthropic, de até 303 milhões de ações",
     "10/01: vence a trégua comercial entre EUA e China",
     "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
@@ -1374,6 +1501,22 @@
     {
       "termo": "Meta de resultado primário",
       "definicao": "Diferença entre receitas e despesas do governo sem contar os juros da dívida que o Orçamento se compromete a atingir no ano"
+    },
+    {
+      "termo": "Choque de demanda",
+      "definicao": "Aumento forte e inesperado nos gastos da economia, que tende a subir preços enquanto a oferta não acompanha"
+    },
+    {
+      "termo": "Logaritmo discreto em curvas elípticas",
+      "definicao": "Problema matemático difícil de resolver em que se apoiam as assinaturas digitais do bitcoin e parte da criptografia da internet; achar a solução equivale a descobrir a chave privada"
+    },
+    {
+      "termo": "Rho de Pollard",
+      "definicao": "Melhor método clássico conhecido até agora para atacar curvas elípticas; numa chave de 256 bits exige cerca de 2^128 operações, algo fora do alcance de qualquer computador"
+    },
+    {
+      "termo": "Atribuição (em ciberataques)",
+      "definicao": "Identificação de quem está por trás de um ataque, como um grupo criminoso ou um Estado; costuma levar tempo e raramente é confirmada em público"
     }
   ]
 }
