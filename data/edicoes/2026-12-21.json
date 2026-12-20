@@ -1233,6 +1233,38 @@
           "url": "https://www.techtimes.com/articles/332744/20261218/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-older-models.htm"
         }
       ]
+    },
+    {
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "OpenAI diz ter provado a parte do posto da conjectura de Birch e Swinnerton-Dyer, um dos Problemas do Milênio",
+      "o_que": "Em 19/12, a OpenAI publicou no seu repositório de matemática um artigo de 896 páginas, assinado só como \"OpenAI\" e escrito por um modelo interno ainda não lançado, que diz provar que, para toda curva elíptica sobre os racionais, o posto é igual à ordem do zero da função L em s = 1. É a parte da conjectura que vale o prêmio de US$ 1 milhão do Instituto Clay. Vieram junto três artigos complementares e cerca de 23,6 mil arquivos em Lean; na madrugada de 20/12, Andrew Sutherland, do MIT, rodou checagens independentes e o código em Lean passou.",
+      "por_que": "Se a prova se sustentar, é o primeiro Problema do Milênio resolvido por IA, e reforça a sequência de dezembro (Poincaré em 4D, abc, Riemann estendida, Beal). Apesar do tema, curvas elípticas sobre os racionais não são as usadas na criptografia, que depende de curvas sobre corpos finitos; o resultado não afeta diretamente a segurança de assinaturas e chaves.",
+      "nota_checagem": "A checagem em Lean mostra que o código é consistente, não que os enunciados em Lean correspondem ao problema clássico nem que as partes fora do Lean estão certas; a própria OpenAI avisa que essas partes podem ter problemas. Nenhum matemático de fora publicou revisão, e o Clay exige publicação e dois anos de escrutínio. O valor principal da conjectura (o termo dominante) continua em aberto.",
+      "relevancia": "alta",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "bsd-openai",
+      "fontes": [
+        {
+          "nome": "alphaXiv, o artigo",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+        },
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+        },
+        {
+          "nome": "i10x, sobre a checagem em Lean",
+          "url": "https://i10x.ai/news/analysis-birch-swinnerton-dyer-proof-lean-check-openai"
+        },
+        {
+          "nome": "Sam Altman no X",
+          "url": "https://x.com/sama"
+        }
+      ]
     }
   ],
   "sinais_x": [

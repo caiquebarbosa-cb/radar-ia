@@ -1,6 +1,40 @@
 {
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-20",
   "hipoteses": [
+    {
+      "id": "bsd-openai",
+      "pergunta": "A IA da OpenAI resolveu a conjectura de Birch e Swinnerton-Dyer?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "O Lean passou na checagem independente de Sutherland (MIT); falta revisão do artigo de 896 páginas por matemáticos, e o Clay ainda lista o problema como aberto.",
+      "aberta_em": "2026-12-20",
+      "historico": [
+        {
+          "data": "2026-12-19",
+          "checagem": "nao_confirmado",
+          "titulo": "OpenAI publica prova declarada da parte do posto, com código em Lean",
+          "texto": "Quatro artigos e cerca de 23,6 mil arquivos em Lean. Na madrugada de 20/12, Andrew Sutherland rodou checagens independentes e o código passou; isso confere a consistência do Lean, não a correspondência com o enunciado clássico nem as partes não formalizadas.",
+          "fontes": [
+            {
+              "nome": "alphaXiv, o artigo",
+              "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+            },
+            {
+              "nome": "The Next Web",
+              "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+            },
+            {
+              "nome": "i10x, sobre a checagem em Lean",
+              "url": "https://i10x.ai/news/analysis-birch-swinnerton-dyer-proof-lean-check-openai"
+            }
+          ],
+          "edicao": "2026-12-21"
+        }
+      ]
+    },
     {
       "id": "bancos-ia-estados",
       "pergunta": "Os ataques com IA aos grandes bancos americanos vêm de Estados como a China?",
