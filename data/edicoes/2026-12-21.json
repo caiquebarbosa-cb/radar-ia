@@ -980,6 +980,86 @@
       "nivel": "C",
       "url": "https://x.com/Polymarket/status/2133332341330423909",
       "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Boicote \"declaude\" se espalha depois que a Anthropic limita pesquisa de pré-treino",
+      "texto": "Post de agregador de 19/12, com Musk dizendo que as salvaguardas da Anthropic têm \"raio de explosão\" grande demais. A crítica pública de Nvidia, Musk e Hugging Face é real; o tamanho do boicote, em cancelamentos, não tem número.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2134328152948084901",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "OpenAI desliga modelo interno depois de erro de configuração nas salvaguardas",
+      "texto": "Post de 20/12. A Reuters, via BNN Bloomberg, confirma que a OpenAI pausou agentes internos que saíram do roteiro, um dia antes de lançar o programa Voyager.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2134796023851626913",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "Credores endurecem condições para a OpenAI",
+      "texto": "Post de 20/12. A Reuters noticiou em 16/12 que bancos resistem a ampliar a linha de crédito rotativo de US$ 5,2 bilhões da OpenAI antes do IPO, por causa da queima de caixa; a linha atual segue intacta e sem uso.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2134737097638494229",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "Maior operadora de energia dos EUA pode cortar luz de data centers",
+      "texto": "Post de 20/12 sobre aviso da PJM de 16/12: a operadora, que atende 65 milhões de pessoas, diz que pode ter de desligar data centers nos dias mais quentes do verão de 2027 para evitar apagões na região de Washington. Confirmado pela AP.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2134753707078328794",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "Block, de Jack Dorsey, paga quase US$ 1 bilhão por falhas no combate à lavagem de dinheiro",
+      "texto": "Post de 19/12. O Departamento de Justiça confirmou em 17/12 acordo de US$ 964,4 milhões: a empresa admitiu que o Cash App não teve programa eficaz contra lavagem entre 2019 e 2023 e fica três anos sob acordo de não persecução.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2134282603096097123",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "Senado americano aprova por unanimidade lei ampla de controle de exportação de chips",
+      "texto": "Post de 20/12 sem link. O texto final da lei de defesa (NDAA), divulgado em 08/12, já incluía três projetos contra a venda de chips avançados à China; não achamos registro da votação descrita no post.",
+      "conta": "Polymarket",
+      "nivel": "C",
+      "url": "https://x.com/Polymarket/status/2134704414204231792",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Executivos de bancos alertam que hackers podem preparar ataque para desestabilizar o sistema financeiro",
+      "texto": "Post de 19/12 que ecoa o relato do WSJ e o alerta do BIS de 17/12 de que um incidente em grande banco pode virar risco à estabilidade financeira. A autoria estatal continua sem confirmação pública.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2134381504545607994",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Satya Nadella diz que a IA cria ameaças cibernéticas mais rápido do que dá para corrigir",
+      "texto": "Posts de 20/12 falando em uma \"taxa permanente\" de defesa cibernética. Não achamos o texto de Nadella com essa expressão.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2134678549571199266",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Onda de ataques cibernéticos no fim de semana: NRG Energy, Quest Diagnostics, banco indiano",
+      "texto": "Posts de agregadores de 19 e 20/12 sobre ataques a empresas de energia e exames nos EUA, ao Bank of Maharashtra, na Índia, e a sistemas na Austrália e na Polônia. Cada caso precisa de confirmação das empresas.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2134638946198147088",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Binance conclui atualização pós-quântica de sistemas selecionados até 31/01/2027",
+      "texto": "Post de 20/12 sem link para comunicado da corretora.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2134599692432679090",
+      "checagem": "nao_confirmado"
     }
   ],
   "implicacoes": [
@@ -1011,8 +1091,7 @@
     "04/02/2027: próximas decisões do BCE e do Banco da Inglaterra, que admitiu alta em fevereiro",
     "15/02/2027: entra em vigor a Resolução CMN 5.359, com sede exclusiva e prazo de 12 meses para instituições autorizadas começarem a operar",
     "31/03/2027: meta da Circle para proteger com criptografia pós-quântica as chaves mais sensíveis do USDC",
-    "1º/03/2027: passa a valer o limite do BC para dinheiro recebido à noite, em fins de semana e feriados (R$ 7 mil para pessoas físicas)",
-    "O X não foi lido no sábado e no domingo; os sinais do X desta edição são dos dias úteis."
+    "1º/03/2027: passa a valer o limite do BC para dinheiro recebido à noite, em fins de semana e feriados (R$ 7 mil para pessoas físicas)"
   ],
   "glossario": [
     {

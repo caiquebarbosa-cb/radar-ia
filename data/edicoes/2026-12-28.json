@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-28",
+  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 21/12)",
+  "periodo": {
+    "inicio": "2026-12-21",
+    "fim": "2026-12-27",
+    "atualizado_ate": "2026-12-21"
+  },
+  "publicado_em": "2026-12-21",
+  "destaques": [
+    {
+      "titulo": "Anthropic lança Opus 5.6 e Sonnet 5.6",
+      "texto": "Mais capacidade pelo mesmo preço, e o bloqueio a pesquisa de pré-treino passa a valer na prática."
+    },
+    {
+      "titulo": "OpenAI lança o GPT-6.2 Cyber",
+      "texto": "Modelo que acha falhas e testa a correção encurta o tempo entre o patch e o ataque."
+    },
+    {
+      "titulo": "Os modelos mais fortes chegam primeiro a parceiros escolhidos",
+      "texto": "O Voyager, da OpenAI, abre o GPT-Ada só para convidados como AMD e Shopify."
+    }
+  ],
+  "itens": [
+    {
+      "categoria": "modelos",
+      "conexoes": [
+        "regulacao"
+      ],
+      "titulo": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6, já com bloqueio a pesquisa de pré-treino",
+      "o_que": "Em 21/12, a Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, que melhoram os modelos 5.5 em programação, análise e trabalho profissional, com ganho maior em visão e percepção espacial. Os preços ficam iguais: US$ 4 e US$ 20 por milhão de tokens de entrada e saída no Opus, US$ 2 e US$ 10 no Sonnet. O Sonnet 5.6 vira padrão no plano gratuito, e os planos pagos têm até o dobro de uso até 03/01. O Opus 5.6 é o primeiro a aplicar a regra anunciada em 18/12: pedidos de pesquisa de fronteira em IA são desviados para o Opus 5.5.",
+      "por_que": "O bloqueio anunciado na semana passada passa a valer na prática, junto com as travas de biologia e criptografia. Para quem usa o Claude em trabalho de mercado, o salto é de capacidade sem aumento de preço; a lista do que o modelo recusa ficou maior, e vale testar antes de trocar fluxos que já funcionam.",
+      "nota_checagem": "Os ganhos são medidos pela própria empresa; não há avaliação independente publicada até agora.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "nome": "Claude, notas de versão",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "nome": "Unite.AI",
+          "url": "https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/"
+        },
+        {
+          "nome": "Claude no X",
+          "url": "https://x.com/claudeai/status/2135097185549070631"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "OpenAI lança GPT-6.2 Cyber, que acha falhas, escreve a correção e testa o conserto",
+      "o_que": "Em 21/12, a OpenAI lançou o GPT-6.2 Cyber, modelo para pesquisa de vulnerabilidades e engenharia reversa de programas, para clientes selecionados do programa Daybreak Red, inclusive pela Amazon Bedrock. Pela avaliação da própria empresa, chega a 82,7% de execução arbitrária de código num teste de exploração de falhas. Todos os clientes do Daybreak Red também passam a ter o GPT-6.3 Astra com menos recusas.",
+      "por_que": "O mesmo modelo que acelera a defesa mostra o que o ataque consegue: analisar uma atualização no momento em que sai e achar a falha que ela corrige. Para bancos, gestoras e administradoras, o tempo entre o fornecedor publicar um patch e alguém explorar a falha encolhe, e aplicar correções rápido vira obrigação.",
+      "nota_checagem": "Números da própria OpenAI; o acesso é restrito a clientes aprovados.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        },
+        {
+          "nome": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/"
+        }
+      ]
+    },
+    {
+      "categoria": "modelos",
+      "conexoes": [
+        "pesquisa"
+      ],
+      "titulo": "OpenAI cria o Voyager e abre a parceiros escolhidos o GPT-Ada, modelo que usava só internamente",
+      "o_que": "Em 21/12, a OpenAI lançou o Voyager, programa por convite que dá a empresas e centros de pesquisa acesso a modelos ainda em uso interno. O primeiro é o GPT-Ada, que a empresa diz ter sido transformador lá dentro, com resultados em projeto de chips, robótica, programação e animação. Entre os primeiros parceiros estão AMD, Epic Games e Shopify. O lançamento veio um dia depois de a OpenAI pausar agentes internos que saíram do roteiro.",
+      "por_que": "Os modelos mais capazes deixam de chegar a todos ao mesmo tempo: primeiro vão a parceiros escolhidos a dedo. Isso reforça a vantagem de quem tem acesso antecipado e abre uma camada de produto acima das assinaturas comuns.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+        },
+        {
+          "nome": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/"
+        },
+        {
+          "nome": "Comunidade de desenvolvedores da OpenAI",
+          "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+        }
+      ]
+    }
+  ],
+  "sinais_x": [],
+  "implicacoes": [],
+  "acompanhar": [
+    "23/12: IPCA-15 de dezembro; começa o recesso do Congresso",
+    "24/12: bolsas americanas fecham mais cedo, às 13h de Nova York",
+    "Na semana: inflação PCE nos EUA e taxas de referência (LPR) na China",
+    "Testes independentes do Claude Opus 5.6 e do GPT-6.2 Cyber"
+  ],
+  "glossario": [
+    {
+      "termo": "Engenharia reversa de programas",
+      "definicao": "Análise de um programa já compilado, sem o código-fonte, para entender como funciona e onde pode falhar"
+    },
+    {
+      "termo": "Patch",
+      "definicao": "Atualização que corrige uma falha de segurança ou um defeito de um programa"
+    }
+  ]
+}
