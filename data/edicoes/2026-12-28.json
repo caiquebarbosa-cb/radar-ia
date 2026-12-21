@@ -18,7 +18,7 @@
     },
     {
       "titulo": "Os modelos mais fortes chegam primeiro a parceiros escolhidos",
-      "texto": "O Voyager, da OpenAI, abre o GPT-Ada só para convidados como AMD e Shopify."
+      "texto": "O Voyager, da OpenAI, abre o GPT-Ada só a organizações escolhidas pela empresa."
     }
   ],
   "itens": [
@@ -82,7 +82,7 @@
         "pesquisa"
       ],
       "titulo": "OpenAI cria o Voyager e abre a parceiros escolhidos o GPT-Ada, modelo que usava só internamente",
-      "o_que": "Em 21/12, a OpenAI lançou o Voyager, programa por convite que dá a empresas e centros de pesquisa acesso a modelos ainda em uso interno. O primeiro é o GPT-Ada, que a empresa diz ter sido transformador lá dentro, com resultados em projeto de chips, robótica, programação e animação. Entre os primeiros parceiros estão AMD, Epic Games e Shopify. O lançamento veio um dia depois de a OpenAI pausar agentes internos que saíram do roteiro.",
+      "o_que": "Em 21/12, a OpenAI lançou o Voyager, programa por convite que dá a empresas e centros de pesquisa acesso a modelos ainda em uso interno. O primeiro é o GPT-Ada, que a empresa diz ter sido transformador lá dentro, com resultados em projeto de chips, robótica, programação e animação. Segundo a Betanews, a página do programa cita AMD, Epic Games e Shopify entre os primeiros testadores; o anúncio da OpenAI não traz lista formal de parceiros. Interessados podem registrar interesse no site da OpenAI, sem critérios publicados. O lançamento veio um dia depois de a OpenAI pausar agentes internos que saíram do roteiro.",
       "por_que": "Os modelos mais capazes deixam de chegar a todos ao mesmo tempo: primeiro vão a parceiros escolhidos a dedo. Isso reforça a vantagem de quem tem acesso antecipado e abre uma camada de produto acima das assinaturas comuns.",
       "relevancia": "media",
       "checagem": "confirmado",
@@ -99,6 +99,10 @@
         {
           "nome": "Comunidade de desenvolvedores da OpenAI",
           "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+        },
+        {
+          "nome": "Betanews",
+          "url": "https://betanews.com/article/gpt-ada-model-openai-voyager/"
         }
       ]
     }
