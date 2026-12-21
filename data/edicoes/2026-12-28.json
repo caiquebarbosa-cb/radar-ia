@@ -30,7 +30,7 @@
       "titulo": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6, já com bloqueio a pesquisa de pré-treino",
       "o_que": "Em 21/12, a Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, que melhoram os modelos 5.5 em programação, análise e trabalho profissional, com ganho maior em visão e percepção espacial. Os preços ficam iguais: US$ 4 e US$ 20 por milhão de tokens de entrada e saída no Opus, US$ 2 e US$ 10 no Sonnet. O Sonnet 5.6 vira padrão no plano gratuito, e os planos pagos têm até o dobro de uso até 03/01. O Opus 5.6 é o primeiro a aplicar a regra anunciada em 18/12: pedidos de pesquisa de fronteira em IA são desviados para o Opus 5.5.",
       "por_que": "O bloqueio anunciado na semana passada passa a valer na prática, junto com as travas de biologia e criptografia. Para quem usa o Claude em trabalho de mercado, o salto é de capacidade sem aumento de preço; a lista do que o modelo recusa ficou maior, e vale testar antes de trocar fluxos que já funcionam.",
-      "nota_checagem": "Os ganhos são medidos pela própria empresa; não há avaliação independente publicada até agora.",
+      "nota_checagem": "A maior parte dos números é da própria Anthropic. No índice independente da Artificial Analysis, o Opus 5.6 lidera, com 65 pontos, mas fica abaixo do Opus 5.5 num teste de documentos, apresentações e planilhas (GDPval-AA: 1.766 contra 1.866).",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": true,
@@ -50,6 +50,10 @@
         {
           "nome": "Claude no X",
           "url": "https://x.com/claudeai/status/2135097185549070631"
+        },
+        {
+          "nome": "OfficeChai",
+          "url": "https://officechai.com/ai/claude-opus-5-6-benchmarks-sonnet-5-6-benchmarks/"
         }
       ]
     },
