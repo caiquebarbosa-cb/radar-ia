@@ -2,13 +2,12 @@
   "edicoes": [
     {
       "id": "2026-12-21",
-      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 18/12)",
+      "titulo": "Radar IA & Economia — semana 14 a 20/12/2026",
       "periodo": {
         "inicio": "2026-12-14",
-        "fim": "2026-12-20",
-        "atualizado_ate": "2026-12-18"
+        "fim": "2026-12-20"
       },
-      "resumo": "Estados processam laboratórios para parar a IA de fronteira; no Fed, Williams diz que o gasto com IA pede juros mais altos, e Banco do Japão e BCE sobem juros; bancos americanos atribuem a Estados parte dos ataques com IA, segundo o WSJ; relator do marco da IA propõe multa de até 2% do faturamento global."
+      "resumo": "Estados vão à Justiça para frear a IA de fronteira e a Anthropic limita o próprio Claude; Oracle, Nvidia e Anthropic expõem quem paga a conta da IA; juros altos por mais tempo, aqui e lá fora; OpenAI diz ter provado parte de Birch e Swinnerton-Dyer."
     },
     {
       "id": "2026-12-14",

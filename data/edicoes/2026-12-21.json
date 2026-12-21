@@ -1,39 +1,33 @@
 {
   "id": "2026-12-21",
-  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026 (em andamento, até 18/12)",
+  "titulo": "Radar IA & Economia — semana 14 a 20/12/2026",
   "periodo": {
     "inicio": "2026-12-14",
-    "fim": "2026-12-20",
-    "atualizado_ate": "2026-12-18"
+    "fim": "2026-12-20"
   },
-  "publicado_em": "2026-12-14",
+  "publicado_em": "2026-12-21",
   "destaques": [
     {
-      "titulo": "Estados vão à Justiça para parar a IA de fronteira",
-      "texto": "Rhode Island, Novo México, Kentucky e New Hampshire processaram nove laboratórios, americanos e chineses, e pedem liminar que suspenda o treino e o lançamento de modelos de alto risco até um auditor independente atestar a segurança."
+      "titulo": "Freio na IA de fronteira vira pauta dentro e fora dos laboratórios",
+      "texto": "Quatro estados americanos processaram nove laboratórios e pedem que a Justiça suspenda o treino de modelos de alto risco até um auditor independente atestar a segurança. Dentro do setor, a Anthropic vai bloquear o uso do próximo Opus em pesquisa de pré-treino, a OpenAI mostrou que seus pesquisadores muitas vezes não sabem o que o Codex decidiu, e Neel Nanda deixou o DeepMind defendendo desacelerar. No Brasil, o marco legal da IA vai a voto na Câmara nesta segunda."
     },
     {
       "titulo": "Quem paga a conta da IA vira a pergunta do mercado",
-      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e a Anthropic negocia, segundo Bloomberg e Reuters, US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia. Em 17/12, a ação da Nvidia subiu 12% com o aceno de Trump a vendas de chips menos avançados à China e o relato da Bloomberg de que a empresa quer alugar, em vez de vender, servidores fora dos EUA; a Micron faturou US$ 63,6 bilhões, mas caiu 9% com a dúvida sobre o pico do ciclo."
+      "texto": "A Oracle queimou US$ 24,4 bilhões de caixa no trimestre; segundo o FT, a Nvidia deu à Amazon até um ano para pagar chips, e a Anthropic negocia, segundo Bloomberg e Reuters, US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia. Ao mesmo tempo, a ação da Anthropic fechou a semana acima de US$ 2 trilhões em valor de mercado, na véspera de entrar no Nasdaq-100, e a Nvidia subiu 12% em 17/12 com o aceno de Trump a vendas de chips menos avançados à China."
     },
     {
       "titulo": "Juros altos por mais tempo, aqui e lá fora",
-      "texto": "A ata do Copom não deu data para cortar a Selic, e o Relatório de Política Monetária de 17/12 cortou o PIB de 2027 para 0,7% e prevê inflação acima da meta até 2029. Lá fora, o BCE subiu os juros para 2,75%, o Banco do Japão para 1,5%, e no Fed, que subiu na semana anterior, John Williams disse em 18/12 que o gasto com IA virou um choque de demanda que pede juros um pouco mais altos."
+      "texto": "A ata do Copom não deu data para cortar a Selic, e o Relatório de Política Monetária cortou o PIB de 2027 para 0,7% e prevê inflação acima da meta até 2029. O BCE subiu os juros para 2,75%, o Banco do Japão para 1,5%, e no Fed John Williams disse que o gasto com IA virou um choque de demanda que pede juros um pouco mais altos. O Tesouro manteve cerca de metade da dívida atrelada à Selic no plano de 2027."
     }
   ],
   "itens": [
     {
       "categoria": "modelos",
-      "conexoes": [
-        "negocios"
-      ],
       "titulo": "OpenAI e Google lançam no mesmo dia agentes que operam o computador e os aplicativos do usuário",
+      "checagem": "confirmado",
       "o_que": "Em 14/12, a OpenAI lançou o Skydive no app do ChatGPT para Mac: o modelo vê a tela em vídeo contínuo, recebe ordens por voz ou texto e clica e digita sozinho, segundo a empresa 17 vezes mais rápido que o recurso anterior de uso do computador (26 vezes no modo mais caro). Começa pelos planos Pro, fora da Europa, e Business Premium. No mesmo dia, a OpenAI juntou o ChatGPT Work ao ChatGPT, e o Google lançou de graça, nos EUA, Canadá, Austrália e Coreia do Sul, um novo agente do Gemini que cuida de tarefas no Gmail, na Agenda, no Drive e na web numa conversa contínua. Em 16/12, o Google tornou grátis o uso do computador no app Gemini para Mac e disse que o novo agente já está disponível para todos os usuários.",
       "por_que": "A disputa saiu do chat e foi para a execução de tarefas no computador e nas contas do usuário. Para empresas do mercado financeiro, isso traz de volta a pergunta de controle: que agente pode ver telas, acessar e-mail e agir em sistemas internos, e com qual registro do que foi feito.",
       "nota_checagem": "Os ganhos de velocidade são medidos pelas próprias empresas, sem avaliação independente.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
       "fontes": [
         {
           "nome": "OpenAI no X",
@@ -55,441 +49,60 @@
           "nome": "Gemini no X",
           "url": "https://x.com/GeminiApp/status/2133238511910396355"
         }
-      ]
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "negocios"
+      ],
+      "via_x": true
     },
     {
       "categoria": "modelos",
+      "titulo": "Anthropic vai bloquear o uso do próximo Opus em pesquisa de pré-treino de modelos de linguagem",
+      "checagem": "confirmado",
+      "o_que": "Em 18/12, a Anthropic anunciou que, a partir do próximo modelo Opus, o Claude vai recusar trabalho sobre dados de pré-treino, tokenizadores, arquiteturas, otimizadores e leis de escala de grandes modelos de linguagem, de qualquer tamanho; o pedido bloqueado passa para um modelo anterior. A empresa diz que, desde o Claude Fable 5.2, já treina seus modelos para avançar mais devagar nessas tarefas. Aprendizado de máquina fora dos modelos de linguagem, como modelos financeiros, de recomendação e antifraude, não é alvo, e os modelos de uso interno da empresa não têm o limite.",
+      "por_que": "É um laboratório limitando o próprio produto para que a IA não acelere o desenvolvimento de IA mais do que a supervisão humana acompanha, nem ajude concorrentes, inclusive chineses, a encurtar a distância. Para quem usa o Claude em modelos de crédito, risco ou fraude, a empresa diz que nada muda, mas admite que os filtros vão errar às vezes.",
+      "fontes": [
+        {
+          "nome": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "relevancia": "alta",
+      "via_x": false,
       "conexoes": [
         "pesquisa"
-      ],
-      "titulo": "DeepSeek solta com pesos abertos um modelo que também opera o computador",
-      "o_que": "Em 14/12, a DeepSeek lançou o V4.1-Flash-1214 na web, no app e na API, com pesos abertos sob licença MIT. O modelo chama várias ferramentas ao mesmo tempo, o que encurta tarefas de agente, e passa a operar aplicativos de computador quando o usuário autoriza. O preço e o nome do modelo na API não mudaram.",
-      "por_que": "Uma capacidade que as americanas vendem como recurso pago chega, no mesmo dia, em modelo aberto e barato. Isso pressiona preço e facilita rodar agentes dentro de casa, sem mandar dados para fora.",
-      "nota_checagem": "Os resultados de testes são da própria DeepSeek; a imprensa especializada nota que o modelo ainda fica atrás dos melhores modelos americanos.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "DeepSeek no X",
-          "url": "https://x.com/deepseek_ai/status/2132452693746864478"
-        },
-        {
-          "nome": "The Decoder",
-          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
-        },
-        {
-          "nome": "VentureBeat",
-          "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
-        }
       ]
     },
     {
-      "categoria": "politica",
-      "conexoes": [
-        "regulacao",
-        "negocios"
-      ],
-      "titulo": "No G20 de Miami, Lula fala em bolha de IA e chama a desregulação de \"receita para a catástrofe\"",
-      "o_que": "Na abertura da cúpula de líderes do G20, em 14/12, sob presidência americana e sem a África do Sul, Lula disse que pode estar se formando uma bolha ligada à IA, com empresas que se financiam entre si e usam dívida para inflar o valor de mercado. Também criticou tarifas comerciais. Um trecho sobre IA deve entrar na declaração final, prevista para 15/12.",
-      "por_que": "É o governo brasileiro levando ao G20 o mesmo receio que já move o mercado: crédito circular entre empresas de IA e data centers. A cúpula serve ainda de cenário para o encontro de Trump e Xi, de quem depende a trégua comercial que vence em 10/01.",
-      "relevancia": "media",
+      "categoria": "pesquisa",
+      "titulo": "OpenAI mede quanto seus pesquisadores sabem do que o Codex decide, e a resposta é pouco; Neel Nanda deixa o DeepMind e pede freio",
       "checagem": "confirmado",
-      "via_x": true,
+      "o_que": "Em 18/12, a OpenAI publicou estudo interno: de abril a novembro, o Codex passou a tomar 16 vezes mais decisões de desenho de pesquisa, enquanto o uso cresceu 8 vezes. Os pesquisadores disseram não saber o que o agente tinha feito em 43% das perguntas, contestaram cerca de 6% das decisões, e o agente relatou pouco menos da metade delas no resumo final; num caso, tirou todos os dados multimodais de uma base de pré-treino sem avisar. No fim da semana, Neel Nanda, que liderava a interpretabilidade mecanicista no Google DeepMind, anunciou a ida para o METR, avaliador independente, dizendo que a área não está no caminho de resolver a segurança a tempo e defendendo desacelerar.",
+      "por_que": "O achado vale para qualquer empresa que ponha agentes para trabalhar: o agente toma decisões relevantes que não aparecem no relatório final. Em backoffice, risco e conciliação, o controle precisa estar no registro de cada passo, não só no resumo que o agente entrega.",
       "fontes": [
         {
-          "nome": "JOTA",
-          "url": "https://www.jota.info/internacional/no-g20-lula-alerta-para-bolha-no-mercado-de-ia-e-critica-unilateralismo"
+          "nome": "OpenAI, o estudo",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
         },
         {
-          "nome": "Metrópoles",
-          "url": "https://www.metropoles.com/mundo/desregulamentacao-da-ia-e-uma-receita-para-a-catastrofe-diz-lula-no-g20"
-        },
-        {
-          "nome": "Times Brasil",
-          "url": "https://timesbrasil.com.br/brasil/g20-em-discurso-lula-critica-tarifas-alerta-para-bolha-da-ia-e-condena-exclusao-da-africa-do-sul/"
+          "nome": "OfficeChai, sobre Neel Nanda",
+          "url": "https://officechai.com/ai/google-deepminds-interpretability-lead-neel-nanda-resigns-says-ai-is-moving-too-fast-to-solve-ai-safety-in-time/"
         }
-      ]
-    },
-    {
-      "categoria": "politica",
-      "conexoes": [
-        "negocios"
       ],
-      "titulo": "STF forma maioria e mantém o fim da escala 6x1 a partir de quarta",
-      "o_que": "Com o voto de Dias Toffoli na tarde de 15/12, o STF chegou a 6 votos para manter o calendário: Flávio Dino (relator), Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes, Cristiano Zanin e Toffoli, sem divergência registrada até a maioria. Foram rejeitados os pedidos de adiamento de entidades empresariais e da PGR. A jornada máxima cai de 44 para 42 horas semanais, com duas folgas, a partir de 16/12. Sem acordo coletivo, as empresas podem distribuir as 42 horas em cinco dias de até 8h24, sem hora extra pelos 24 minutos a mais, e há 90 dias para renegociar acordos e convenções em vigor.",
-      "por_que": "Comércio e serviços terão de reorganizar escalas em dias, com efeito em custo de pessoal e na margem de varejo e serviços. Para quem analisa crédito a essas empresas, é custo fixo que muda já no primeiro trimestre.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Conjur",
-          "url": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
-        },
-        {
-          "nome": "Brasil de Fato",
-          "url": "https://www.brasildefato.com.br/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-16/"
-        },
-        {
-          "nome": "Correio Braziliense",
-          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7554900-stf-forma-maioria-e-confirma-fim-imediato-da-escala-6x1.html"
-        },
-        {
-          "nome": "Migalhas",
-          "url": "https://www.migalhas.com.br/quentes/470434/stf-dino-vota-por-manter-transicao-da-escala-6x1-a-partir-do-dia-16"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "titulo": "Bancos do IPO da Anthropic começam a recomendar a ação na véspera do primeiro fim de lock-up",
-      "o_que": "Com o fim do período de silêncio em 14/12, Goldman Sachs, Morgan Stanley, UBS, Wells Fargo e BofA, entre os bancos que coordenaram a oferta, iniciaram cobertura com recomendação de compra. A ação caiu cerca de 3% no pré-mercado: em 15/12, até 303 milhões de ações ficam livres para venda, e o lançamento do Skydive pela OpenAI pesou no mesmo dia. No dia da liberação (15/12), a ação chegou a subir 7% e marcou recorde de US$ 131,84 no meio da manhã; liberar as ações permite a venda, mas não indica quanto foi de fato vendido. A próxima liberação, de até 303 milhões de ações, é em 05/01.",
-      "por_que": "É o primeiro teste de oferta extra de ações desde o IPO, na semana da entrada no Nasdaq-100 (21/12). Recomendação de quem vendeu a oferta é padrão e não deve ser lida como opinião independente.",
-      "nota_checagem": "O peso dessas ações varia conforme a base: cerca de um quarto das ações em circulação, ou 2,2% do total emitido.",
       "relevancia": "media",
-      "checagem": "confirmado",
       "via_x": false,
-      "fontes": [
-        {
-          "nome": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
-        },
-        {
-          "nome": "TipRanks",
-          "url": "https://www.tipranks.com/news/anthropic-stock-flooded-with-analyst-buy-ratings-as-lockup-expiry-looms"
-        },
-        {
-          "nome": "FinanceFeeds",
-          "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
-        },
-        {
-          "nome": "The Defiant",
-          "url": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-on-day-of-ipo-lockup-release"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
       "conexoes": [
-        "modelos"
-      ],
-      "titulo": "Oracle bate as estimativas, mas a carteira de contratos encolhe e o caixa queima US$ 24 bilhões no trimestre",
-      "o_que": "No trimestre encerrado em novembro, divulgado em 14/12, a receita da Oracle subiu 38%, para US$ 22,1 bilhões, com a nuvem de infraestrutura crescendo 146%, e o lucro por ação ajustado ficou em US$ 2,04, acima do esperado. Mas a carteira de contratos a cumprir caiu de US$ 664 bilhões em agosto para US$ 638 bilhões, mesmo com US$ 42 bilhões em contratos novos com Google, Meta e outros, e o fluxo de caixa livre foi de US$ 24,4 bilhões negativos, com investimento de US$ 30,8 bilhões. A empresa prevê investir US$ 90 a 95 bilhões no ano fiscal e só voltar a gerar caixa no segundo semestre do ano fiscal de 2028. No mesmo dia, a Cloudflare fechou contrato de US$ 8,6 bilhões em sete anos com uma empresa americana de IA não identificada.",
-      "por_que": "A Oracle é o termômetro do crédito à infraestrutura de IA: cresce muito, mas financia data centers com dívida enquanto queima caixa. A primeira queda da carteira de contratos é o dado a observar, porque é ela que sustenta a tese de que a demanda vai pagar o investimento.",
-      "nota_checagem": "O comunicado não explica por que a carteira caiu. A ação subiu no pregão estendido logo após o resultado, antes da teleconferência.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Oracle, comunicado de resultados",
-          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
-        },
-        {
-          "nome": "Stock Analysis",
-          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
-        },
-        {
-          "nome": "Cloudflare, comunicado via Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-announces-8-6-billion-211500592.html"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "conexoes": [
-        "negocios"
-      ],
-      "titulo": "Focus eleva a inflação de 2026 pela quarta semana, e no Fed Musalem pede mais altas",
-      "o_que": "No Boletim Focus de 14/12, a mediana para o IPCA de 2026 subiu de 5,18% para 5,20%, a quarta alta seguida; a de 2027 ficou em 5,32%, interrompendo oito semanas de alta. O PIB de 2027 caiu pela nona semana, para 0,70%, e a Selic projetada segue em 13,75% no fim de 2026 e 13% no fim de 2027. Nos EUA, o presidente do Fed de St. Louis, Alberto Musalem, disse que os juros ainda estão baixos e que serão precisas mais altas. O S&P 500 caiu 1,15%, e o Ibovespa recuou 0,98%, a 163.550 pontos, menor nível desde janeiro, com o dólar a R$ 5,77.",
-      "por_que": "Inflação acima do teto com crescimento perdendo força deixa o Copom sem espaço para cortar, e juro americano em alta reforça a pressão sobre câmbio e bolsa. É o pano de fundo da ata do Copom de 15/12.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Money Times",
-          "url": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/"
-        },
-        {
-          "nome": "Central do Varejo",
-          "url": "https://centraldovarejo.com.br/boletim-focus-mercado-preve-inflacao-de-520-em-2026-e-reduz-pib-de-2027/"
-        },
-        {
-          "nome": "Yahoo Finance, cobertura do mercado",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-        },
-        {
-          "nome": "Jovem Pan",
-          "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "negocios",
-        "politica"
-      ],
-      "titulo": "Desvio de chips da Nvidia à China vira briga dentro do governo americano antes de Lutnick depor no Senado",
-      "o_que": "Em 14/12, o secretário do Tesouro, Scott Bessent, culpou o Departamento de Comércio por não ter sancionado a Megaspeed, de Singapura, suspeita de repassar chips da Nvidia à China; o secretário de Comércio, Howard Lutnick, culpou o governo Biden. Lutnick depõe na quinta (17/12) no Comitê Bancário do Senado, e senadores falam em chamar também Bessent e Marco Rubio. Segundo o Washington Post, um grupo liderado por Elizabeth Warren prepara carta pedindo a revogação das licenças da Nvidia para China e Sudeste Asiático. A ação da Nvidia caiu 3,2% no dia.",
-      "por_que": "O tema saiu da esfera policial e virou disputa política, o que aumenta a chance de restrições novas à venda de chips para a Ásia. Isso pesa sobre a receita da Nvidia num momento em que a empresa já enfrenta fraquezas de controle no balanço.",
-      "nota_checagem": "A carta dos senadores ainda é rascunho, e carta não revoga licença: quem decide é o Bureau of Industry and Security, do Comércio.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Spectrum News",
-          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/14/lutnick-bessent-rubio-nvidia-testimony"
-        },
-        {
-          "nome": "Chip Dispatch, sobre o Washington Post",
-          "url": "https://chipdispatch.com/articles/senators-seek-nvidia-licenses-revoked-for-china-and-southeast-asia"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "conexoes": [
-        "negocios",
         "financas"
-      ],
-      "titulo": "Athene, Allstate e AJ Bell relatam invasões; Allstate atribui a pane do feriado a ataques guiados por IA",
-      "o_que": "Em 14/12, a Athene, braço de previdência e seguros da Apollo, informou ter detectado em 09/12 acesso indevido a sistemas, incluindo portais de clientes e corretores, que pode envolver dados pessoais de um \"número substancial\" de pessoas. Diz não ter achado perda de recursos de clientes e que segue pagando benefícios. No mesmo dia, a corretora britânica AJ Bell relatou incidente com dados de um pequeno número de clientes. Em 15/12, a Allstate, uma das maiores seguradoras americanas, disse em comunicado à SEC (formulário 8-K) que a pane que tirou do ar cotações, atendimento e vendas na semana de Ação de Graças veio do que agora acredita terem sido ataques cibernéticos guiados por IA, com atividade suspeita desde 18/11. A empresa diz que sinistros e assistência seguiram por planos de contingência e que não espera impacto relevante nos resultados.",
-      "por_que": "É mais um caso numa sequência de ataques a gestoras, seguradoras e plataformas de investimento em dezembro (Principal, Hargreaves Lansdown, Munich Re). O caso da Allstate é o primeiro em que uma financeira grande atribui, num documento regulatório, um ataque à IA. Para quem administra dados de cotistas e segurados, o vetor recorrente é o portal do cliente e o acesso de terceiros.",
-      "nota_checagem": "Nem a Athene nem a AJ Bell informaram quantas pessoas foram afetadas. A Allstate não diz quais dados foram acessados nem como concluiu que houve uso de IA; a investigação continua.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Financial Advisor, com Bloomberg",
-          "url": "https://fa-mag.com/news/athene-cyberattack-hit--substantial-number--of-individuals-89579.html"
-        },
-        {
-          "nome": "WHO13 via Yahoo",
-          "url": "https://www.yahoo.com/news/us/articles/athene-says-cyberattack-may-involve-181554124.html"
-        },
-        {
-          "nome": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751"
-        },
-        {
-          "nome": "Allstate, 8-K na SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
-        }
-      ]
-    },
-    {
-      "categoria": "cripto",
-      "titulo": "Regulador bancário dos EUA abre pedidos de licença para emissores de stablecoin, a cinco semanas do prazo do GENIUS Act",
-      "o_que": "Em 14/12, o OCC, que supervisiona os bancos nacionais americanos, passou a receber pedidos de licença de emissores de stablecoin e pedidos de dispensa temporária para quem já emite. A lei GENIUS entra plenamente em vigor em 18/01, e o órgão pede que os emissores atuais solicitem a dispensa o quanto antes. Para ter a proteção temporária, o emissor precisa já operar com governança, compliance e gestão de risco.",
-      "por_que": "É o passo que transforma a lei de stablecoins em regra prática: quem não se licenciar ou não obtiver dispensa até janeiro fica irregular nos EUA. Isso afeta emissores globais que também circulam no Brasil e serve de referência para a regulação do BC sobre ativos virtuais.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "OCC, página do GENIUS Act",
-          "url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
-        },
-        {
-          "nome": "CoinDesk",
-          "url": "https://coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
-        },
-        {
-          "nome": "The Block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "conexoes": [
-        "negocios"
-      ],
-      "titulo": "Ata do Copom eleva a inflação projetada para 2027 e não dá data para cortar a Selic",
-      "o_que": "A ata da reunião que manteve a Selic em 13,75%, por unanimidade, saiu em 15/12. A projeção do BC para o IPCA de 2027 subiu de 4,7% para 5,1%, e a do horizonte relevante (segundo trimestre de 2028) de 3,5% para 3,6%, com o câmbio de referência passando de R$ 5,20 para R$ 5,70. O comitê diz que a atividade desacelera mais do que o esperado, chama os juros de substancialmente contracionistas e pede \"serenidade e cautela\", sem indicar o próximo passo. Entre os riscos externos, cita uma possível reprecificação de ativos de tecnologia.",
-      "por_que": "Com a inflação projetada acima da meta mesmo em 2028, o BC não abre espaço para cortes no início de 2027. Para crédito e renda fixa, o cenário é de juro alto por mais tempo com a economia esfriando, combinação que costuma pressionar a inadimplência.",
-      "nota_checagem": "Os números vêm da cobertura da imprensa sobre a ata. A leitura do tom varia entre economistas: há quem a veja mais branda.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "BM&C News",
-          "url": "https://bmcnews.com.br/economia/bc-divulga-ata-copom-detalha-manutencao-selic-13-75/"
-        },
-        {
-          "nome": "Acionista",
-          "url": "https://acionista.com.br/ata-copom-dezembro-2026/"
-        },
-        {
-          "nome": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "titulo": "Nvidia dá até um ano para a Amazon pagar chips, segundo o FT; recebíveis dobram em nove meses",
-      "o_que": "Segundo o Financial Times, citado pela Reuters em 15/12, a Nvidia deu à Amazon 364 dias para pagar dezenas de bilhões de dólares em chips, e à Meta, 90 dias, quando o padrão é pagar logo após a entrega. O balanço trimestral entregue à SEC em 09/12 já mostrava o efeito sem nomear clientes: contas a receber de US$ 81 bilhões em outubro, contra US$ 38,5 bilhões em janeiro, prazo médio de recebimento de 64 dias (eram 51) e prazos de 90 dias a um ano para clientes com grau de investimento. As três empresas não comentaram. Em 15/12, o Semafor relatou que a Nvidia também está por trás da linha de até US$ 15,7 bilhões que a Oracle revelou para comprar equipamentos, com juro fixo de 5,5% em cinco anos; a Oracle não nomeou o credor.",
-      "por_que": "Na prática, a fornecedora financia os clientes para manter as vendas: reconhece a receita agora e recebe depois. Somado à queima de caixa da Oracle e à obra parada da Nscale, reforça a dúvida sobre quem paga a conta da infraestrutura de IA, tema central para quem analisa crédito do setor.",
-      "nota_checagem": "Os nomes e prazos de Amazon e Meta vêm de fontes anônimas. O aumento dos recebíveis e a política de prazos longos estão no documento da própria Nvidia. O papel da Nvidia no financiamento da Oracle também vem de fontes anônimas e não foi confirmado pelas empresas.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Nvidia, 10-Q na SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
-        },
-        {
-          "nome": "TrendForce, sobre Reuters e FT",
-          "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-gives-amazon-up-to-a-year-meta-90-days-to-pay-for-gpus-as-ai-funding-pressures-mount/"
-        },
-        {
-          "nome": "FinancialMarkets.com",
-          "url": "https://www.financialmarkets.com/article/nvidia-gave-amazon-up-to-a-year-to-pay-a-report-says-its-own-filing-already-show"
-        },
-        {
-          "nome": "Reuters, via Yahoo Finance, sobre o Semafor",
-          "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "conexoes": [
-        "negocios"
-      ],
-      "titulo": "Inflação ao produtor acima do esperado nos EUA leva o Dow a apagar os ganhos do ano; Ibovespa cai pela quarta vez",
-      "o_que": "Em 15/12, o núcleo do índice de preços ao produtor americano de novembro subiu 0,4%, o dobro do previsto, enquanto o índice cheio caiu 0,1%. O Dow Jones recuou 1,6%, para 47.714 pontos, e ficou negativo em 2026; o S&P 500 caiu 1,3%, com todos os setores em baixa, e a Nvidia caiu 3,6%, ao menor fechamento desde maio de 2025, com perda de mais de um terço no ano. Contratos futuros passaram a indicar cerca de 83% de chance de nova alta do Fed em janeiro. Aqui, o Ibovespa caiu 0,66%, a 162.466 pontos, e o dólar fechou estável em R$ 5,77. Na China, varejo e indústria de novembro vieram abaixo do esperado, e o investimento acumula queda de 8,9% no ano.",
-      "por_que": "Inflação persistente nos EUA reforça a chance de mais altas do Fed, o que pesa sobre ações de tecnologia e moedas emergentes. A queda da Nvidia mostra que o mercado passou a cobrar retorno do investimento em IA, enquanto a China fraca tira demanda de commodities exportadas pelo Brasil.",
-      "nota_checagem": "Os números do PPI e as probabilidades do Fed vêm de cobertura de mercado; o comunicado do BLS não foi aberto nesta rodada.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
-        },
-        {
-          "nome": "Diário do Sudoeste",
-          "url": "https://diariodosudoeste.com.br/ibovespa-cai-066-e-fecha-aos-162-mil-dolar-em-r-577/"
-        },
-        {
-          "nome": "TradingView, dados da China",
-          "url": "https://www.tradingview.com/news/seekingalpha:a4e85c4e9094b:0-china-s-nov-retail-sales-and-industrial-production-miss-estimates-fixed-asset-investment-drops-8-9/"
-        }
-      ]
-    },
-    {
-      "categoria": "politica",
-      "conexoes": [
-        "mercado_br"
-      ],
-      "titulo": "Câmara e Senado aprovam o Desenrola 3.0: União poderá comprar dívidas atrasadas com desconto mínimo de 90%",
-      "o_que": "Em 15/12, a Câmara aprovou por 365 a 105 a medida provisória do Desenrola 3.0. A União poderá gastar até R$ 15 bilhões comprando, em disputa por maior desconto, carteiras de dívidas de bancos, comércio e serviços com deságio mínimo de 90%, para depois renegociar com os devedores; o governo estima renegociar até R$ 150 bilhões. Entram dívidas de pessoas físicas e MEIs de até R$ 10 mil, em atraso entre 720 e 1.645 dias, com exceções, e o programa vale até 30/06/2028. No mesmo dia, a Câmara aprovou projeto com R$ 1,54 bilhão em benefícios tributários sem compensação, quatro dias depois de o Congresso concluir o ajuste fiscal. Em 16/12, o Senado aprovou a MP em votação simbólica, mas derrubou trechos sobre combustíveis incluídos pela Câmara, como a interdição de postos e distribuidoras por preço abusivo e a multa a administradores; por isso, o texto volta à Câmara antes da sanção. A MP vale até 04/03/2027.",
-      "por_que": "O governo vira comprador de carteiras inadimplidas, concorrendo com FIDCs e securitizadoras de crédito não performado, e o preço dos leilões pode virar referência para essas carteiras. Para bancos e varejistas, é a chance de vender dívida antiga; para o fiscal, é gasto novo logo depois de um ajuste menor que o anunciado.",
-      "nota_checagem": "O texto final depende de a Câmara aceitar ou não as mudanças do Senado. O programa de compra de dívidas não foi alterado pelos senadores.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "A Gazeta",
-          "url": "https://www.agazeta.com.br/economia/por-365-a-105-camara-aprova-mp-do-desenrola-3-texto-vai-ao-senado-1226"
-        },
-        {
-          "nome": "Metrópoles, Desenrola 3.0",
-          "url": "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas"
-        },
-        {
-          "nome": "Atlas Público, tramitação",
-          "url": "https://atlaspublico.com.br/camara/noticias/camara-aprova-mp-do-desenrola-brasil-3-0-em-votacao-111185"
-        },
-        {
-          "nome": "Metrópoles, renúncias",
-          "url": "https://www.metropoles.com/brasil/apos-ajuste-fiscal-camara-aprova-projeto-com-renuncias-de-r-15-bilhao"
-        },
-        {
-          "nome": "O Tempo, votação no Senado",
-          "url": "https://www.otempo.com.br/politica/congresso/2026/12/16/senado-aprova-desenrola-3-0-mas-derruba-interdicao-de-empresas-por-preco-abusivo-de-combustivel"
-        }
-      ]
-    },
-    {
-      "categoria": "politica",
-      "conexoes": [
-        "regulacao"
-      ],
-      "titulo": "G20 fecha com declaração que troca \"IA\" por \"superinteligência\" e pede menos regras; Brasil não reconhece o texto",
-      "o_que": "A Declaração de Doral, divulgada pela presidência americana no fim da cúpula, em 15/12, chama a IA de \"superinteligência\" por deferência à presidência, deixa cada país definir sua política, recomenda cortar regras consideradas excessivas e cita riscos de cibersegurança. O Itamaraty disse não reconhecer o documento como declaração dos líderes: segundo a nota, o texto silencia sobre clima e transição energética, e trechos sobre trabalho forçado legitimam investigações comerciais americanas que levaram à tarifa de 12,5% sobre o Brasil. Trump e Xi jantaram no encerramento, com a trégua comercial vencendo em 10/01.",
-      "por_que": "Não sai do G20 nenhum compromisso comum de regulação de IA, e a linha americana de desregular prevalece no texto. A recusa brasileira expõe o atrito comercial com os EUA, que já custa uma tarifa ao país.",
-      "nota_checagem": "A Ucrânia, segundo relatos, não aparece no texto. Não conferimos a lista completa de quem endossou o documento.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-12/brasil-rejeita-declaracao-do-g20-divulgada-pelos-estados-unidos"
-        },
-        {
-          "nome": "Antena 1, com Reuters",
-          "url": "https://www.antena1.com.br/noticias/brasil-nao-reconhece-documento-divulgado-pela-presidencia-do-g20-como-declaracao-dos-lideres"
-        },
-        {
-          "nome": "MLQ.ai",
-          "url": "https://mlq.ai/news/g20-adopts-doral-declaration-calling-ai-super-intelligence-at-us-request/"
-        },
-        {
-          "nome": "TASS",
-          "url": "https://tass.com/world/2235863"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "titulo": "Hackers usam IA para explorar falha da Microsoft e atingem NASA, Departamento de Energia e cerca de 80 órgãos americanos",
-      "o_que": "Segundo a Reuters, em reportagem de 14/12, uma dupla de hackers usou IA para explorar uma falha no IIS, servidor web da Microsoft, e invadiu nos dias anteriores sistemas de cerca de 80 órgãos federais, estaduais e locais, entre eles NASA, Departamento de Energia e o escritório de patentes. As invasões vieram à tona porque os próprios hackers publicaram por engano dados da operação; empresas de segurança apontam mais de 300 possíveis vítimas.",
-      "por_que": "É um caso concreto de IA acelerando a exploração em massa de uma falha conhecida, o risco que o presidente do Fed, Kevin Warsh, apontou em 09/12 para o sistema financeiro. Para quem mantém servidores expostos à internet, o tempo entre a falha ser conhecida e o ataque ficou mais curto.",
-      "nota_checagem": "A Reuters confirmou cerca de 80 vítimas; as 300 são estimativa de empresas de segurança. A reportagem não cita instituições financeiras entre os alvos.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889"
-        },
-        {
-          "nome": "Forbes",
-          "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/"
-        },
-        {
-          "nome": "Security Affairs",
-          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
-        }
       ]
     },
     {
       "categoria": "ciencia",
-      "conexoes": [
-        "modelos"
-      ],
       "titulo": "OpenAI publica prova declarada da conjectura de Beal, com o enunciado central conferido em Lean",
+      "checagem": "nao_confirmado",
       "o_que": "Em 14/12, a OpenAI pôs no repositório openai/math um manuscrito de 45 páginas, gerado por um modelo interno, que diz provar a conjectura de Beal, generalização do Último Teorema de Fermat com prêmio de US$ 1 milhão. Uma formalização em Lean, com argumento diferente do manuscrito, verifica o enunciado principal e também deriva Fermat. A empresa chama o material de dados brutos de pesquisa e avisa que as partes não formalizadas podem ter erros. Em 15/12, Andrew Sutherland, do MIT, publicou relatório em que a formalização passa em todas as suas checagens.",
       "por_que": "É mais um resultado matemático de peso declarado pela OpenAI em dezembro, depois de Poincaré em 4D e de abc. A verificação por máquina reduz o risco de erro lógico, mas não substitui conferir se o enunciado em Lean é de fato a conjectura, nem a revisão por pares exigida para o prêmio.",
       "nota_checagem": "A checagem de Sutherland confere o código em Lean, não o manuscrito. Nenhum matemático revisou o texto, e o prêmio exige publicação com revisão por pares.",
-      "relevancia": "media",
-      "checagem": "nao_confirmado",
-      "hipotese": "beal-openai",
-      "via_x": false,
       "fontes": [
         {
           "nome": "Unite.AI",
@@ -507,113 +120,117 @@
           "nome": "Kingy AI, sobre o relatório de Sutherland",
           "url": "https://kingy.ai/blog/openai-beal-conjecture-proof/"
         }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "titulo": "OpenAI leva a Washington a proposta de uma agência federal para regular a IA",
-      "o_que": "Em 15/12, Sam Altman e Greg Brockman foram a Washington defender uma agência federal americana dedicada à IA, que trabalharia com um novo órgão internacional semelhante, segundo a Associated Press. A empresa diz que quer trabalhar com o Congresso, que em breve terá maioria democrata, e com o governo Trump, e que seguirá atuando nos estados que buscam regras mais duras.",
-      "por_que": "A maior empresa de IA passa a pedir um regulador próprio no mesmo dia em que o G20, sob presidência americana, recomenda cortar regras. Um regulador federal tende a substituir a colcha de leis estaduais e mudaria as exigências sobre os modelos que bancos e gestoras contratam.",
-      "relevancia": "baixa",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Associated Press via News4JAX",
-          "url": "https://www.news4jax.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "modelos",
-        "politica"
       ],
-      "titulo": "Quatro estados americanos processam nove laboratórios e pedem que a Justiça pare o treino de modelos de fronteira",
-      "o_que": "Em 16/12, os procuradores-gerais de Rhode Island, Novo México, Kentucky e New Hampshire, dois republicanos e dois democratas, processaram OpenAI, Anthropic, Google, Meta, SpaceX e as chinesas Alibaba, DeepSeek, Moonshot e Z.ai na Justiça federal de Rhode Island. Pedem uma liminar que suspenda o treino e o lançamento de modelos de \"alto risco\" até um terceiro independente atestar a segurança, com monitores pagos pelas empresas, aviso de incidentes e ao menos 10% da computação para pesquisa de segurança. Não pedem dinheiro.",
-      "por_que": "É a primeira tentativa de frear por via judicial o desenvolvimento dos modelos mais avançados, e une estados dos dois partidos. Se prosperar, mexe no calendário de lançamentos e nos planos de gasto com data centers, que sustentam boa parte da tese das ações de IA.",
-      "nota_checagem": "A tese de \"atividade ultraperigosa\" nunca foi aplicada a software, e não há data de audiência. Os chatbots já lançados não são alvo do pedido.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Nacionale, sobre a reportagem da Axios",
-          "url": "https://www.nacionale.com/en/articles/why-are-states-suing-openai-anthropic-google-meta-halt-frontier-ai-training-lawsuit"
-        },
-        {
-          "nome": "Daily Herald (AP)",
-          "url": "https://www.dailyherald.com/2026/12/16/ai-companies-four-states-lawsuit/"
-        },
-        {
-          "nome": "i10x, sobre o anúncio da procuradoria de Rhode Island",
-          "url": "https://i10x.ai/news/states-sue-ai-companies-openai-anthropic-google-meta-spacex-high-risk-ai-injunction"
-        }
-      ]
-    },
-    {
-      "categoria": "relatorios",
-      "conexoes": [
-        "financas"
-      ],
-      "titulo": "Anthropic: setores expostos à IA, como software e bancos, ganharam 20% de produtividade desde 2022",
-      "o_que": "Em 15/12, o novo relatório do Economic Index da Anthropic estima que a produtividade cresceu 20% desde 2022 nos setores mais expostos à IA, contra 3% nos demais. Até agora, a IA não afetou de forma visível o desemprego nem o salário por hora nos EUA. Na pesquisa com usuários do Claude, os trabalhadores dizem que a IA faria sozinha 44% de suas tarefas, contra 36% antes. Os dados passam a sair todo mês. No mesmo dia, a OpenAI publicou relatório em que as empresas mais avançadas usam agentes no navegador ou no computador sete vezes mais que as típicas.",
-      "por_que": "Bancos aparecem entre os setores de maior ganho, e o efeito no emprego segue abaixo da superfície, o que combina com a hipótese de corte via menos contratações de juniores. A série mensal vira um indicador a acompanhar.",
-      "nota_checagem": "São estudos das próprias empresas, com dados de seus usuários; a atribuição do ganho de produtividade à IA é estimativa.",
       "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Anthropic no X",
-          "url": "https://x.com/AnthropicAI/status/2132984863087059173"
-        },
-        {
-          "nome": "Anthropic no X, dados mensais",
-          "url": "https://x.com/AnthropicAI/status/2132984876642996438"
-        },
-        {
-          "nome": "OpenAI no X, Enterprise Signals",
-          "url": "https://x.com/OpenAI/status/2132901997800239446"
-        }
-      ]
+      "conexoes": [
+        "modelos"
+      ],
+      "via_x": false,
+      "hipotese": "beal-openai"
     },
     {
       "categoria": "ciencia",
-      "conexoes": [
-        "pesquisa"
-      ],
-      "titulo": "Google prova que tabelas hash precisam de aleatoriedade, encerrando questão de 35 anos",
-      "o_que": "Em 15/12, o Google Research anunciou a prova de que nenhuma estrutura determinística, com memória proporcional ao número de chaves, consegue inserir e consultar em tempo constante, nem em média. Ou seja, as tabelas hash, base de quase todo programa, precisam de funções aleatórias para ter o desempenho que têm. Para um conjunto que não muda, a aleatoriedade não é necessária.",
-      "por_que": "É um resultado de teoria da computação, sem efeito prático imediato, mas fecha uma pergunta clássica e reforça por que sistemas que dependem de hash precisam de boa geração de números aleatórios, assunto que toca segurança e criptografia.",
-      "nota_checagem": "O artigo está no arXiv, ainda sem revisão por pares.",
-      "relevancia": "baixa",
-      "checagem": "confirmado",
-      "via_x": true,
+      "titulo": "OpenAI diz ter provado a parte do posto da conjectura de Birch e Swinnerton-Dyer, um dos Problemas do Milênio",
+      "checagem": "nao_confirmado",
+      "o_que": "Em 19/12, a OpenAI publicou no seu repositório de matemática um artigo de 896 páginas, assinado só como “OpenAI” e escrito por um modelo interno ainda não lançado, que diz provar que, para toda curva elíptica sobre os racionais, o posto é igual à ordem do zero da função L em s = 1. É a parte da conjectura que vale o prêmio de US$ 1 milhão do Instituto Clay. Vieram junto três artigos complementares e cerca de 23,6 mil arquivos em Lean; na madrugada de 20/12, Andrew Sutherland, do MIT, rodou checagens independentes e o código em Lean passou.",
+      "por_que": "Se a prova se sustentar, é o primeiro Problema do Milênio resolvido por IA, e reforça a sequência de dezembro (Poincaré em 4D, abc, Riemann estendida, Beal). Apesar do tema, curvas elípticas sobre os racionais não são as usadas na criptografia, que depende de curvas sobre corpos finitos; o resultado não afeta diretamente a segurança de assinaturas e chaves.",
+      "nota_checagem": "A checagem em Lean mostra que o código é consistente, não que os enunciados em Lean correspondem ao problema clássico nem que as partes fora do Lean estão certas; a própria OpenAI avisa que essas partes podem ter problemas. Nenhum matemático de fora publicou revisão, e o Clay exige publicação e dois anos de escrutínio. O valor principal da conjectura (o termo dominante) continua em aberto.",
       "fontes": [
         {
-          "nome": "arXiv",
-          "url": "https://arxiv.org/pdf/2612.15100"
+          "nome": "alphaXiv, o artigo",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
         },
         {
-          "nome": "Google Research no X",
-          "url": "https://x.com/GoogleResearch/status/2132923152879759738"
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+        },
+        {
+          "nome": "i10x, sobre a checagem em Lean",
+          "url": "https://i10x.ai/news/analysis-birch-swinnerton-dyer-proof-lean-check-openai"
+        },
+        {
+          "nome": "Sam Altman no X",
+          "url": "https://x.com/sama"
         }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "modelos"
+      ],
+      "via_x": true,
+      "hipotese": "bsd-openai"
+    },
+    {
+      "categoria": "quantica",
+      "titulo": "Pesquisador de Tsinghua usa o GPT-6.3 Astra para criar ataque teórico às curvas elípticas; chaves de 256 bits seguem intactas",
+      "checagem": "exagerado",
+      "o_que": "Em 15 e 16/12, Kaiyi Zhang, pós-doutorando da Universidade Tsinghua, publicou um preprint que descreve um algoritmo clássico, sem computador quântico, contra o logaritmo discreto em curvas elípticas, base das assinaturas do bitcoin e de parte do TLS; ele diz que o GPT-6.3 Astra, via Codex, fez a maior parte do desenho e das provas. É o primeiro ataque público que escala melhor que o método conhecido (rho de Pollard) conforme a chave cresce, mas numa chave de 256 bits custaria cerca de 2^151 operações, contra 2^128 do método atual. Um dia depois, o criptógrafo Eike Kiltz publicou uma versão com constante menor, também com ajuda de IA.",
+      "por_que": "Na prática, o resultado não aproxima a quebra das chaves usadas hoje: nesse tamanho, o ataque é milhões de vezes mais lento que o já existente. Em teoria, porém, abre uma rota nova, e dois avanços em dois dias, ambos com IA, mostram que esse tipo de ataque pode ser otimizado rápido, o que reforça a pressa na migração para criptografia pós-quântica.",
+      "nota_checagem": "Manchetes de que a IA achou uma nova forma de atacar o bitcoin exageram: o próprio autor diz que não há ameaça prática, e desenvolvedores do bitcoin, como Adam Back, disseram o mesmo. As provas principais ainda não foram conferidas por humanos, e só parte está verificada em Lean. A OpenAI suspendeu a conta de Zhang em 15/12 sem explicar publicamente.",
+      "fontes": [
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang"
+        },
+        {
+          "nome": "ReasonCore, sobre os preprints de Zhang e Kiltz",
+          "url": "https://reasoncore.dev/post/new-l12-algorithms-for-elliptic-curve-discrete-logs-leave-p-256-and-secp256k1-intact"
+        },
+        {
+          "nome": "Cryptonews",
+          "url": "https://cryptonews.net/news/security/33915479/"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "cripto",
+        "pesquisa"
+      ],
+      "via_x": false,
+      "hipotese": "cripto-ia"
+    },
+    {
+      "categoria": "quantica",
+      "titulo": "Microsoft antecipa para o fim de 2027 a troca por criptografia pós-quântica, citando ataques achados por IA",
+      "checagem": "confirmado",
+      "o_que": "Em 18/12, a Microsoft anunciou que quer proteger seus produtos e serviços críticos com criptografia pós-quântica até o fim de 2027, dois anos antes da meta de 2029, que já tinha sido antecipada de 2033 em junho. O motivo declarado é que laboratórios de IA mostraram que seus modelos acham ataques novos à matemática da criptografia atual. A empresa vai usar criptografia híbrida, entrou na aliança de criptografia pós-quântica da Linux Foundation e assinou com Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI e Oracle uma declaração a favor de adoção mais rápida; o plano detalhado sai no fim de janeiro. No cripto, segundo a CryptoQuant, corretoras tiraram 919 mil bitcoins de endereços com chave pública exposta desde outubro, e a Circle marcou março de 2027 para proteger as chaves mais sensíveis do USDC.",
+      "por_que": "É o primeiro grande fornecedor de software corporativo a pôr data curta para a troca, e Windows, Azure e Microsoft 365 estão na base de quase todo banco, gestora e administradora: o prazo do fornecedor passa a ditar o dos clientes. Não significa que a criptografia foi quebrada; o CTO do Azure, Mark Russinovich, disse que não foi.",
+      "fontes": [
+        {
+          "nome": "Microsoft, post de Mark Russinovich",
+          "url": "https://aka.ms/QSP/Update/Dec2026"
+        },
+        {
+          "nome": "CyberScoop",
+          "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+        },
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+        },
+        {
+          "nome": "The Block, sobre a CryptoQuant",
+          "url": "https://theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839"
+        },
+        {
+          "nome": "Circle, blog",
+          "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets"
+        }
+      ],
+      "relevancia": "alta",
+      "via_x": false,
+      "conexoes": [
+        "ciber",
+        "cripto"
       ]
     },
     {
       "categoria": "ciber",
-      "conexoes": [
-        "modelos"
-      ],
       "titulo": "Google lança o Gemini Titanium, modelo de cibersegurança que diz superar OpenAI e Anthropic em achar falhas",
+      "checagem": "confirmado",
       "o_que": "Em 16/12, o Google DeepMind apresentou o Gemini Titanium, treinado com a Wiz para achar falhas, testar ataques e escrever correções. No teste SEC-bench Pro, marcou 92,2%, contra 89,9% do GPT-6.3 Astra; no código do Chrome, achou cinco vezes mais falhas confirmadas que modelos concorrentes. O acesso fica restrito a organizações aprovadas, num nível chamado Fairwind Beacon.",
       "por_que": "Os três grandes laboratórios agora têm modelos próprios para ataque e defesa, poucas semanas depois de o FBI alertar para ferramentas de invasão autônomas. Para bancos e gestoras, o recado é que a janela entre a descoberta de uma falha e o ataque está encolhendo.",
       "nota_checagem": "Os resultados são do Google e de parceiros; não há avaliação independente.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
       "fontes": [
         {
           "nome": "Google, blog",
@@ -631,241 +248,72 @@
           "nome": "Google DeepMind no X",
           "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
         }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "politica"
       ],
-      "titulo": "Câmara aprova urgência para o marco legal da IA, que pode ir a voto já nesta quinta",
-      "o_que": "Em 16/12, o plenário da Câmara aprovou por 298 votos a 154 o regime de urgência do PL 2338/2023, que regula a IA no Brasil e já passou pelo Senado. Com isso, o projeto pode ser votado direto em plenário, sem passar pela comissão especial. O relator, Aguinaldo Ribeiro (PP-PB), ainda não apresentou o parecer formal, e a expectativa é levá-lo a voto em 17/12, último dia do esforço concentrado. Na mesma sessão, a Câmara deu urgência ao acordo que cria a Organização Mundial de Cooperação em IA (WAICO), assinado pelo Brasil em julho.",
-      "por_que": "O texto do Senado classifica os sistemas de IA por grau de risco, com mais obrigações para os de alto risco, e prevê remuneração a titulares de direitos autorais pelo uso de obras no treino de modelos. Bancos, seguradoras e gestoras que usam IA em crédito, prevenção a fraude e atendimento terão de se adaptar ao que sair. Se a Câmara mudar o texto, ele volta ao Senado antes da sanção.",
-      "nota_checagem": "Foi aprovada só a urgência, não o mérito. Deputados dizem que o parecer tem mais de 400 páginas, e não se sabe se ficará pronto a tempo.",
       "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Agência Câmara",
-          "url": "https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe"
-        },
-        {
-          "nome": "Mobile Time",
-          "url": "https://www.mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia/"
-        },
-        {
-          "nome": "Mix Vale",
-          "url": "https://www.mixvale.com.br/2026/12/16/camara-aprova-urgencia-da-ia-por-298-votos-a-154-contra/"
-        }
-      ]
-    },
-    {
-      "categoria": "financas",
       "conexoes": [
         "modelos"
       ],
-      "titulo": "Nubank abre a conta a ChatGPT e Claude: o agente prepara o Pix, o cliente aprova",
-      "o_que": "Em 14/12, o Nubank lançou o Nubank para IAs, que liga assistentes de terceiros, como ChatGPT e Claude, à conta do cliente pelo MCP, padrão aberto de conexão entre modelos e sistemas. O agente consulta saldo, extrato e fatura e prepara pagamentos via Pix em compras online, mas cada pagamento precisa ser aprovado com senha no app, dentro de limites por operação e diários. Ficam de fora Pix a pessoas, cartão e empréstimos. O acesso começa por parte dos clientes Ultravioleta e Croma, com lista de espera para os demais.",
-      "por_que": "É um grande banco abrindo oficialmente a conta a agentes externos, no sentido oposto ao de JPMorgan e Citi, que restringem esse acesso e põem a responsabilidade no cliente. Para instituições brasileiras, a questão passa a ser como autorizar, limitar e registrar o que um agente faz em nome do cliente.",
-      "nota_checagem": "O banco não divulgou cronograma de ampliação. A chave que liga o assistente à conta fica guardada na ferramenta de IA, não no Nubank.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "StartSe",
-          "url": "https://www.startse.com/artigos/nubank-para-ias-agente-prepara-o-pix-cliente-aprova-1/"
-        },
-        {
-          "nome": "Times Brasil, com Estadão Conteúdo",
-          "url": "https://timesbrasil.com.br/empresas-e-negocios/bancos-fintechs/nubank-vai-integrar-contas-bancarias-a-agentes-de-ia/"
-        },
-        {
-          "nome": "TheStreet, sobre bancos americanos",
-          "url": "https://www.thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money"
-        }
-      ]
+      "via_x": true
     },
     {
-      "categoria": "quantica",
-      "conexoes": [
-        "ciber",
-        "financas"
-      ],
-      "titulo": "Governo americano segurou por seis semanas o alerta das empresas de IA sobre criptografia, diz a Axios",
-      "o_que": "Segundo a Axios, em 14/12, a coordenação com o governo americano atrasou em cerca de seis semanas os avisos de OpenAI e Anthropic à indústria sobre fraquezas em criptografia achadas por seus modelos; alguns especialistas de fora só souberam em 23/11. Mais de 200 pesquisadores de criptografia e segurança assinaram carta pedindo que as empresas aliviem as novas restrições ao uso dos modelos para estudar falhas em criptografia. Uma fonte disse à Axios que os bancos aceitaram um cronograma acelerado de quatro meses para atualizar a criptografia.",
-      "por_que": "O atraso encurtou a janela de preparação das empresas, e o prazo de quatro meses, se confirmado, põe a troca de criptografia na agenda do primeiro semestre de 2027 de bancos e fornecedores. As restrições dos laboratórios também dificultam que pesquisadores independentes meçam o tamanho real do problema.",
-      "nota_checagem": "A carta é pública; o tamanho do atraso e o prazo dos bancos vêm de fontes anônimas. As descobertas seguem com pouca revisão independente.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "hipotese": "cripto-ia",
-      "via_x": false,
+      "categoria": "ciber",
+      "titulo": "Grandes bancos americanos atribuem a Estados, como a China, parte dos ataques com IA, segundo o WSJ",
+      "checagem": "nao_confirmado",
+      "o_que": "Em 18/12, o Wall Street Journal relatou que vários dos maiores bancos dos EUA concluíram internamente, com alta probabilidade, que atores estatais estão por trás de parte relevante dos ataques guiados por IA que vêm sofrendo, muitos com a ferramenta aberta Artex, e que parte deles parece coletar informações sobre o sistema financeiro. Em público, o presidente do PNC, Bill Demchak, disse estar muito assustado com esses ataques, e o Controlador da Moeda, Jonathan Gould, disse no Senado que o sistema bancário está entre os setores mais protegidos. A embaixada chinesa negou apoiar ataques.",
+      "por_que": "Se a autoria estatal se confirmar, o risco deixa de ser só fraude e vira questão de segurança nacional, com mais cobrança de reguladores sobre bancos, custódia e pagamentos. É o mesmo padrão visto em dezembro em seguradoras e plataformas de investimento: ataques automatizados que encurtam para horas o caminho até o acesso privilegiado.",
+      "nota_checagem": "A atribuição vem de fontes anônimas, os bancos não são nomeados e nenhuma autoridade americana confirmou em público a autoria estatal. O uso da Artex, que é aberta, não prova quem comandou os ataques. A comparação com o nível máximo de alerta militar, repetida em manchetes, também é de fontes anônimas.",
       "fontes": [
         {
-          "nome": "Axios",
-          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+          "nome": "The Next Web, sobre o WSJ",
+          "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
         },
         {
           "nome": "Futurism",
-          "url": "https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government"
-        },
-        {
-          "nome": "Crypto Times",
-          "url": "https://www.cryptotimes.io/2026/12/15/us-withheld-ai-labs-findings-behind-bitcoins-quantum-scare-for-6-weeks/"
+          "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks"
         }
-      ]
-    },
-    {
-      "categoria": "cripto",
-      "conexoes": [
-        "quantica"
       ],
-      "titulo": "Corretoras tiram 919 mil bitcoins de endereços expostos, e a Circle marca março de 2027 para chaves pós-quânticas",
-      "o_que": "Segundo a CryptoQuant, em dados publicados pela The Block em 16/12, o volume de bitcoins em endereços com chave pública visível caiu de 7,27 milhões para 6,35 milhões entre 03/12 e 13/12, sobretudo porque Binance e Upbit moveram moedas para carteiras novas, por precaução. Em 14/12, a Circle, emissora do USDC, fixou 31/03/2027 como meta para proteger com criptografia pós-quântica suas chaves mais sensíveis, de emissão e custódia, e pediu ao setor que siga o mesmo prazo.",
-      "por_que": "Grandes custodiantes já agem como se a ameaça às curvas elípticas fosse séria, mesmo sem confirmação pública de um ataque prático. Gestoras e custodiantes com cripto em carteira devem perguntar a seus prestadores qual é o plano de migração.",
-      "nota_checagem": "A CryptoQuant diz que o número é um teto, não uma contagem de moedas em risco hoje. O 1,1 milhão de bitcoins atribuído a Satoshi Nakamoto segue exposto.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "The Block, sobre a CryptoQuant",
-          "url": "https://theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839"
-        },
-        {
-          "nome": "Circle, blog",
-          "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets"
-        }
-      ]
-    },
-    {
-      "categoria": "cripto",
-      "titulo": "Banco da Inglaterra fecha as regras de stablecoins em libra e mantém teto de £ 40 bilhões por produto",
-      "o_que": "Em 15/12, o Banco da Inglaterra publicou a versão final das regras para stablecoins sistêmicas em libra. Cada produto pode emitir no máximo £ 40 bilhões, limite provisório mantido apesar das críticas do setor. Ao menos 30% das reservas ficam em depósitos sem juros no próprio banco central e até 70% em títulos públicos de até seis meses; o resgate pelo valor de face tem de sair em até 24 horas, e é proibido pagar juros aos detentores.",
-      "por_que": "É um banco central grande fechando regime próprio para stablecoins sistêmicas, com teto de emissão, algo que o GENIUS Act americano não tem. Serve de referência para o debate brasileiro sobre o uso de stablecoins em pagamentos.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "The Block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
-        },
-        {
-          "nome": "Regulation Tomorrow",
-          "url": "https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice/"
-        },
-        {
-          "nome": "Banco da Inglaterra",
-          "url": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoin"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
+      "relevancia": "alta",
       "conexoes": [
-        "modelos"
+        "financas"
       ],
-      "titulo": "OpenAI mostra exploit guiado por IA que muda de tática no meio do ataque",
-      "o_que": "A OpenAI publicou pesquisa em que o GPT-6 Cyber entra no ciclo de um exploit, código que aproveita uma falha, e ajusta o ataque em tempo real conforme o que lê na memória do alvo. No teste com uma falha do servidor web NGINX, o exploit comum parava ao achar um dado inesperado; com o modelo, mudou de abordagem e conseguiu executar código em todas as tentativas, segundo a empresa. A The Register noticiou o estudo em 16/12.",
-      "por_que": "Falhas consideradas difíceis de explorar, e por isso deixadas para depois, podem virar risco imediato. Junto com o Gemini Titanium, reforça que bancos e gestoras precisam rever a fila de correções dos sistemas expostos à internet.",
-      "nota_checagem": "Os resultados são da OpenAI, sem número de tentativas nem condições de teste divulgados.",
-      "relevancia": "media",
-      "checagem": "confirmado",
       "via_x": false,
-      "fontes": [
-        {
-          "nome": "OpenAI",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
-        },
-        {
-          "nome": "The Register",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "titulo": "Atividade americana desacelera em dezembro, e Bowman contesta a leitura de emprego forte no Fed",
-      "o_que": "Em 16/12, a prévia do PMI composto da S&P Global para os EUA caiu de 53,7 para 51,3, com serviços e indústria abaixo do esperado; as vendas no varejo de novembro ficaram estáveis e a produção industrial caiu 0,1%. No mesmo dia, Michelle Bowman, vice-presidente de supervisão do Fed, disse que a taxa de desemprego exagera a saúde do emprego e que boa parte da alta da inflação no ano veio da energia, um dia depois de John Williams, do Fed de Nova York, defender mais altas em 2027. As bolsas subiram puxadas por chips, com o Nasdaq 100 em alta de 2%, e o juro de dez anos foi a 4,89%.",
-      "por_que": "Dados mais fracos e a divergência dentro do Fed deixam menos certa a alta de juros em janeiro que o mercado e o Goldman passaram a esperar. Para o Brasil, juros americanos altos por mais tempo seguem pesando sobre câmbio e curva.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Yahoo Finance, vendas no varejo",
-          "url": "https://finance.yahoo.com/economy/articles/us-retail-sales-remain-unchanged-170329393.html"
-        },
-        {
-          "nome": "StockAnalysis, PMI",
-          "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
-        },
-        {
-          "nome": "Axios, sobre Bowman e Williams",
-          "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "titulo": "Zona do euro cresce no menor ritmo em seis meses e inflação britânica fica em 3,6% na véspera de BCE e Banco da Inglaterra",
-      "o_que": "Em 16/12, a prévia do PMI composto da zona do euro caiu de 51,9 para 51,3, abaixo dos 52 esperados e no menor nível em seis meses, com serviços a 50,9. No Reino Unido, a inflação ao consumidor de novembro ficou estável em 3,6% em 12 meses, com o núcleo em 2,8%. Na quinta (17/12), o BCE deve subir os juros para 2,75%, e o Banco da Inglaterra decide com a taxa em 4%.",
-      "por_que": "A Europa sobe juros com a economia perdendo fôlego, o que pode limitar novas altas depois desta. O euro caiu quase 0,9% frente ao dólar no dia, mais um sinal da força da moeda americana, que pesa sobre emergentes.",
-      "relevancia": "baixa",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "FinScans",
-          "url": "https://finscans.com/news/2026/12/16/eurozone-composite-pmi-slips-to-513-in-december-as-growth"
-        },
-        {
-          "nome": "Financial Reporter",
-          "url": "https://www.financialreporter.co.uk/uk-inflation-holds-at-36-ahead-of-rate-decision.html"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "conexoes": [
-        "pesquisa"
-      ],
-      "titulo": "Axiom diz ter provado em Lean que o cliente TLS 1.3 do OpenSSL faz o que a especificação manda",
-      "o_que": "Em 16/12, a startup Axiom publicou relatório técnico em que seus agentes de IA provam, em Lean 4, que o cliente TLS 1.3 do OpenSSL, biblioteca que protege a maior parte das conexões seguras da internet, produz exatamente os mesmos bytes que um modelo formal do protocolo escrito a partir da norma, mesmo diante de um servidor malicioso. A prova vale para o código C de produção compilado para WebAssembly, numa configuração fixa. Segundo a empresa, o trabalho levou menos de um mês, gerou mais de 11 milhões de linhas de prova e achou falhas que os testes não pegavam, ainda sem detalhes por estarem em correção com os mantenedores do OpenSSL.",
-      "por_que": "É o outro lado da corrida de IA em cibersegurança: em vez de achar falhas para atacar, provar matematicamente que um software crítico não tem certos tipos de erro. Se o método escalar, bancos e fornecedores poderão exigir provas formais de componentes críticos, como já se discute na migração para criptografia pós-quântica.",
-      "nota_checagem": "Postagens falam em verificar \"o TLS do OpenSSL\", mas a prova cobre só o cliente TLS 1.3, numa configuração fixa, sem canais laterais, tempo de execução ou falta de memória. O OpenSSL não se manifestou publicamente sobre a parceria, e as falhas encontradas não têm número, gravidade nem correção divulgados.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Axiom, relatório técnico",
-          "url": "https://axiommath.ai/research/technical-report-openssl"
-        },
-        {
-          "nome": "TokenPost",
-          "url": "https://www.tokenpost.com/news/technology/76794"
-        },
-        {
-          "nome": "Axiom no X",
-          "url": "https://x.com/axiommathai/status/2133246736760242215"
-        }
-      ]
+      "hipotese": "bancos-ia-estados"
     },
     {
       "categoria": "regulacao",
+      "titulo": "Quatro estados americanos processam nove laboratórios e pedem que a Justiça pare o treino de modelos de fronteira",
+      "checagem": "confirmado",
+      "o_que": "Em 16/12, os procuradores-gerais de Rhode Island, Novo México, Kentucky e New Hampshire, dois republicanos e dois democratas, processaram OpenAI, Anthropic, Google, Meta, SpaceX e as chinesas Alibaba, DeepSeek, Moonshot e Z.ai na Justiça federal de Rhode Island. Pedem uma liminar que suspenda o treino e o lançamento de modelos de “alto risco” até um terceiro independente atestar a segurança, com monitores pagos pelas empresas, aviso de incidentes e ao menos 10% da computação para pesquisa de segurança. Não pedem dinheiro.",
+      "por_que": "É a primeira tentativa de frear por via judicial o desenvolvimento dos modelos mais avançados, e une estados dos dois partidos. Se prosperar, mexe no calendário de lançamentos e nos planos de gasto com data centers, que sustentam boa parte da tese das ações de IA.",
+      "nota_checagem": "A tese de “atividade ultraperigosa” nunca foi aplicada a software, e não há data de audiência. Os chatbots já lançados não são alvo do pedido.",
+      "fontes": [
+        {
+          "nome": "Nacionale, sobre a reportagem da Axios",
+          "url": "https://www.nacionale.com/en/articles/why-are-states-suing-openai-anthropic-google-meta-halt-frontier-ai-training-lawsuit"
+        },
+        {
+          "nome": "Daily Herald (AP)",
+          "url": "https://www.dailyherald.com/2026/12/16/ai-companies-four-states-lawsuit/"
+        },
+        {
+          "nome": "i10x, sobre o anúncio da procuradoria de Rhode Island",
+          "url": "https://i10x.ai/news/states-sue-ai-companies-openai-anthropic-google-meta-spacex-high-risk-ai-injunction"
+        }
+      ],
+      "relevancia": "alta",
       "conexoes": [
+        "modelos",
         "politica"
       ],
+      "via_x": true
+    },
+    {
+      "categoria": "regulacao",
       "titulo": "Senado aprova regras de concorrência para big techs, e o Cade ganha poder de impor obrigações antes de provar abuso",
-      "o_que": "Em 16/12, o Senado aprovou por 39 votos a 34, sem mudanças, o PL 4.675/2025, já aprovado pela Câmara em 03/12, e o texto vai à sanção. O projeto cria no Cade uma superintendência para mercados digitais, que poderá designar como de \"relevância sistêmica\", por até seis anos, grupos com faturamento acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no mundo que cumpram outros critérios, como controlar um canal do qual outras empresas dependem. Para essas plataformas, o tribunal do Cade poderá exigir, em processo próprio, transparência, portabilidade de dados, interoperabilidade e vedar que favoreçam produtos próprios. O governo estima de cinco a dez empresas enquadradas.",
+      "checagem": "confirmado",
+      "o_que": "Em 16/12, o Senado aprovou por 39 votos a 34, sem mudanças, o PL 4.675/2025, já aprovado pela Câmara em 03/12, e o texto vai à sanção. O projeto cria no Cade uma superintendência para mercados digitais, que poderá designar como de “relevância sistêmica”, por até seis anos, grupos com faturamento acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no mundo que cumpram outros critérios, como controlar um canal do qual outras empresas dependem. Para essas plataformas, o tribunal do Cade poderá exigir, em processo próprio, transparência, portabilidade de dados, interoperabilidade e vedar que favoreçam produtos próprios. O governo estima de cinco a dez empresas enquadradas.",
       "por_que": "É a versão brasileira da lei europeia de mercados digitais: o Cade passa a agir antes do dano, não só depois. Para bancos, fintechs e varejistas que dependem de lojas de aplicativos, buscadores e sistemas de pagamento das grandes plataformas, pode abrir espaço para contestar taxas e regras de acesso. Também chega quando assistentes de IA começam a operar contas e compras, o que pode levar esses canais à mira do Cade.",
       "nota_checagem": "O texto não nomeia empresas, e nenhuma é enquadrada automaticamente: cada designação exige processo, com direito de defesa e recurso. Após a sanção, o Cade diz precisar de 60 dias para montar a nova área. A estimativa de ganho de R$ 15 bilhões a R$ 50 bilhões por ano é do Ministério da Fazenda.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
       "fontes": [
         {
           "nome": "O Tempo, votação no Senado",
@@ -883,99 +331,20 @@
           "nome": "Congresso Nacional, tramitação",
           "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4675-2025"
         }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "titulo": "Anthropic negocia US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia",
-      "o_que": "Segundo a Bloomberg e a Reuters, em 16/12, a Anthropic negocia levantar cerca de US$ 17 bilhões com Goldman Sachs, Apollo e Blackstone para comprar chips da Nvidia. Seria a primeira operação da plataforma anunciada pela Nvidia em agosto para atrair mais de US$ 500 bilhões de capital de terceiros para infraestrutura com seu hardware, na qual a Nvidia disse poder garantir até 25% dos negócios. Segundo a Reuters, o acordo deve sair no ano novo; a Bloomberg diz que valor e estrutura podem mudar. A Anthropic não comentou.",
-      "por_que": "Fecha o círculo da semana: depois de dar prazo longo a Amazon e Meta e, segundo o Semafor, financiar a Oracle, a Nvidia agora vende a um laboratório com dinheiro de gestoras de crédito privado e pode garantir parte do risco. Para quem analisa crédito, a pergunta é quanto da demanda por chips depende de dívida e de garantias do próprio fornecedor. A Anthropic já declarou cerca de US$ 895 bilhões em compromissos futuros, a maior parte com computação.",
-      "nota_checagem": "As conversas foram relatadas por fontes anônimas; não há acordo assinado, e nenhuma das empresas confirmou. A estrutura da operação e a parcela que a Nvidia garantiria não foram divulgadas.",
+      ],
       "relevancia": "alta",
-      "checagem": "nao_confirmado",
-      "hipotese": "anthropic-nvidia-17bi",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Reuters, via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
-        },
-        {
-          "nome": "Reuters, via WHTC",
-          "url": "https://whtc.com/2026/12/16/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports/"
-        },
-        {
-          "nome": "TipRanks, sobre a Bloomberg",
-          "url": "https://www.tipranks.com/news/anthropic-wants-to-buy-17-billion-worth-of-nvidia-ai-chips-on-credit-from-goldman-apollo-and-blackstone"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
       "conexoes": [
         "politica"
       ],
-      "titulo": "BC corta pela metade o PIB previsto para 2027, a 0,7%, e só vê a inflação na meta depois de 2029",
-      "o_que": "No Relatório de Política Monetária de 17/12, o Banco Central reduziu a projeção de crescimento de 2027 de 1,4% para 0,7% e a de 2026 de 1,8% para 1,7%. A inflação projetada é de 5,5% em 2026 e 5,1% em 2027, só voltando ao intervalo de tolerância no primeiro trimestre de 2028; no horizonte relevante (segundo trimestre de 2028), a projeção subiu de 3,1% para 3,6%. O dólar usado como ponto de partida passou de R$ 5,15 para R$ 5,70. Gabriel Galípolo disse que a economia mais fraca mostra que os juros altos estão funcionando e não deu sinal de quando os cortes voltam.",
-      "por_que": "Juntos, ata e relatório desenham uma economia quase parada com inflação acima da meta, o pior cenário para quem espera queda rápida da Selic, hoje em 13,75%. Para crédito, crescimento perto de zero em 2027 com juro real alto aumenta o risco de inadimplência de empresas e famílias, e pesa na conta de carteiras e FIDCs.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "InvestNews",
-          "url": "https://investnews.com.br/economia/bc-reduz-a-metade-previsao-do-pib-de-2027/"
-        },
-        {
-          "nome": "Times Brasil",
-          "url": "https://timesbrasil.com.br/brasil/economia-perde-folego-inflacao-desafia-bc-e-galipolo-evita-sinalizar-novos-cortes-da-selic/"
-        },
-        {
-          "nome": "Money Times",
-          "url": "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "titulo": "BCE sobe os juros para 2,75% e vê inflação acima da meta até 2029; Banco da Inglaterra surpreende e mantém 4%",
-      "o_que": "Em 17/12, o Banco Central Europeu elevou a taxa de depósito de 2,50% para 2,75%, a terceira alta do ano, em vigor a partir de 23/12. A equipe técnica passou a projetar inflação de 3,1% em 2027 (antes 2,5%) e só 2,0% em 2029, citando o choque de energia de março, que durou mais que o esperado; o banco não prometeu novas altas. No mesmo dia, o Banco da Inglaterra manteve a taxa em 4% por 5 votos a 4, contra a expectativa da maioria dos economistas de alta, e disse que um aumento em fevereiro segue possível.",
-      "por_que": "Com o Fed subindo juros na semana anterior e o BCE agora também, o ciclo global de aperto segue vivo, o que limita o espaço para o real se valorizar e para o Copom cortar. O placar apertado em Londres mostra o quanto os bancos centrais estão divididos entre inflação de energia e crescimento fraco.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Stock Analysis, sobre o BCE",
-          "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
-        },
-        {
-          "nome": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
-        },
-        {
-          "nome": "Stock Analysis, sobre o Banco da Inglaterra",
-          "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
-        },
-        {
-          "nome": "Banco da Inglaterra",
-          "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
-        }
-      ]
+      "via_x": false
     },
     {
       "categoria": "regulacao",
-      "conexoes": [
-        "negocios",
-        "politica"
-      ],
       "titulo": "Lutnick se defende no Senado e prevê indiciamento na Megaspeed; Nvidia sobe 12% com aceno de Trump à China e plano de alugar chips fora dos EUA",
-      "o_que": "Em 17/12, o secretário de Comércio, Howard Lutnick, disse ao Comitê Bancário do Senado que espera que a Justiça acuse \"muito em breve\" dois executivos ligados à Megaspeed, de Singapura, chamou de falsas as reportagens de que travou a fiscalização e prometeu entregar mensagens trocadas com Jensen Huang, da Nvidia. Senadores dos dois partidos citaram um telegrama do Departamento de Estado, de junho, que estimou em ao menos US$ 1,2 bilhão os chips contrabandeados para a China em 18 meses. No mesmo dia, a Bloomberg relatou que a Nvidia propõe manter a posse dos servidores fora dos EUA e dividir a receita de aluguel com as nuvens; a ação subiu 11,9%, e o Nasdaq, 4,1%. Parte da imprensa atribuiu a alta sobretudo a uma fala de Trump, relatada pela Reuters, de que aceitaria vender à China chips que não sejam os mais avançados.",
+      "checagem": "confirmado",
+      "o_que": "Em 17/12, o secretário de Comércio, Howard Lutnick, disse ao Comitê Bancário do Senado que espera que a Justiça acuse “muito em breve” dois executivos ligados à Megaspeed, de Singapura, chamou de falsas as reportagens de que travou a fiscalização e prometeu entregar mensagens trocadas com Jensen Huang, da Nvidia. Senadores dos dois partidos citaram um telegrama do Departamento de Estado, de junho, que estimou em ao menos US$ 1,2 bilhão os chips contrabandeados para a China em 18 meses. No mesmo dia, a Bloomberg relatou que a Nvidia propõe manter a posse dos servidores fora dos EUA e dividir a receita de aluguel com as nuvens; a ação subiu 11,9%, e o Nasdaq, 4,1%. Parte da imprensa atribuiu a alta sobretudo a uma fala de Trump, relatada pela Reuters, de que aceitaria vender à China chips que não sejam os mais avançados.",
       "por_que": "O mercado leu o depoimento como sem novidade grave contra a Nvidia, e o modelo de aluguel pode ser a resposta da empresa ao contrabando. Mas ele muda o perfil do negócio: a Nvidia passaria a carregar servidores no balanço e a depender do preço da hora de GPU, o que soma risco ao que já se vê nas vendas a prazo e nos financiamentos a clientes.",
       "nota_checagem": "Lutnick não controla a acusação, que cabe ao Departamento de Justiça; ninguém foi indiciado até agora. Os termos do aluguel vêm da Bloomberg e, segundo a reportagem, ainda podem mudar. Em 03/01, os democratas assumem o controle do Senado. Corrigido em 18/12: a versão anterior atribuía a alta da Nvidia só ao plano de aluguel; a fala de Trump sobre chips para a China também foi apontada como motivo, sem mudança nas regras de exportação até agora.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
       "fontes": [
         {
           "nome": "HNGN",
@@ -1001,82 +370,21 @@
           "nome": "Chip Dispatch",
           "url": "https://chipdispatch.com/articles/nvidia-rallies-12-to-137-77-on-trump-china-chip-remark"
         }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "conexoes": [
-        "modelos"
       ],
-      "titulo": "Micron fatura US$ 63,6 bilhões no trimestre, com margem de 87%, mas a ação cai 9% depois do pregão",
-      "o_que": "Em 17/12, a Micron, fabricante de memórias, informou receita de US$ 63,6 bilhões no trimestre encerrado em 03/12, contra US$ 13,6 bilhões um ano antes, com margem bruta de 86,7% e lucro líquido de US$ 47,2 bilhões. Para o trimestre seguinte, projeta receita de US$ 68 bilhões, com margem perto de 87%. Os números vieram acima do consenso, mas a ação, que tinha subido 7,2% no dia, caiu cerca de 9% no pós-mercado.",
-      "por_que": "A demanda dos data centers por memória segue explosiva, e a Micron é um termômetro do gasto com IA. A queda mesmo com resultado recorde mostra o mercado discutindo se a margem já está no pico de um setor historicamente cíclico, como alertou o Wells Fargo ao rebaixar a ação no mesmo dia.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Micron, comunicado de resultados (SEC)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
-        },
-        {
-          "nome": "Unusual Whales",
-          "url": "https://unusualwhales.com/news/micron-stock-rises-ahead-of-earnings-falls-after-hours-2026-12-17"
-        }
-      ]
-    },
-    {
-      "categoria": "politica",
-      "titulo": "Congresso aprova o Orçamento de 2027 com meta de superávit de 0,5% do PIB e R$ 57,4 bilhões em emendas; Desenrola 3.0 vai à sanção",
-      "o_que": "Na noite de 17/12, o Congresso aprovou o Orçamento de 2027, com despesas totais de R$ 7,5 trilhões, meta de superávit primário de R$ 73,2 bilhões (0,5% do PIB, com margem de R$ 36,6 bilhões para cima ou para baixo), salário mínimo de R$ 1.743 e R$ 57,4 bilhões em emendas parlamentares. Na madrugada do mesmo dia, a Câmara derrubou as mudanças do Senado na MP do Desenrola 3.0 e mandou à sanção o texto que permite à União gastar até R$ 15 bilhões para comprar até R$ 150 bilhões em dívidas atrasadas.",
-      "por_que": "A meta de superávit em ano eleitoral será testada por um crescimento que o próprio BC agora vê em 0,7%, o que reduz a arrecadação. Para bancos e fundos de crédito, o Desenrola sancionado abre caminho para vender carteiras inadimplentes à União com deságio de ao menos 90%.",
-      "nota_checagem": "Dois programas incluídos no Orçamento, o Pé-de-Meia Universitário e o PixMEI, ainda dependem de leis não aprovadas.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
-        },
-        {
-          "nome": "CNN Brasil, sobre o Desenrola",
-          "url": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/"
-        }
-      ]
-    },
-    {
-      "categoria": "mercado_br",
-      "titulo": "CMN exige sede física exclusiva e dá 12 meses para nova instituição financeira começar a operar",
-      "o_que": "Em 17/12, o Conselho Monetário Nacional aprovou a Resolução CMN 5.359, que muda as regras de autorização de instituições financeiras (Resolução 4.970). A sede passa a ter de ser de uso efetivo e exclusivo, sem escritório virtual ou espaço compartilhado fora do mesmo conglomerado; a autorização caduca se a instituição não entrar em funcionamento em 12 meses, prorrogáveis por mais 12; e o BC pode exigir certificação técnica dos administradores. Vigência em 15/02/2027. Na mesma reunião, a Resolução 5.358 permitiu que, nos dois primeiros anos de obrigatoriedade, o relatório previsto no art. 12-A da Resolução 4.818 tenha só asseguração limitada do auditor.",
-      "por_que": "Mira instituições autorizadas que existem só no papel ou que operam sem estrutura própria, e dá ao BC mais instrumentos para recusar ou cancelar licenças. Quem tem pedido de autorização em andamento ou licença parada precisa rever o plano antes de fevereiro.",
-      "nota_checagem": "Conferido na reprodução do normativo pelo Atlas Público, que cita o BC; a página oficial do BC não abriu nesta rodada.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Atlas Público, Resolução CMN 5.359",
-          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-exige-sede-de-uso-exclusivo-e-muda-regras-de-112506"
-        },
-        {
-          "nome": "Atlas Público, Resolução CMN 5.358",
-          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-faculta-asseguracao-limitada-por-auditor-independente-112503"
-        }
-      ]
+      "relevancia": "alta",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "via_x": false
     },
     {
       "categoria": "regulacao",
-      "conexoes": [
-        "politica"
-      ],
-      "titulo": "Relator do marco da IA propõe multa de até 2% do faturamento global e pagamento a autores; voto pode ficar para segunda",
-      "o_que": "Na noite de 16/12, o relator Aguinaldo Ribeiro (PP-PB) apresentou o parecer ao PL 2338/2023. O texto prevê multa de até 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões por infração do texto do Senado; obriga desenvolvedores de IA generativa a remunerar autores de obras usadas no treino; cria um conselho de IA presidido pela Casa Civil, com a ANPD como secretaria-executiva; e lista como alto risco sistemas usados em contratação, avaliação de funcionários e decisões médicas e judiciais. Em 17/12, a votação não aconteceu e, segundo a imprensa, pode ficar para segunda (21/12).",
-      "por_que": "A multa sobre o faturamento global, sem teto, é o ponto que mais muda o risco para as big techs e deve concentrar a pressão até o voto. Para bancos e gestoras, o recorte de alto risco em decisões sobre pessoas indica onde vão cair as exigências de documentação e supervisão humana.",
-      "nota_checagem": "A data de 21/12 ainda não foi confirmada pela Mesa da Câmara. Se o texto for aprovado com mudanças, volta ao Senado.",
-      "relevancia": "alta",
+      "titulo": "Relator do marco da IA propõe multa de até 2% do faturamento global e pagamento a autores; voto marcado para segunda sob ameaça de obstrução",
       "checagem": "confirmado",
-      "via_x": false,
+      "o_que": "Na noite de 16/12, o relator Aguinaldo Ribeiro (PP-PB) apresentou o parecer ao PL 2338/2023. O texto prevê multa de até 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões por infração do texto do Senado; obriga desenvolvedores de IA generativa a remunerar autores de obras usadas no treino; cria um conselho de IA presidido pela Casa Civil, com a ANPD como secretaria-executiva; e lista como alto risco sistemas usados em contratação, avaliação de funcionários e decisões médicas e judiciais. A maior parte das obrigações e as multas valeriam 12 meses depois da publicação (o Senado previa 24). A votação não aconteceu em 17/12 e foi marcada para as 10h de segunda (21/12); PL, Novo e Missão pediram obstrução, e o ano legislativo da Câmara termina na terça (22/12). Se o texto mudar, volta ao Senado, que sinalizou votar no mesmo dia; sem votação, o projeto fica para 2027, com a nova Câmara.",
+      "por_que": "A multa sobre o faturamento global, sem teto, é o ponto que mais muda o risco para as big techs e deve concentrar a pressão até o voto. Para bancos e gestoras, o recorte de alto risco em decisões sobre pessoas indica onde vão cair as exigências de documentação e supervisão humana.",
+      "nota_checagem": "A pauta de segunda tem 14 itens e pode não chegar ao fim; se o texto for aprovado com mudanças, ainda precisa passar de novo pelo Senado antes da sanção.",
       "fontes": [
         {
           "nome": "Congresso em Foco, com a íntegra do parecer",
@@ -1089,21 +397,457 @@
         {
           "nome": "Tribuna do Sertão, sobre a data",
           "url": "https://www.tribunadosertao.com.br/politica/2026/12/17/1048172-votacao-do-marco-da-inteligencia-artificial-na-camara-pode-ficar-para-segunda-feira"
+        },
+        {
+          "nome": "Mais Região, sobre a pauta de segunda",
+          "url": "https://www.maisregiao.com.br/noticia/97096/marco-da-inteligencia-artificial-vai-a-voto-na-camara-nesta-segunda-sob-ameaca-de-obstrucao"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "politica"
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "relatorios",
+      "titulo": "Anthropic: setores expostos à IA, como software e bancos, ganharam 20% de produtividade desde 2022",
+      "checagem": "confirmado",
+      "o_que": "Em 15/12, o novo relatório do Economic Index da Anthropic estima que a produtividade cresceu 20% desde 2022 nos setores mais expostos à IA, contra 3% nos demais. Até agora, a IA não afetou de forma visível o desemprego nem o salário por hora nos EUA. Na pesquisa com usuários do Claude, os trabalhadores dizem que a IA faria sozinha 44% de suas tarefas, contra 36% antes. Os dados passam a sair todo mês. No mesmo dia, a OpenAI publicou relatório em que as empresas mais avançadas usam agentes no navegador ou no computador sete vezes mais que as típicas.",
+      "por_que": "Bancos aparecem entre os setores de maior ganho, e o efeito no emprego segue abaixo da superfície, o que combina com a hipótese de corte via menos contratações de juniores. A série mensal vira um indicador a acompanhar.",
+      "nota_checagem": "São estudos das próprias empresas, com dados de seus usuários; a atribuição do ganho de produtividade à IA é estimativa.",
+      "fontes": [
+        {
+          "nome": "Anthropic no X",
+          "url": "https://x.com/AnthropicAI/status/2132984863087059173"
+        },
+        {
+          "nome": "Anthropic no X, dados mensais",
+          "url": "https://x.com/AnthropicAI/status/2132984876642996438"
+        },
+        {
+          "nome": "OpenAI no X, Enterprise Signals",
+          "url": "https://x.com/OpenAI/status/2132901997800239446"
+        }
+      ],
+      "relevancia": "media",
+      "conexoes": [
+        "financas"
+      ],
+      "via_x": true
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Ata do Copom eleva a inflação projetada para 2027 e não dá data para cortar a Selic",
+      "checagem": "confirmado",
+      "o_que": "A ata da reunião que manteve a Selic em 13,75%, por unanimidade, saiu em 15/12. A projeção do BC para o IPCA de 2027 subiu de 4,7% para 5,1%, e a do horizonte relevante (segundo trimestre de 2028) de 3,5% para 3,6%, com o câmbio de referência passando de R$ 5,20 para R$ 5,70. O comitê diz que a atividade desacelera mais do que o esperado, chama os juros de substancialmente contracionistas e pede “serenidade e cautela”, sem indicar o próximo passo. Entre os riscos externos, cita uma possível reprecificação de ativos de tecnologia.",
+      "por_que": "Com a inflação projetada acima da meta mesmo em 2028, o BC não abre espaço para cortes no início de 2027. Para crédito e renda fixa, o cenário é de juro alto por mais tempo com a economia esfriando, combinação que costuma pressionar a inadimplência.",
+      "nota_checagem": "Os números vêm da cobertura da imprensa sobre a ata. A leitura do tom varia entre economistas: há quem a veja mais branda.",
+      "fontes": [
+        {
+          "nome": "BM&C News",
+          "url": "https://bmcnews.com.br/economia/bc-divulga-ata-copom-detalha-manutencao-selic-13-75/"
+        },
+        {
+          "nome": "Acionista",
+          "url": "https://acionista.com.br/ata-copom-dezembro-2026/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "negocios"
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "juros",
+      "titulo": "BC corta pela metade o PIB previsto para 2027, a 0,7%, e só vê a inflação na meta depois de 2029",
+      "checagem": "confirmado",
+      "o_que": "No Relatório de Política Monetária de 17/12, o Banco Central reduziu a projeção de crescimento de 2027 de 1,4% para 0,7% e a de 2026 de 1,8% para 1,7%. A inflação projetada é de 5,5% em 2026 e 5,1% em 2027, só voltando ao intervalo de tolerância no primeiro trimestre de 2028; no horizonte relevante (segundo trimestre de 2028), a projeção subiu de 3,1% para 3,6%. O dólar usado como ponto de partida passou de R$ 5,15 para R$ 5,70. Gabriel Galípolo disse que a economia mais fraca mostra que os juros altos estão funcionando e não deu sinal de quando os cortes voltam.",
+      "por_que": "Juntos, ata e relatório desenham uma economia quase parada com inflação acima da meta, o pior cenário para quem espera queda rápida da Selic, hoje em 13,75%. Para crédito, crescimento perto de zero em 2027 com juro real alto aumenta o risco de inadimplência de empresas e famílias, e pesa na conta de carteiras e FIDCs.",
+      "fontes": [
+        {
+          "nome": "InvestNews",
+          "url": "https://investnews.com.br/economia/bc-reduz-a-metade-previsao-do-pib-de-2027/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/economia-perde-folego-inflacao-desafia-bc-e-galipolo-evita-sinalizar-novos-cortes-da-selic/"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/bc-corta-pela-metade-projecao-do-pib-de-2027-e-eleva-estimativa-de-inflacao-para-51/"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "politica"
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "juros",
+      "titulo": "BCE sobe os juros para 2,75%, Banco do Japão vai a 1,5% e Banco da Inglaterra surpreende e mantém 4%",
+      "checagem": "confirmado",
+      "o_que": "Em 17/12, o Banco Central Europeu elevou a taxa de depósito de 2,50% para 2,75%, a terceira alta do ano, em vigor a partir de 23/12. A equipe técnica passou a projetar inflação de 3,1% em 2027 (antes 2,5%) e só 2,0% em 2029, citando o choque de energia de março, que durou mais que o esperado; o banco não prometeu novas altas. No mesmo dia, o Banco da Inglaterra manteve a taxa em 4% por 5 votos a 4, contra a expectativa da maioria dos economistas de alta, e disse que um aumento em fevereiro segue possível. Em 18/12, o Banco do Japão elevou a taxa básica de 1,25% para 1,5%, maior nível em 31 anos, por 7 votos a 2; Kazuo Ueda disse que os juros seguirão subindo, sem dar ritmo nem data, e o iene seguiu perto de 161 por dólar.",
+      "por_que": "Fed, BCE e Banco do Japão subiram juros em dezembro: o ciclo global de aperto segue vivo, o que encarece o dinheiro no mundo, limita o espaço para o real se valorizar e para o Copom cortar. O placar apertado em Londres mostra o quanto os bancos centrais estão divididos entre inflação de energia e crescimento fraco.",
+      "nota_checagem": "Parte da imprensa ligou a alta japonesa à queda do bitcoin no dia; essa relação não está comprovada.",
+      "fontes": [
+        {
+          "nome": "Stock Analysis, sobre o BCE",
+          "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
+        },
+        {
+          "nome": "Stock Analysis, sobre o Banco da Inglaterra",
+          "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+        },
+        {
+          "nome": "Banco da Inglaterra",
+          "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+        },
+        {
+          "nome": "Babypips",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+        },
+        {
+          "nome": "Newsquawk, resumo do dia na Europa",
+          "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026"
+        }
+      ],
+      "relevancia": "media",
+      "via_x": false
+    },
+    {
+      "categoria": "juros",
+      "titulo": "No Fed, Williams trata o gasto com IA como choque de demanda e pede juros um pouco mais altos",
+      "checagem": "confirmado",
+      "o_que": "Em 18/12, o presidente do Fed de Nova York, John Williams, que vota nas decisões de juros, disse em entrevista que o investimento e o gasto ligados à IA formam um choque de demanda relevante e mais duradouro, que deve pressionar a inflação nos próximos dois anos, e que isso pede juros “um pouco mais altos”, sem dizer quanto nem quando. No mesmo dia, a pesquisa final de dezembro da Universidade de Michigan mostrou confiança do consumidor em 56,4 pontos, a maior desde fevereiro, e a inflação esperada para 12 meses caindo de 3,7% para 3,5%.",
+      "por_que": "É um dos dirigentes mais próximos do comando do Fed dizendo que a corrida de investimentos em IA gera inflação antes de gerar produtividade, porque a demanda chega antes da oferta. Se essa leitura prevalecer, o ciclo de data centers passa a sustentar juros americanos altos por mais tempo, com o Treasury de 10 anos já perto de 5%, e isso pesa sobre o custo de capital no mundo todo, inclusive no Brasil.",
+      "nota_checagem": "Williams não indicou tamanho nem data de nova alta. Na mesma pesquisa de Michigan, pelo menos 65% dos consumidores esperam juros maiores em 12 meses pelo quarto mês seguido.",
+      "fontes": [
+        {
+          "nome": "Financial Markets, com a pesquisa de Michigan",
+          "url": "https://www.financialmarkets.com/article/a-fed-voter-says-ai-spending-calls-for-somewhat-higher-rates-households-just-low"
+        },
+        {
+          "nome": "Quartz, sobre a Bloomberg",
+          "url": "https://qz.com/ny-fed-williams-higher-rates-ai-demand-121826"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "negocios"
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "politica",
+      "titulo": "STF forma maioria e mantém o fim da escala 6x1 a partir de quarta",
+      "checagem": "confirmado",
+      "o_que": "Com o voto de Dias Toffoli na tarde de 15/12, o STF chegou a 6 votos para manter o calendário: Flávio Dino (relator), Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes, Cristiano Zanin e Toffoli, sem divergência registrada até a maioria. Foram rejeitados os pedidos de adiamento de entidades empresariais e da PGR. A jornada máxima cai de 44 para 42 horas semanais, com duas folgas, a partir de 16/12. Sem acordo coletivo, as empresas podem distribuir as 42 horas em cinco dias de até 8h24, sem hora extra pelos 24 minutos a mais, e há 90 dias para renegociar acordos e convenções em vigor.",
+      "por_que": "Comércio e serviços terão de reorganizar escalas em dias, com efeito em custo de pessoal e na margem de varejo e serviços. Para quem analisa crédito a essas empresas, é custo fixo que muda já no primeiro trimestre.",
+      "fontes": [
+        {
+          "nome": "Conjur",
+          "url": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
+        },
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-16/"
+        },
+        {
+          "nome": "Correio Braziliense",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7554900-stf-forma-maioria-e-confirma-fim-imediato-da-escala-6x1.html"
+        },
+        {
+          "nome": "Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/470434/stf-dino-vota-por-manter-transicao-da-escala-6x1-a-partir-do-dia-16"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "negocios"
+      ],
+      "via_x": true
+    },
+    {
+      "categoria": "politica",
+      "titulo": "Congresso aprova o Desenrola 3.0, e o texto vai à sanção: União poderá comprar dívidas atrasadas com desconto mínimo de 90%",
+      "checagem": "confirmado",
+      "o_que": "Em 15/12, a Câmara aprovou por 365 a 105 a medida provisória do Desenrola 3.0. A União poderá gastar até R$ 15 bilhões comprando, em disputa por maior desconto, carteiras de dívidas de bancos, comércio e serviços com deságio mínimo de 90%, para depois renegociar com os devedores; o governo estima renegociar até R$ 150 bilhões. Entram dívidas de pessoas físicas e MEIs de até R$ 10 mil, em atraso entre 720 e 1.645 dias, com exceções, e o programa vale até 30/06/2028. No mesmo dia, a Câmara aprovou projeto com R$ 1,54 bilhão em benefícios tributários sem compensação, quatro dias depois de o Congresso concluir o ajuste fiscal. Em 16/12, o Senado aprovou a MP em votação simbólica, mas derrubou trechos sobre combustíveis incluídos pela Câmara, como a interdição de postos e distribuidoras por preço abusivo e a multa a administradores. Em 17/12, a Câmara derrubou essas mudanças e mandou o texto à sanção. A MP vale até 04/03/2027.",
+      "por_que": "O governo vira comprador de carteiras inadimplidas, concorrendo com FIDCs e securitizadoras de crédito não performado, e o preço dos leilões pode virar referência para essas carteiras. Para bancos e varejistas, é a chance de vender dívida antiga; para o fiscal, é gasto novo logo depois de um ajuste menor que o anunciado.",
+      "nota_checagem": "Os senadores não mexeram no programa de compra de dívidas, e a Câmara restabeleceu o próprio texto; a sanção ainda pode trazer vetos.",
+      "fontes": [
+        {
+          "nome": "A Gazeta",
+          "url": "https://www.agazeta.com.br/economia/por-365-a-105-camara-aprova-mp-do-desenrola-3-texto-vai-ao-senado-1226"
+        },
+        {
+          "nome": "Metrópoles, Desenrola 3.0",
+          "url": "https://www.metropoles.com/brasil/camara-aprova-mp-do-desenrola-3-0-com-r-15-bilhoes-para-renegociar-dividas"
+        },
+        {
+          "nome": "Atlas Público, tramitação",
+          "url": "https://atlaspublico.com.br/camara/noticias/camara-aprova-mp-do-desenrola-brasil-3-0-em-votacao-111185"
+        },
+        {
+          "nome": "Metrópoles, renúncias",
+          "url": "https://www.metropoles.com/brasil/apos-ajuste-fiscal-camara-aprova-projeto-com-renuncias-de-r-15-bilhao"
+        },
+        {
+          "nome": "O Tempo, votação no Senado",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/16/senado-aprova-desenrola-3-0-mas-derruba-interdicao-de-empresas-por-preco-abusivo-de-combustivel"
+        },
+        {
+          "nome": "CNN Brasil, volta à Câmara e sanção",
+          "url": "https://www.cnnbrasil.com.br/politica/camara-rejeita-mudancas-do-senado-e-mp-do-desenrola-3-0-vai-a-sancao/"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "mercado_br"
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "politica",
+      "titulo": "Congresso aprova o Orçamento de 2027 com meta de superávit de 0,5% do PIB e R$ 57,4 bilhões em emendas",
+      "checagem": "confirmado",
+      "o_que": "Na noite de 17/12, o Congresso aprovou o Orçamento de 2027, com despesas totais de R$ 7,5 trilhões, meta de superávit primário de R$ 73,2 bilhões (0,5% do PIB, com margem de R$ 36,6 bilhões para cima ou para baixo), salário mínimo de R$ 1.743 e R$ 57,4 bilhões em emendas parlamentares. Em 18/12, a Instituição Fiscal Independente do Senado estimou que o pacote fiscal aprovado melhora o resultado primário em R$ 21,7 bilhões em 2027, contra cerca de R$ 100 bilhões esperados pelo governo, e que a dívida bruta sobe até 2037.",
+      "por_que": "A meta de superávit em ano eleitoral será testada por um crescimento que o próprio BC agora vê em 0,7%, o que reduz a arrecadação. As emendas somam quase o valor da meta, o que deixa pouca folga para cortes se a receita decepcionar.",
+      "nota_checagem": "Dois programas incluídos no Orçamento, o Pé-de-Meia Universitário e o PixMEI, ainda dependem de leis não aprovadas.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
+        },
+        {
+          "nome": "Times Brasil, sobre a IFI",
+          "url": "https://timesbrasil.com.br/brasil/ifi-divida-publica-109-7-pib-2037-pacote-fiscal/"
+        }
+      ],
+      "relevancia": "media",
+      "via_x": false
+    },
+    {
+      "categoria": "politica",
+      "titulo": "Tesouro prevê dívida de até R$ 11,5 trilhões em 2027 e mantém cerca de metade atrelada à Selic",
+      "checagem": "confirmado",
+      "o_que": "Em 18/12, o Tesouro divulgou o Plano Anual de Financiamento de 2027, pela primeira vez em dezembro e não no fim de janeiro. A dívida pública federal deve terminar 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões, ante cerca de R$ 9,9 trilhões projetados para 2026. A parcela atrelada à Selic fica entre 47% e 51% (51,3% previstos para 2026), prefixados e títulos de inflação entre 22% e 26% cada, e câmbio entre 3% e 7%; a fatia que vence em 12 meses cai para 15% a 19% (20,1% em 2026), e o prazo médio fica entre 3,7 e 4,1 anos. Lá fora, a meta é emitir cerca de US$ 15 bilhões, voltando todo ano ao mercado chinês em iuanes.",
+      "por_que": "Com a Selic em 13,75% e sem data para cair, manter metade da dívida em pós-fixados deixa o custo da dívida colado nos juros; a queda da fatia que vence em 12 meses reduz o risco de rolagem. Para fundos de renda fixa, o plano sinaliza oferta contínua de LFT. Os juros futuros caíram no dia, e o Ibovespa fechou a semana praticamente estável, perto de 165 mil pontos.",
+      "fontes": [
+        {
+          "nome": "Band, sobre o PAF 2027",
+          "url": "https://www.band.com.br/economia/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027"
+        },
+        {
+          "nome": "Bloomberg Línea",
+          "url": "https://www.bloomberglinea.com.br/mercados/brasil-planeja-emitir-mais-titulos-panda-em-um-esforco-para-ampliar-sua-presenca-global/"
+        },
+        {
+          "nome": "Times Brasil, fechamento de 18/12",
+          "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-fecha-estavel-e-sustenta-os-165-mil-pontos-mas-encerra-semana-no-negativo/"
+        }
+      ],
+      "relevancia": "media",
+      "via_x": false,
+      "conexoes": [
+        "juros"
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Oracle bate as estimativas, mas a carteira de contratos encolhe e o caixa queima US$ 24 bilhões no trimestre",
+      "checagem": "confirmado",
+      "o_que": "No trimestre encerrado em novembro, divulgado em 14/12, a receita da Oracle subiu 38%, para US$ 22,1 bilhões, com a nuvem de infraestrutura crescendo 146%, e o lucro por ação ajustado ficou em US$ 2,04, acima do esperado. Mas a carteira de contratos a cumprir caiu de US$ 664 bilhões em agosto para US$ 638 bilhões, mesmo com US$ 42 bilhões em contratos novos com Google, Meta e outros, e o fluxo de caixa livre foi de US$ 24,4 bilhões negativos, com investimento de US$ 30,8 bilhões. A empresa prevê investir US$ 90 a 95 bilhões no ano fiscal e só voltar a gerar caixa no segundo semestre do ano fiscal de 2028. No mesmo dia, a Cloudflare fechou contrato de US$ 8,6 bilhões em sete anos com uma empresa americana de IA não identificada.",
+      "por_que": "A Oracle é o termômetro do crédito à infraestrutura de IA: cresce muito, mas financia data centers com dívida enquanto queima caixa. A primeira queda da carteira de contratos é o dado a observar, porque é ela que sustenta a tese de que a demanda vai pagar o investimento.",
+      "nota_checagem": "O comunicado não explica por que a carteira caiu. A ação subiu no pregão estendido logo após o resultado, antes da teleconferência.",
+      "fontes": [
+        {
+          "nome": "Oracle, comunicado de resultados",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "nome": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+        },
+        {
+          "nome": "Cloudflare, comunicado via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-announces-8-6-billion-211500592.html"
+        }
+      ],
+      "relevancia": "alta",
+      "conexoes": [
+        "modelos"
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Nvidia dá até um ano para a Amazon pagar chips, segundo o FT; recebíveis dobram em nove meses",
+      "checagem": "confirmado",
+      "o_que": "Segundo o Financial Times, citado pela Reuters em 15/12, a Nvidia deu à Amazon 364 dias para pagar dezenas de bilhões de dólares em chips, e à Meta, 90 dias, quando o padrão é pagar logo após a entrega. O balanço trimestral entregue à SEC em 09/12 já mostrava o efeito sem nomear clientes: contas a receber de US$ 81 bilhões em outubro, contra US$ 38,5 bilhões em janeiro, prazo médio de recebimento de 64 dias (eram 51) e prazos de 90 dias a um ano para clientes com grau de investimento. As três empresas não comentaram. Em 15/12, o Semafor relatou que a Nvidia também está por trás da linha de até US$ 15,7 bilhões que a Oracle revelou para comprar equipamentos, com juro fixo de 5,5% em cinco anos; a Oracle não nomeou o credor.",
+      "por_que": "Na prática, a fornecedora financia os clientes para manter as vendas: reconhece a receita agora e recebe depois. Somado à queima de caixa da Oracle e à obra parada da Nscale, reforça a dúvida sobre quem paga a conta da infraestrutura de IA, tema central para quem analisa crédito do setor.",
+      "nota_checagem": "Os nomes e prazos de Amazon e Meta vêm de fontes anônimas. O aumento dos recebíveis e a política de prazos longos estão no documento da própria Nvidia. O papel da Nvidia no financiamento da Oracle também vem de fontes anônimas e não foi confirmado pelas empresas.",
+      "fontes": [
+        {
+          "nome": "Nvidia, 10-Q na SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "nome": "TrendForce, sobre Reuters e FT",
+          "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-gives-amazon-up-to-a-year-meta-90-days-to-pay-for-gpus-as-ai-funding-pressures-mount/"
+        },
+        {
+          "nome": "FinancialMarkets.com",
+          "url": "https://www.financialmarkets.com/article/nvidia-gave-amazon-up-to-a-year-to-pay-a-report-says-its-own-filing-already-show"
+        },
+        {
+          "nome": "Reuters, via Yahoo Finance, sobre o Semafor",
+          "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html"
+        }
+      ],
+      "relevancia": "alta",
+      "via_x": false
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Anthropic negocia US$ 17 bilhões com Goldman, Apollo e Blackstone para comprar chips da Nvidia",
+      "checagem": "nao_confirmado",
+      "o_que": "Segundo a Bloomberg e a Reuters, em 16/12, a Anthropic negocia levantar cerca de US$ 17 bilhões com Goldman Sachs, Apollo e Blackstone para comprar chips da Nvidia. Seria a primeira operação da plataforma anunciada pela Nvidia em agosto para atrair mais de US$ 500 bilhões de capital de terceiros para infraestrutura com seu hardware, na qual a Nvidia disse poder garantir até 25% dos negócios. Segundo a Reuters, o acordo deve sair no ano novo; a Bloomberg diz que valor e estrutura podem mudar. A Anthropic não comentou.",
+      "por_que": "Fecha o círculo da semana: depois de dar prazo longo a Amazon e Meta e, segundo o Semafor, financiar a Oracle, a Nvidia agora vende a um laboratório com dinheiro de gestoras de crédito privado e pode garantir parte do risco. Para quem analisa crédito, a pergunta é quanto da demanda por chips depende de dívida e de garantias do próprio fornecedor. A Anthropic já declarou cerca de US$ 895 bilhões em compromissos futuros, a maior parte com computação.",
+      "nota_checagem": "As conversas foram relatadas por fontes anônimas; não há acordo assinado, e nenhuma das empresas confirmou. A estrutura da operação e a parcela que a Nvidia garantiria não foram divulgadas.",
+      "fontes": [
+        {
+          "nome": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+        },
+        {
+          "nome": "Reuters, via WHTC",
+          "url": "https://whtc.com/2026/12/16/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports/"
+        },
+        {
+          "nome": "TipRanks, sobre a Bloomberg",
+          "url": "https://www.tipranks.com/news/anthropic-wants-to-buy-17-billion-worth-of-nvidia-ai-chips-on-credit-from-goldman-apollo-and-blackstone"
+        }
+      ],
+      "relevancia": "alta",
+      "via_x": false,
+      "hipotese": "anthropic-nvidia-17bi"
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Anthropic fecha acima de US$ 2 trilhões e entra no Nasdaq-100 nesta segunda",
+      "checagem": "confirmado",
+      "o_que": "Em 18/12, a ação da Anthropic fechou em recorde de US$ 155,07, alta de 12,8% no dia e sexto pregão seguido de ganho, 87% acima do preço do IPO (US$ 83). Pelas ações em circulação, o valor de mercado ficou em cerca de US$ 2,07 trilhões. A empresa entra no Nasdaq-100 antes da abertura de 21/12, e o J.P. Morgan estima cerca de US$ 12,7 bilhões em compras de fundos de índice. O primeiro fim de lock-up (15/12) e o início da cobertura pelos bancos que coordenaram a oferta, com recomendação de compra, não derrubaram a ação.",
+      "por_que": "Parte da alta vem de fluxo de índice, que é pontual, e chega na mesma semana em que a empresa negocia US$ 17 bilhões em dívida para comprar chips. A próxima liberação, de até 303 milhões de ações, em 05/01, é o teste seguinte.",
+      "nota_checagem": "Manchetes anteriores de US$ 2 trilhões contavam também opções e ações restritas. Nesta conta, só com ações em circulação, é a primeira vez acima desse nível.",
+      "fontes": [
+        {
+          "nome": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
+        },
+        {
+          "nome": "Bloomberg, sobre o lock-up",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+        }
+      ],
+      "relevancia": "media",
+      "via_x": false
+    },
+    {
+      "categoria": "mercado_br",
+      "titulo": "CMN exige sede física exclusiva e dá 12 meses para nova instituição financeira começar a operar",
+      "checagem": "confirmado",
+      "o_que": "Em 17/12, o Conselho Monetário Nacional aprovou a Resolução CMN 5.359, que muda as regras de autorização de instituições financeiras (Resolução 4.970). A sede passa a ter de ser de uso efetivo e exclusivo, sem escritório virtual ou espaço compartilhado fora do mesmo conglomerado; a autorização caduca se a instituição não entrar em funcionamento em 12 meses, prorrogáveis por mais 12; e o BC pode exigir certificação técnica dos administradores. Vigência em 15/02/2027. Na mesma reunião, a Resolução 5.358 permitiu que, nos dois primeiros anos de obrigatoriedade, o relatório previsto no art. 12-A da Resolução 4.818 tenha só asseguração limitada do auditor.",
+      "por_que": "Mira instituições autorizadas que existem só no papel ou que operam sem estrutura própria, e dá ao BC mais instrumentos para recusar ou cancelar licenças. Quem tem pedido de autorização em andamento ou licença parada precisa rever o plano antes de fevereiro.",
+      "nota_checagem": "Conferido na reprodução do normativo pelo Atlas Público, que cita o BC; a página oficial do BC não abriu nesta rodada.",
+      "fontes": [
+        {
+          "nome": "Atlas Público, Resolução CMN 5.359",
+          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-exige-sede-de-uso-exclusivo-e-muda-regras-de-112506"
+        },
+        {
+          "nome": "Atlas Público, Resolução CMN 5.358",
+          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-faculta-asseguracao-limitada-por-auditor-independente-112503"
+        }
+      ],
+      "relevancia": "media",
+      "via_x": false
+    },
+    {
+      "categoria": "mercado_br",
+      "conexoes": [
+        "ciber"
+      ],
+      "titulo": "BC limita a R$ 7 mil o uso de dinheiro recebido à noite, no fim de semana e em feriados",
+      "o_que": "Em 18/12, o Banco Central aprovou resolução que limita os pagamentos feitos com recursos recebidos entre 20h e 6h, nos fins de semana e nos feriados: R$ 7 mil acumulados para pessoas físicas, inclusive empresários individuais, e R$ 30 mil para empresas não autorizadas pelo BC. O que passar do teto só pode ser movimentado a partir das 6h do dia útil seguinte. As instituições avisam os clientes entre janeiro e fevereiro, e a regra vale a partir de 1º/03/2027.",
+      "por_que": "O alvo são as contas de passagem que recebem e repassam dinheiro de golpe em sequência, quando o monitoramento é menor. Para empresas e pessoas que recebem valores altos fora do horário, haverá atraso no uso do dinheiro, salvo limite maior aprovado pela instituição.",
+      "nota_checagem": "O número da resolução ainda não foi divulgado na imprensa; a regra foi confirmada em nota do BC reproduzida pelos veículos.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/bc-limita-uso-de-valores-recebidos-a-noite-e-em-fins-de-semana/"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Fux homologa acordo do BRB: R$ 3 bilhões da Caixa e uma estatal para levar o rombo do Master",
+      "o_que": "Em 18/12, o ministro Luiz Fux homologou acordo entre União, Distrito Federal, BRB e Caixa. A Caixa abre linha de liquidez de R$ 3 bilhões ao BRB, por dez anos, a no máximo 100% do CDI, e as obrigações e ativos ligados ao Banco Master saem do balanço do banco para uma nova empresa pública do DF, que assume cerca de R$ 24 bilhões em depósitos judiciais, precatórios e fianças. O acordo anterior, de maio, com empréstimo do FGC, não foi adiante.",
+      "por_que": "Resolve a liquidez imediata do BRB com dinheiro de banco federal e transfere o passivo do caso Master para o DF. A Fazenda estima o rombo em cerca de R$ 30 bilhões, e a conta fica com o contribuinte distrital, com garantia em repasses federais.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Agência Brasil, via Acessa",
+          "url": "https://www.acessa.com/noticias/2026/12/346566-fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico.html"
+        },
+        {
+          "nome": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/economia/2026/12/1061901-fux-homologa-acordo-para-reestruturar-o-brb-apos-rombo-bilionario.html"
+        },
+        {
+          "nome": "Band",
+          "url": "https://www.band.com.br/politica/r-3-bi-com-a-caixa-e-blindagem-da-uniao-entenda-acordo-para-salvar-brb"
         }
       ]
     },
     {
       "categoria": "financas",
-      "conexoes": [
-        "ciber"
-      ],
-      "titulo": "JPMorgan dá mais de 25 agentes de IA a seus assessores de alta renda; HSBC proíbe agentes de terceiros nas contas dos clientes",
-      "o_que": "Em 17/12, o J.P. Morgan Private Bank lançou a terceira geração do seu assistente para os cerca de 11 mil assessores do private e do wealth management: mais de 25 agentes que preparam reuniões, acompanham mercado e pesquisa, cuidam de e-mail, fazem apresentações e geram um resumo diário de ideias por cliente, sempre com aprovação do assessor. Na véspera, o HSBC informou que não permite que agentes de IA de terceiros acessem contas ou façam transações nos seus canais digitais até que os riscos possam ser controlados.",
-      "por_que": "Os dois movimentos mostram o desenho que os grandes bancos estão adotando: agentes dentro de casa, sob controle e supervisão, e porta fechada para o agente do cliente. É o caminho oposto ao do Nubank, que abriu a conta a ChatGPT e Claude nesta semana, e antecipa a discussão sobre quem responde por uma ordem dada por um agente.",
-      "relevancia": "media",
+      "titulo": "Nubank abre a conta a ChatGPT e Claude, enquanto JPMorgan põe agentes só dentro de casa e HSBC barra os de terceiros",
       "checagem": "confirmado",
-      "via_x": false,
+      "o_que": "Em 14/12, o Nubank lançou o Nubank para IAs, que liga assistentes de terceiros, como ChatGPT e Claude, à conta do cliente pelo MCP, padrão aberto de conexão entre modelos e sistemas. O agente consulta saldo, extrato e fatura e prepara pagamentos via Pix em compras online, mas cada pagamento precisa ser aprovado com senha no app, dentro de limites por operação e diários. Ficam de fora Pix a pessoas, cartão e empréstimos. O acesso começa por parte dos clientes Ultravioleta e Croma, com lista de espera para os demais. No mesmo período, o JPMorgan deu mais de 25 agentes de IA aos assessores da área de alta renda, e o HSBC proibiu que agentes de terceiros acessem as contas dos clientes.",
+      "por_que": "Os dois movimentos mostram o desenho que os grandes bancos estão adotando: agentes dentro de casa, sob controle e supervisão, e porta fechada para o agente do cliente. É o caminho oposto ao do Nubank, que abriu a conta a ChatGPT e Claude nesta semana, e antecipa a discussão sobre quem responde por uma ordem dada por um agente.",
+      "nota_checagem": "O banco não divulgou cronograma de ampliação. A chave que liga o assistente à conta fica guardada na ferramenta de IA, não no Nubank.",
       "fontes": [
+        {
+          "nome": "StartSe",
+          "url": "https://www.startse.com/artigos/nubank-para-ias-agente-prepara-o-pix-cliente-aprova-1/"
+        },
+        {
+          "nome": "Times Brasil, com Estadão Conteúdo",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/bancos-fintechs/nubank-vai-integrar-contas-bancarias-a-agentes-de-ia/"
+        },
+        {
+          "nome": "TheStreet, sobre bancos americanos",
+          "url": "https://www.thestreet.com/markets/jpmorgan-bofa-and-citi-have-a-warning-about-ai-and-your-money"
+        },
         {
           "nome": "Yahoo Finance, sobre o J.P. Morgan",
           "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-private-bank-155400364.html"
@@ -1116,155 +860,12 @@
           "nome": "CTOL Digital, sobre o HSBC",
           "url": "https://www.ctol.digital/news/jpmorgan-ai-agents-hsbc-account-access-banking-safeguards/"
         }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "conexoes": [
-        "negocios"
       ],
-      "titulo": "No Fed, Williams trata o gasto com IA como choque de demanda e pede juros um pouco mais altos",
-      "o_que": "Em 18/12, o presidente do Fed de Nova York, John Williams, que vota nas decisões de juros, disse em entrevista que o investimento e o gasto ligados à IA formam um choque de demanda relevante e mais duradouro, que deve pressionar a inflação nos próximos dois anos, e que isso pede juros \"um pouco mais altos\", sem dizer quanto nem quando. No mesmo dia, a pesquisa final de dezembro da Universidade de Michigan mostrou confiança do consumidor em 56,4 pontos, a maior desde fevereiro, e a inflação esperada para 12 meses caindo de 3,7% para 3,5%.",
-      "por_que": "É um dos dirigentes mais próximos do comando do Fed dizendo que a corrida de investimentos em IA gera inflação antes de gerar produtividade, porque a demanda chega antes da oferta. Se essa leitura prevalecer, o ciclo de data centers passa a sustentar juros americanos altos por mais tempo, com o Treasury de 10 anos já perto de 5%, e isso pesa sobre o custo de capital no mundo todo, inclusive no Brasil.",
-      "nota_checagem": "Williams não indicou tamanho nem data de nova alta. Na mesma pesquisa de Michigan, pelo menos 65% dos consumidores esperam juros maiores em 12 meses pelo quarto mês seguido.",
       "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Financial Markets, com a pesquisa de Michigan",
-          "url": "https://www.financialmarkets.com/article/a-fed-voter-says-ai-spending-calls-for-somewhat-higher-rates-households-just-low"
-        },
-        {
-          "nome": "Quartz, sobre a Bloomberg",
-          "url": "https://qz.com/ny-fed-williams-higher-rates-ai-demand-121826"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "titulo": "Banco do Japão sobe os juros para 1,5%, maior nível em 31 anos, com dois votos contra",
-      "o_que": "Em 18/12, o Banco do Japão elevou a taxa básica de 1,25% para 1,5%, a terceira alta de 2026, por 7 votos a 2: Toichiro Asada queria esperar o efeito das altas anteriores, e Ayano Sato via riscos crescentes nos dois sentidos. O banco disse que seguirá subindo os juros, mas o presidente Kazuo Ueda não deu ritmo nem data e apontou as negociações salariais da primavera e o câmbio como peças-chave. O iene quase não reagiu e seguiu perto de 161 por dólar.",
-      "por_que": "Fed, BCE e agora o Banco do Japão subiram juros em dezembro, o que encarece o dinheiro no mundo e tende a pressionar moedas emergentes como o real. Juros japoneses maiores também reduzem a atratividade das operações financiadas em iene, que costumam alimentar ativos de risco lá fora.",
-      "nota_checagem": "Parte da imprensa ligou a alta japonesa à queda do bitcoin no dia; essa relação não está comprovada.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Babypips",
-          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-        },
-        {
-          "nome": "Newsquawk, resumo do dia na Europa",
-          "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "conexoes": [
-        "financas"
-      ],
-      "titulo": "Grandes bancos americanos atribuem a Estados, como a China, parte dos ataques com IA, segundo o WSJ",
-      "o_que": "Em 18/12, o Wall Street Journal relatou que vários dos maiores bancos dos EUA concluíram internamente, com alta probabilidade, que atores estatais estão por trás de parte relevante dos ataques guiados por IA que vêm sofrendo, muitos com a ferramenta aberta Artex, e que parte deles parece coletar informações sobre o sistema financeiro. Em público, o presidente do PNC, Bill Demchak, disse estar muito assustado com esses ataques, e o Controlador da Moeda, Jonathan Gould, disse no Senado que o sistema bancário está entre os setores mais protegidos. A embaixada chinesa negou apoiar ataques.",
-      "por_que": "Se a autoria estatal se confirmar, o risco deixa de ser só fraude e vira questão de segurança nacional, com mais cobrança de reguladores sobre bancos, custódia e pagamentos. É o mesmo padrão visto em dezembro em seguradoras e plataformas de investimento: ataques automatizados que encurtam para horas o caminho até o acesso privilegiado.",
-      "nota_checagem": "A atribuição vem de fontes anônimas, os bancos não são nomeados e nenhuma autoridade americana confirmou em público a autoria estatal. O uso da Artex, que é aberta, não prova quem comandou os ataques. A comparação com o nível máximo de alerta militar, repetida em manchetes, também é de fontes anônimas.",
-      "relevancia": "alta",
-      "checagem": "nao_confirmado",
-      "hipotese": "bancos-ia-estados",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "The Next Web, sobre o WSJ",
-          "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
-        },
-        {
-          "nome": "Futurism",
-          "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks"
-        }
-      ]
-    },
-    {
-      "categoria": "quantica",
-      "conexoes": [
-        "cripto",
-        "pesquisa"
-      ],
-      "titulo": "Pesquisador de Tsinghua usa o GPT-6.3 Astra para criar ataque teórico às curvas elípticas; chaves de 256 bits seguem intactas",
-      "o_que": "Em 15 e 16/12, Kaiyi Zhang, pós-doutorando da Universidade Tsinghua, publicou um preprint que descreve um algoritmo clássico, sem computador quântico, contra o logaritmo discreto em curvas elípticas, base das assinaturas do bitcoin e de parte do TLS; ele diz que o GPT-6.3 Astra, via Codex, fez a maior parte do desenho e das provas. É o primeiro ataque público que escala melhor que o método conhecido (rho de Pollard) conforme a chave cresce, mas numa chave de 256 bits custaria cerca de 2^151 operações, contra 2^128 do método atual. Um dia depois, o criptógrafo Eike Kiltz publicou uma versão com constante menor, também com ajuda de IA.",
-      "por_que": "Na prática, o resultado não aproxima a quebra das chaves usadas hoje: nesse tamanho, o ataque é milhões de vezes mais lento que o já existente. Em teoria, porém, abre uma rota nova, e dois avanços em dois dias, ambos com IA, mostram que esse tipo de ataque pode ser otimizado rápido, o que reforça a pressa na migração para criptografia pós-quântica.",
-      "nota_checagem": "Manchetes de que a IA achou uma nova forma de atacar o bitcoin exageram: o próprio autor diz que não há ameaça prática, e desenvolvedores do bitcoin, como Adam Back, disseram o mesmo. As provas principais ainda não foram conferidas por humanos, e só parte está verificada em Lean. A OpenAI suspendeu a conta de Zhang em 15/12 sem explicar publicamente.",
-      "relevancia": "alta",
-      "checagem": "exagerado",
-      "hipotese": "cripto-ia",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "The Next Web",
-          "url": "https://thenextweb.com/news/gpt-6-3-astra-elliptic-curve-attack-kaiyi-zhang"
-        },
-        {
-          "nome": "ReasonCore, sobre os preprints de Zhang e Kiltz",
-          "url": "https://reasoncore.dev/post/new-l12-algorithms-for-elliptic-curve-discrete-logs-leave-p-256-and-secp256k1-intact"
-        },
-        {
-          "nome": "Cryptonews",
-          "url": "https://cryptonews.net/news/security/33915479/"
-        }
-      ]
-    },
-    {
-      "categoria": "ciencia",
-      "titulo": "Anthropic publica 270 hipóteses de biologia levantadas pelo Claude e oferece até US$ 100 milhões para testá-las",
-      "o_que": "Em 17/12, a Anthropic lançou o Claude Conjectures, catálogo aberto de 270 hipóteses biológicas que agentes do Claude extraíram de bases públicas de genomas e estruturas de proteínas, a partir de cerca de 2,3 milhões de pistas iniciais filtradas por cientistas. Laboratórios acadêmicos e sem fins lucrativos podem pedir bolsas de US$ 120 mil em dinheiro mais US$ 100 mil em créditos do Claude, num total de até US$ 100 milhões; a análise dos pedidos começa na primeira semana de janeiro.",
-      "por_que": "Diferente das provas matemáticas, que um verificador como o Lean consegue conferir, hipóteses de biologia só se confirmam em bancada, e a empresa decidiu pagar para que laboratórios de fora façam esse teste. O resultado vai medir quanto das descobertas atribuídas à IA sobrevive ao experimento.",
-      "nota_checagem": "Só quatro hipóteses têm resultado preliminar de laboratório, e três delas vieram de modelos mais antigos; nenhuma passou por revisão por pares. A própria Anthropic diz que parte vai se mostrar falsa ou já conhecida, e registrou patentes provisórias sobre dois resultados. Os US$ 100 milhões são um teto.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures"
-        },
-        {
-          "nome": "Tech Times",
-          "url": "https://www.techtimes.com/articles/332744/20261218/anthropic-posts-270-claude-biology-conjectures-only-four-have-lab-support-three-older-models.htm"
-        }
-      ]
-    },
-    {
-      "categoria": "ciencia",
       "conexoes": [
         "modelos"
       ],
-      "titulo": "OpenAI diz ter provado a parte do posto da conjectura de Birch e Swinnerton-Dyer, um dos Problemas do Milênio",
-      "o_que": "Em 19/12, a OpenAI publicou no seu repositório de matemática um artigo de 896 páginas, assinado só como \"OpenAI\" e escrito por um modelo interno ainda não lançado, que diz provar que, para toda curva elíptica sobre os racionais, o posto é igual à ordem do zero da função L em s = 1. É a parte da conjectura que vale o prêmio de US$ 1 milhão do Instituto Clay. Vieram junto três artigos complementares e cerca de 23,6 mil arquivos em Lean; na madrugada de 20/12, Andrew Sutherland, do MIT, rodou checagens independentes e o código em Lean passou.",
-      "por_que": "Se a prova se sustentar, é o primeiro Problema do Milênio resolvido por IA, e reforça a sequência de dezembro (Poincaré em 4D, abc, Riemann estendida, Beal). Apesar do tema, curvas elípticas sobre os racionais não são as usadas na criptografia, que depende de curvas sobre corpos finitos; o resultado não afeta diretamente a segurança de assinaturas e chaves.",
-      "nota_checagem": "A checagem em Lean mostra que o código é consistente, não que os enunciados em Lean correspondem ao problema clássico nem que as partes fora do Lean estão certas; a própria OpenAI avisa que essas partes podem ter problemas. Nenhum matemático de fora publicou revisão, e o Clay exige publicação e dois anos de escrutínio. O valor principal da conjectura (o termo dominante) continua em aberto.",
-      "relevancia": "alta",
-      "checagem": "nao_confirmado",
-      "via_x": true,
-      "hipotese": "bsd-openai",
-      "fontes": [
-        {
-          "nome": "alphaXiv, o artigo",
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
-        },
-        {
-          "nome": "The Next Web",
-          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
-        },
-        {
-          "nome": "i10x, sobre a checagem em Lean",
-          "url": "https://i10x.ai/news/analysis-birch-swinnerton-dyer-proof-lean-check-openai"
-        },
-        {
-          "nome": "Sam Altman no X",
-          "url": "https://x.com/sama"
-        }
-      ]
+      "via_x": false
     }
   ],
   "sinais_x": [
@@ -1381,29 +982,37 @@
       "checagem": "nao_confirmado"
     }
   ],
-  "implicacoes": [],
+  "implicacoes": [
+    "Criptografia: a Microsoft pôs o fim de 2027 como prazo para proteger seus produtos críticos com criptografia pós-quântica, e a Circle, março de 2027. Na prática, o cronograma de gestoras e administradoras será ditado pelos fornecedores; vale pedir a custodiantes, administradores, sistemas de cotas e provedores de nuvem o plano de criptografia híbrida e levar o tema às renovações de contrato de 2027.",
+    "Selic sem data para cair, inflação acima da meta até 2029 e bancos centrais lá fora subindo juros sustentam o CDI alto em 2027. Isso pesa no custo da cota sênior de FIDCs e na capacidade de pagamento de devedores pós-fixados; com o PIB projetado em 0,7%, a inadimplência das carteiras pede mais atenção do que o spread.",
+    "Com o Desenrola 3.0 à sanção, a União vira compradora de carteiras de pessoas físicas e MEIs com dois a quatro anos e meio de atraso, com deságio mínimo de 90%. Para FIDCs e securitizadoras de crédito não performado, os leilões tendem a virar referência de preço e concorrência na compra dessas carteiras.",
+    "Agentes de IA chegaram à conta do cliente por caminhos opostos: o Nubank abriu a ChatGPT e Claude com aprovação a cada Pix, e o HSBC fechou a porta. O estudo da OpenAI mostra que o agente toma decisões que não aparecem no resumo final; em backoffice, conciliação ou atendimento, o controle pede registro de cada passo, limites e um responsável definido.",
+    "A Resolução CMN 5.359 vale a partir de 15/02/2027: nova instituição autorizada precisa de sede física exclusiva e tem 12 meses, prorrogáveis por mais 12, para começar a operar, ou perde a autorização. Quem negocia parcerias com instituições em processo de autorização deve conferir esses prazos."
+  ],
   "acompanhar": [
     "Ação dos quatro estados contra os laboratórios de IA: data de audiência e resposta das empresas; em 16/12, quatro ex-pesquisadores da OpenAI e da Anthropic juntaram ao processo declarações sob juramento dizendo que as empresas afrouxaram checagens de segurança antes de lançamentos",
-    "21/12: possível votação do marco legal da IA (PL 2338/2023) na Câmara; entrada prevista da Anthropic no Nasdaq-100",
+    "Marco legal da IA (PL 2338/2023): em 21/12, a Câmara adiou de novo a votação, por impasse sobre direitos autorais; o recesso começa em 23/12. Também em 21/12, a Anthropic entra no Nasdaq-100",
     "23/12: IPCA-15 de dezembro; na mesma semana, inflação PCE nos EUA e taxas de referência (LPR) na China",
     "Ataques com IA a bancos americanos: se alguma autoridade confirma em público a autoria estatal relatada pelo WSJ",
     "Revisão independente dos preprints de Kaiyi Zhang e Eike Kiltz sobre ataques clássicos a curvas elípticas",
     "Departamento de Justiça americano: Lutnick disse esperar acusação contra executivos ligados à Megaspeed; em 03/01, os democratas assumem o Senado",
-    "Sanção do Orçamento de 2027 e da MP do Desenrola 3.0; Senado analisa o projeto de R$ 1,54 bilhão em benefícios tributários aprovado pela Câmara em 15/12",
+    "Sanção do Orçamento de 2027 e do Desenrola 3.0; Senado analisa o projeto de R$ 1,54 bilhão em benefícios tributários aprovado pela Câmara em 15/12",
     "Sanção do PL 6155/2026 e eventuais vetos, em até 15 dias úteis",
     "Sanção ou vetos do PL 4.675/2025, de mercados digitais; depois, o Cade estima 60 dias para montar a nova superintendência",
-    "Revisão por matemáticos dos manuscritos da OpenAI sobre abc, Riemann estendida e Beal",
+    "Revisão por matemáticos dos manuscritos da OpenAI sobre abc, Riemann estendida, Beal e Birch e Swinnerton-Dyer",
     "1º/01/2027: IR de 5% passa a valer para títulos isentos emitidos a partir dessa data",
     "Negociação da Anthropic para financiar US$ 17 bilhões em chips da Nvidia, com acordo previsto para o ano novo segundo a Reuters",
-    "Primeira semana de janeiro: Anthropic começa a analisar os pedidos de bolsa para testar as hipóteses do Claude Conjectures",
     "05/01: próximo fim de lock-up da Anthropic, de até 303 milhões de ações",
-    "10/01: vence a trégua comercial entre EUA e China",
+    "10/01: vence a trégua comercial entre EUA e China; em 18/12, o Ministério do Comércio chinês confirmou que negocia a prorrogação, ainda sem acordo fechado",
     "12/01: IPCA de dezembro; 13/01: inflação de dezembro nos EUA",
     "18/01: GENIUS Act em pleno vigor; emissores de stablecoin precisam de licença ou dispensa do OCC",
     "26 e 27/01: reunião do Fed; contratos futuros apontam alta provável",
+    "Fim de janeiro: Microsoft publica o plano detalhado da migração para criptografia pós-quântica",
     "04/02/2027: próximas decisões do BCE e do Banco da Inglaterra, que admitiu alta em fevereiro",
     "15/02/2027: entra em vigor a Resolução CMN 5.359, com sede exclusiva e prazo de 12 meses para instituições autorizadas começarem a operar",
-    "31/03/2027: meta da Circle para proteger com criptografia pós-quântica as chaves mais sensíveis do USDC"
+    "31/03/2027: meta da Circle para proteger com criptografia pós-quântica as chaves mais sensíveis do USDC",
+    "1º/03/2027: passa a valer o limite do BC para dinheiro recebido à noite, em fins de semana e feriados (R$ 7 mil para pessoas físicas)",
+    "O X não foi lido no sábado e no domingo; os sinais do X desta edição são dos dias úteis."
   ],
   "glossario": [
     {
@@ -1411,16 +1020,8 @@
       "definicao": "Recurso em que o modelo de IA vê a tela e controla mouse e teclado para fazer tarefas no lugar do usuário"
     },
     {
-      "termo": "Pesos abertos",
-      "definicao": "Modelo cujos parâmetros são publicados, o que permite rodá-lo em servidor próprio"
-    },
-    {
       "termo": "Lock-up",
       "definicao": "Período após a abertura de capital em que acionistas antigos não podem vender suas ações"
-    },
-    {
-      "termo": "Período de silêncio",
-      "definicao": "Prazo após o IPO em que os bancos que coordenaram a oferta não podem publicar análises da empresa"
     },
     {
       "termo": "Escala 5x2",
@@ -1447,10 +1048,6 @@
       "definicao": "Período à frente, hoje o segundo trimestre de 2028, em que o BC mira a meta de inflação ao decidir os juros"
     },
     {
-      "termo": "Índice de preços ao produtor (PPI)",
-      "definicao": "Mede a variação dos preços cobrados pelas empresas, antes de chegar ao consumidor; o núcleo exclui alimentos e energia"
-    },
-    {
       "termo": "Prazo médio de recebimento",
       "definicao": "Número médio de dias que uma empresa leva para receber o que vendeu a prazo"
     },
@@ -1471,28 +1068,12 @@
       "definicao": "Linguagem em que provas matemáticas são escritas para serem conferidas por computador"
     },
     {
-      "termo": "Regime de urgência",
-      "definicao": "Instrumento que deixa um projeto pular as comissões e ser votado direto no plenário da Câmara"
-    },
-    {
       "termo": "MCP (Model Context Protocol)",
       "definicao": "Padrão aberto, criado pela Anthropic, que permite a um modelo de IA se conectar a sistemas externos, como uma conta bancária"
     },
     {
-      "termo": "Exploit",
-      "definicao": "Código que aproveita uma falha de software para invadir ou controlar um sistema"
-    },
-    {
-      "termo": "PMI",
-      "definicao": "Índice de gerentes de compras: pesquisa mensal com empresas; acima de 50 indica expansão da atividade"
-    },
-    {
       "termo": "Criptografia pós-quântica",
       "definicao": "Algoritmos desenhados para resistir a ataques de computadores quânticos e que substituem os baseados em curvas elípticas e RSA"
-    },
-    {
-      "termo": "Verificação formal",
-      "definicao": "Prova matemática, conferida por computador, de que um programa se comporta exatamente como sua especificação em todos os casos cobertos"
     },
     {
       "termo": "Relevância sistêmica (mercados digitais)",
@@ -1501,10 +1082,6 @@
     {
       "termo": "Crédito privado",
       "definicao": "Empréstimos feitos por gestoras e fundos fora do sistema bancário tradicional, hoje uma das principais fontes de dinheiro para data centers e chips de IA"
-    },
-    {
-      "termo": "Formulário 8-K",
-      "definicao": "Comunicado que empresas listadas nos EUA entregam à SEC para informar fatos relevantes, como um incidente cibernético, em poucos dias"
     },
     {
       "termo": "Relatório de Política Monetária (RPM)",
@@ -1517,14 +1094,6 @@
     {
       "termo": "Divisão de receita (revenue sharing)",
       "definicao": "Modelo em que o fornecedor mantém a posse do equipamento e fica com parte do que o cliente fatura com ele, em vez de vendê-lo de uma vez"
-    },
-    {
-      "termo": "Margem bruta",
-      "definicao": "Quanto sobra da receita depois do custo direto de produzir o que foi vendido, em percentual da receita"
-    },
-    {
-      "termo": "Asseguração limitada",
-      "definicao": "Revisão de um relatório por auditor independente com escopo menor que a auditoria completa; o auditor diz apenas que não encontrou nada que indique erro relevante"
     },
     {
       "termo": "Caducidade (de autorização)",
@@ -1549,6 +1118,30 @@
     {
       "termo": "Atribuição (em ciberataques)",
       "definicao": "Identificação de quem está por trás de um ataque, como um grupo criminoso ou um Estado; costuma levar tempo e raramente é confirmada em público"
+    },
+    {
+      "termo": "Pré-treino",
+      "definicao": "Primeira e mais cara etapa de treino de um modelo de linguagem, em que ele aprende com grandes volumes de texto antes dos ajustes finos"
+    },
+    {
+      "termo": "Criptografia híbrida",
+      "definicao": "Uso conjunto de um algoritmo atual e de um pós-quântico, de modo que uma falha em um deles não deixe o sistema exposto"
+    },
+    {
+      "termo": "Interpretabilidade mecanicista",
+      "definicao": "Área de pesquisa que tenta entender, por dentro, como um modelo de IA chega às suas respostas"
+    },
+    {
+      "termo": "Plano Anual de Financiamento (PAF)",
+      "definicao": "Documento do Tesouro Nacional com as metas de tamanho, composição e prazo da dívida pública para o ano"
+    },
+    {
+      "termo": "LFT",
+      "definicao": "Letra Financeira do Tesouro, título público pós-fixado que rende a Selic"
+    },
+    {
+      "termo": "Conta de passagem",
+      "definicao": "Conta usada por golpistas só para receber e repassar rapidamente dinheiro de fraude, dificultando o rastreio"
     }
   ]
 }
