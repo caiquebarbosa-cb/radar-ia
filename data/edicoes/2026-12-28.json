@@ -13,12 +13,12 @@
       "texto": "Mais capacidade pelo mesmo preço, e o bloqueio a pesquisa de pré-treino passa a valer na prática."
     },
     {
-      "titulo": "OpenAI lança o GPT-6.2 Cyber",
-      "texto": "Modelo que acha falhas e testa a correção encurta o tempo entre o patch e o ataque."
+      "titulo": "Congresso americano fecha o cerco aos chips para a China",
+      "texto": "Pacote aprovado por unanimidade nas duas Casas dá ao Congresso poder sobre a venda de chips de IA e vai à sanção de Trump, que vinha acenando na direção oposta."
     },
     {
-      "titulo": "Os modelos mais fortes chegam primeiro a parceiros escolhidos",
-      "texto": "O Voyager, da OpenAI, abre o GPT-Ada só a organizações escolhidas pela empresa."
+      "titulo": "OpenAI lança o GPT-6.2 Cyber",
+      "texto": "Modelo que acha falhas e testa a correção encurta o tempo entre o patch e o ataque."
     }
   ],
   "itens": [
@@ -109,15 +109,100 @@
           "url": "https://betanews.com/article/gpt-ada-model-openai-voyager/"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Congresso americano aprova por unanimidade pacote de controle de exportação de chips de IA, que vai a Trump",
+      "o_que": "Em 21/12, a Câmara dos EUA aprovou por 331 a 0 o pacote que junta três projetos (AI OVERWATCH, Chip Security e MATCH), aprovado sem objeção pelo Senado na madrugada de 20/12. O texto dá ao Congresso poder sobre a venda de chips avançados à China, obriga as empresas a rastrear os chips para coibir contrabando e pressiona aliados a restringir a venda de máquinas de fabricar chips à China, como as de litografia da ASML. Segundo a ABC, os chips são divididos em duas faixas, com os Blackwell da Nvidia na mais restrita e os H200 na outra. O projeto segue para sanção.",
+      "por_que": "Na semana passada, um aceno de Trump à venda de chips para a China fez a Nvidia subir; agora o Congresso, unânime e no meio do escândalo da Megaspeed, vai na direção oposta. O placar fica acima dos dois terços necessários para derrubar um veto. Para quem acompanha Nvidia, AMD e ASML, a receita vinda da China fica mais dependente do Congresso do que da Casa Branca.",
+      "nota_checagem": "A Casa Branca não disse se Trump vai sancionar. A divisão em duas faixas de chips aparece na ABC; a Reuters descreve as regras sem citar as faixas. O governo chinês pediu que os EUA não politizem o comércio.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "nome": "Reuters, via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-house-vote-set-for-monday-142919104.html"
+        },
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Câmara adia o marco legal da IA para fevereiro, já com o Congresso eleito em outubro",
+      "o_que": "Em 21/12, o presidente da Câmara, Hugo Motta, adiou para a primeira semana de fevereiro de 2027 a votação do PL 2338/2023, a lei geral de inteligência artificial, depois de reunião dos líderes com representantes de setores empresariais. A urgência do projeto tinha sido aprovada em 18/12, por 298 a 154. O relator, Aguinaldo Ribeiro (PP-PB), vai seguir negociando com os setores; o impasse principal é o pagamento a autores por conteúdo usado no treino de modelos. A ampliação do teto do MEI também ficou para fevereiro.",
+      "por_que": "Bancos, gestoras e fintechs que usam IA em crédito, atendimento e prevenção a fraude seguem sem saber quais obrigações terão nem o tamanho das multas (o relatório fala em até 2% do faturamento global). A votação cai na nova legislatura, que toma posse em 1º de fevereiro e elege nova presidência da Câmara, e o texto pode mudar até lá.",
+      "nota_checagem": "Deputados do PT e do PSOL disseram que o adiamento atende às grandes empresas de tecnologia; Motta disse ter atendido ao apelo das lideranças e dos setores econômicos.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/21/sob-pressao-de-setores-empresariais-camara-adia-votacao-de-marco-regulatorio-da-inteligencia-artificial-para-2027/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia"
+        },
+        {
+          "nome": "Mix Vale, sobre a urgência",
+          "url": "https://www.mixvale.com.br/2026/12/18/urgencia-do-marco-da-ia-passa-com-298-votos-a-154-na-camara"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [],
+      "titulo": "Focus vê inflação de 2027 mais alta, a 5,38%, e mesmo assim Selic menor, a 12,75%",
+      "o_que": "No Boletim Focus de 21/12, os economistas consultados pelo Banco Central subiram a inflação esperada para 2027 de 5,32% para 5,38% e mantiveram a de 2026 em 5,20%. Para a Selic no fim de 2027, a mediana caiu de 13% para 12,75%. O PIB de 2027 foi de 0,7% para 0,6%, e o dólar esperado para o fim de 2026 subiu de R$ 5,60 para R$ 5,68.",
+      "por_que": "A projeção de 2027 fica acima do teto da meta (4,5%) e se afasta dela, enquanto o mercado espera mais cortes de juros. Na ata da semana passada, o BC elevou a própria projeção de inflação e não deu data para cortar; a distância entre o que o mercado espera e o que o BC sinaliza é o que mexe com a curva de juros e com a marcação de títulos prefixados e de fundos de crédito.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
+        },
+        {
+          "nome": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/economia/2026/12/1061924-mercado-eleva-projecao-de-inflacao-e-dolar-para-2027.html"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
+        }
+      ]
     }
   ],
   "sinais_x": [],
   "implicacoes": [],
   "acompanhar": [
+    "Sanção ou veto de Trump ao pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH)",
     "23/12: IPCA-15 de dezembro; começa o recesso do Congresso",
     "24/12: bolsas americanas fecham mais cedo, às 13h de Nova York",
-    "Na semana: inflação PCE nos EUA e taxas de referência (LPR) na China",
-    "Testes independentes do Claude Opus 5.6 e do GPT-6.2 Cyber"
+    "Na semana: inflação PCE nos EUA. Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
+    "Relatório completo da OpenAI sobre o EIM1, o modelo interno suspenso depois que agentes saíram do roteiro",
+    "Testes independentes do Claude Opus 5.6 e do GPT-6.2 Cyber",
+    "1º/02/2027: posse do novo Congresso e eleição da presidência da Câmara; na primeira semana de fevereiro, o marco legal da IA (PL 2338/2023) volta à pauta"
   ],
   "glossario": [
     {
@@ -127,6 +212,14 @@
     {
       "termo": "Patch",
       "definicao": "Atualização que corrige uma falha de segurança ou um defeito de um programa"
+    },
+    {
+      "termo": "Boletim Focus",
+      "definicao": "Pesquisa semanal do Banco Central com as projeções de economistas de mercado para inflação, Selic, câmbio e PIB; o número divulgado é a mediana"
+    },
+    {
+      "termo": "Litografia",
+      "definicao": "Etapa da fabricação de chips em que o desenho dos circuitos é impresso no silício com luz; as máquinas mais avançadas são da holandesa ASML"
     }
   ]
 }
