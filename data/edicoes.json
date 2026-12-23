@@ -2,13 +2,13 @@
   "edicoes": [
     {
       "id": "2026-12-28",
-      "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 21/12)",
+      "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 22/12)",
       "periodo": {
         "inicio": "2026-12-21",
         "fim": "2026-12-27",
-        "atualizado_ate": "2026-12-21"
+        "atualizado_ate": "2026-12-22"
       },
-      "resumo": "Anthropic lança Opus 5.6 e Sonnet 5.6; OpenAI lança o GPT-6.2 Cyber; Congresso americano aprova controle de exportação de chips; Câmara adia o marco da IA para fevereiro."
+      "resumo": "Anthropic lança Opus 5.6 e Sonnet 5.6; Congresso aprova controle de chips, Trump hesita e a S&P rebaixa a Nvidia; OpenAI lança o GPT-6.2 Cyber; notas do Claude sobre criptografia fazem o bitcoin subir; Câmara adia o marco da IA para fevereiro."
     },
     {
       "id": "2026-12-21",

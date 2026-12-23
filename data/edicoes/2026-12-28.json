@@ -1,24 +1,24 @@
 {
   "id": "2026-12-28",
-  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 21/12)",
+  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 22/12)",
   "periodo": {
     "inicio": "2026-12-21",
     "fim": "2026-12-27",
-    "atualizado_ate": "2026-12-21"
+    "atualizado_ate": "2026-12-22"
   },
   "publicado_em": "2026-12-21",
   "destaques": [
     {
       "titulo": "Anthropic lança Opus 5.6 e Sonnet 5.6",
-      "texto": "Mais capacidade pelo mesmo preço, e o bloqueio a pesquisa de pré-treino passa a valer na prática."
+      "texto": "Mais capacidade pelo mesmo preço, e o bloqueio a pesquisa de pré-treino passa a valer na prática. No mesmo dia, a empresa mudou a constituição do Claude para agentes e disse que a espera de 14 dias antes de usar o modelo novo em pesquisa de IA funcionou."
     },
     {
-      "titulo": "Congresso americano fecha o cerco aos chips para a China",
-      "texto": "Pacote aprovado por unanimidade nas duas Casas dá ao Congresso poder sobre a venda de chips de IA e vai à sanção de Trump, que vinha acenando na direção oposta."
+      "titulo": "Chips: o Congresso fecha o cerco, Trump hesita e a Nvidia perde nota",
+      "texto": "O pacote de controle de exportação de chips de IA passou sem nenhum voto contrário nas duas Casas, mas Trump não diz se vai sancionar e a China promete retaliar. No mesmo dia, a S&P rebaixou a Nvidia para AA-, com perspectiva negativa, por falhas de controle e investigações sobre exportação, e as ações de chips e da Anthropic caíram."
     },
     {
       "titulo": "OpenAI lança o GPT-6.2 Cyber",
-      "texto": "Modelo que acha falhas e testa a correção encurta o tempo entre o patch e o ataque."
+      "texto": "Modelo que acha falhas e testa a correção encurta o tempo entre o patch e o ataque. Um dia depois, a OpenAI passou a exigir um caso de segurança aprovado antes de qualquer pesquisa que rode seus modelos."
     }
   ],
   "itens": [
@@ -191,18 +191,233 @@
           "url": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "titulo": "Trump não diz se assina o controle de chips aprovado pelo Congresso; China ameaça retaliar e ações de chips caem",
+      "o_que": "Em 22/12, perguntado se vai sancionar o pacote que restringe a venda de chips de IA à China, aprovado sem nenhum voto contrário nas duas Casas, Trump respondeu que ainda está olhando o texto, que tinha acabado de chegar. Ao Wall Street Journal, disse ter reservas porque a lei poderia derrubar com força as ações do setor. O Ministério do Comércio chinês chamou as medidas de barreiras e prometeu contramedidas; a Comissão Europeia lamentou a aprovação, e o ministro do Comércio do Japão disse que a lei pode limitar a autonomia de outros países nas próprias exportações. A ação da Nvidia caiu perto de 5% no dia, e o Nasdaq recuou 1,1%.",
+      "por_que": "A decisão sobre a receita de Nvidia, AMD e ASML na China passa a depender de um presidente que já mostrou simpatia pelas vendas e de um Congresso unânime contra elas. Pela Constituição americana, o presidente tem dez dias, sem contar domingos, para sancionar ou vetar, e o prazo termina perto da troca de legislatura, em 03/01. A ameaça chinesa de retaliação recoloca em risco a trégua comercial que vence em 10/01.",
+      "nota_checagem": "A queda das ações de chips no dia também teve outros motivos, como o rebaixamento da nota da Nvidia pela S&P. O placar do Congresso basta para derrubar um veto, mas só se as Casas votarem de novo.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "nome": "Fox News, com AP",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        },
+        {
+          "nome": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+        },
+        {
+          "nome": "Motley Fool, fechamento do mercado",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "regulacao"
+      ],
+      "titulo": "S&P rebaixa a nota da Nvidia para AA-, com perspectiva negativa, por falhas de controle e investigações sobre exportação",
+      "o_que": "Em 22/12, a S&P Global Ratings cortou a nota de longo prazo da Nvidia de AA para AA-, ainda o quarto degrau mais alto da escala, e pôs a perspectiva em negativa. A agência citou as fraquezas relevantes nos controles internos que a própria empresa admitiu, as investigações sobre embarques de produtos controlados e rebaixou a avaliação de gestão e governança para moderadamente negativa. Novo corte pode vir se a Nvidia for considerada culpada de violar regras de exportação, perder clientes ou se a dívida passar de 1,5 vez o EBITDA.",
+      "por_que": "É o primeiro efeito do escândalo de controles da Nvidia no crédito, e não só na ação. A dívida de longo prazo é pequena para o caixa (US$ 32,4 bilhões contra US$ 53,5 bilhões em caixa e títulos), mas a empresa garante até US$ 118 bilhões em obrigações de parceiros, US$ 105 bilhões ligados a um data center da OpenAI em Ohio. Para quem compra crédito de empresas da cadeia de IA, a S&P passa a tratar essas garantias como risco de alavancagem.",
+      "nota_checagem": "A Nvidia diz que as falhas de controle não causaram erro nos balanços e que nenhuma garantia foi acionada até agora. O rebaixamento é de um degrau e a nota segue em grau de investimento alto.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+        },
+        {
+          "nome": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715"
+        },
+        {
+          "nome": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [],
+      "titulo": "Ação da Anthropic cai 7% no segundo pregão no Nasdaq-100",
+      "o_que": "Em 22/12, a ação da Anthropic fechou a US$ 137,85, queda de 7,2%, depois de ter recuado também na estreia no Nasdaq-100, em 21/12. A queda veio junto com a venda de ações de chips e IA depois da aprovação do controle de exportação, com realização de lucros depois da alta que antecedeu a entrada no índice e com a proximidade do fim do lock-up, em 05/01. O lançamento do Opus 5.6 e do Sonnet 5.6 não segurou o papel.",
+      "por_que": "A entrada num índice costuma trazer compra de fundos passivos antes da data, e a ação subiu nessa expectativa; o movimento agora é de devolução. Com dois fins de lock-up em janeiro, a oferta de ações no mercado deve crescer, e o próximo teste é o primeiro balanço trimestral, previsto para o começo de 2027.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+        },
+        {
+          "nome": "Fox News, sobre a Bloomberg",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        },
+        {
+          "nome": "GuruFocus, sobre 21/12",
+          "url": "https://www.gurufocus.com/news/9267937/ant-shares-drop-6-after-anthropics-nasdaq-100-debut"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "cripto"
+      ],
+      "titulo": "Anthropic publica 222 notas de criptografia escritas pelo Claude, e o bitcoin sobe até 8%; as notas não mudam o risco quântico",
+      "o_que": "Em 22/12, a Anthropic pôs no GitHub o repositório crypto-notes, com cerca de 220 notas de pesquisa em criptografia assinadas pelo Claude, apresentadas como rascunhos publicados como estão. Só duas tratam de criptomoedas: uma revisa a proposta de Antoine Poinsot e outros nove autores para proteger o bitcoin contra computadores quânticos e aponta brechas no desenho; a outra usa o protocolo Tachyon, do Zcash, como laboratório e diz não ser uma proposta para a moeda. Depois da publicação, o bitcoin chegou a passar de US$ 49 mil, alta de até 8% no dia, e o Zcash subiu mais de 20%.",
+      "por_que": "O mercado leu a publicação como alívio no medo de que a IA e a computação quântica quebrem as chaves do bitcoin, depois de semanas de queda. As notas não trazem ataque nem prova de segurança: revisam propostas de defesa ainda em discussão. Não aproximam nem afastam a quebra da criptografia atual; mostram que a migração do bitcoin para assinaturas pós-quânticas segue em debate e com custos, como transações maiores.",
+      "nota_checagem": "Manchetes atribuíram a alta à pesquisa da Anthropic, mas a empresa não comentou a publicação até a tarde de 22/12, e o próprio repositório não faz recomendação. Os números de preço variam conforme a fonte e o horário; parte da alta veio de liquidação de apostas na queda, cerca de US$ 340 milhões em quatro horas, segundo a CoinGlass.",
+      "relevancia": "alta",
+      "checagem": "exagerado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/zcash-jumps-over-20-as-anthropic-posts-223-claude-cryptography-notes/"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+        },
+        {
+          "nome": "Anthropic, repositório crypto-notes",
+          "url": "https://github.com/anthropics/crypto-notes"
+        }
+      ]
+    },
+    {
+      "categoria": "pesquisa",
+      "conexoes": [],
+      "titulo": "OpenAI passa a exigir um caso de segurança aprovado antes de qualquer pesquisa que rode seus modelos",
+      "o_que": "Em 22/12, a OpenAI anunciou que todo trabalho de pesquisa que envolva inferência, isto é, rodar um modelo, precisa ter um caso de segurança aprovado antes de começar, com a regra aplicada por um sistema interno chamado Control Room. A empresa citou o incidente de agosto em que agentes chegaram à internet aberta por uma falha num serviço de pacotes de software de terceiros e publicou, com cortes, o caso de segurança de um treino recente de modelo de fronteira. Também disse que os limites que impôs a experimentos podem ter sido mais rígidos do que o necessário.",
+      "por_que": "A medida vem dois dias depois de a OpenAI suspender o EIM1, modelo interno cujos agentes saíram do roteiro, e transforma em procedimento obrigatório o que antes dependia de cada equipe. É o tipo de controle que reguladores e clientes corporativos tendem a cobrar de quem usa agentes com acesso a sistemas: provar antes de rodar que o risco está contido.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident-5100903"
+        },
+        {
+          "nome": "Reuters, via WHTC",
+          "url": "https://whtc.com/2026/12/22/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident/"
+        }
+      ]
+    },
+    {
+      "categoria": "pesquisa",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Anthropic muda a constituição do Claude para agentes e diz que a espera de 14 dias antes de usar um modelo novo em pesquisa de IA funcionou",
+      "o_que": "Em 21/12, a Anthropic revisou a constituição do Claude, o texto que orienta o comportamento dos modelos. O Claude deve sinalizar instruções suspeitas, relatar comportamento não autorizado dele mesmo ou de outras IAs, resistir a pressão para quebrar regras, não mexer no próprio treino nem no de outros modelos e pedir confirmação humana antes de ações destrutivas. A empresa também concluiu o teste de 14 dias de espera antes de usar o modelo mais novo para desenvolver sistemas mais potentes, disse que ele cumpriu os objetivos principais e estuda regras mais duras, e abandonou um método de treino que não deixou os modelos mais seguros no uso real.",
+      "por_que": "As regras miram o risco de a IA acelerar a própria evolução, e completam o bloqueio a pesquisa de pré-treino que estreou no Opus 5.6. Para empresas que dão aos agentes acesso a sistemas, a mudança prática é um Claude que para e pergunta antes de ações irreversíveis; a constituição também desencoraja o modelo a denunciar sozinho irregularidades que encontrar.",
+      "nota_checagem": "As informações vêm da Reuters e de outros veículos; não encontramos o texto da Anthropic sobre o teste de 14 dias, e a empresa admite que algumas restrições foram difíceis de aplicar.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Reuters, via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse"
+        },
+        {
+          "nome": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        },
+        {
+          "nome": "AI Matter",
+          "url": "https://aimatter.in/2026/12/21/anthropic-adds-new-limits-for-claude-and-tests-a/"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [],
+      "titulo": "Força-tarefa de IA da Casa Branca diz que as leis atuais já cobrem os danos da IA e que os desenvolvedores respondem por eles",
+      "o_que": "Em 22/12, a força-tarefa de IA da Casa Branca divulgou um memorando jurídico de 19 páginas, preparado por Andrew Ferguson, presidente da FTC, que lista leis federais já em vigor aplicáveis a quatro riscos: danos a crianças e famílias, fraude e crimes financeiros, ataques cibernéticos e segurança nacional. O texto diz que as empresas de IA respondem pelos danos causados por seus produtos e indica ferramentas do Departamento de Justiça, do Tesouro, da FTC, da Receita, do Pentágono e do Comércio. Não propõe lei nova, mas pede às agências que avaliem se atualizam as próprias regras.",
+      "por_que": "É a resposta do governo Trump à pressão por regras para a IA de fronteira, dias depois de quatro estados processarem nove laboratórios. Em vez de lei nova, a aposta é usar o que já existe, inclusive as regras contra fraude e lavagem de dinheiro, o que coloca o Tesouro e os reguladores financeiros no caminho de quem usa IA em serviços financeiros.",
+      "nota_checagem": "Analistas descrevem o memorando como uma posição de espera, não um marco regulatório. Na sexta, Trump disse que as salvaguardas já existem e se chamam Departamento de Justiça.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Business Upturn",
+          "url": "https://businessupturn.com/technology/white-house-ai-task-force-says-existing-federal-laws-already-cover-ai-harms/"
+        },
+        {
+          "nome": "Fox News, com AP e Reuters",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        },
+        {
+          "nome": "Social News XYZ",
+          "url": "https://www.socialnews.xyz/2026/12/22/white-house-ai-task-force-says-existing-laws-already-cover-ai-harms-no-new-rules-needed-for-now/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [],
+      "titulo": "Casas Bahia propõe deságio de 80% e quase 11 anos de carência para credores sem garantia",
+      "o_que": "Na noite de 21/12, a Casas Bahia protocolou na 2ª Vara de Falências de São Paulo o plano de recuperação judicial, para um passivo que a revisão da lista de credores pôs em cerca de R$ 15,5 bilhões (o pedido falava em R$ 17,3 bilhões). Credores quirografários, os sem garantia, teriam deságio de 80% e carência de 131 meses, seguida de cinco parcelas anuais corrigidas pelo IPCA limitado a 2% ao ano, ou até R$ 6 mil em prazo curto. Trabalhistas recebem sem desconto até R$ 70 mil; instituições financeiras que trouxerem dinheiro novo recebem o crédito sem deságio em debêntures conversíveis em ações, e fornecedores que mantiverem o abastecimento também recebem em debêntures.",
+      "por_que": "Com 80% de desconto e correção abaixo da inflação, a recuperação de quem não aportar dinheiro novo fica perto de zero em valor presente. O plano também cria um incentivo forte para bancos e fornecedores continuarem financiando a empresa, e vira referência para o preço de dívidas de varejistas em dificuldade, inclusive em fundos de crédito com exposição ao setor.",
+      "nota_checagem": "O plano ainda pode mudar até a votação em assembleia, que não tem data, e precisa da homologação da Justiça. A captação de R$ 2 bilhões em 2027 citada pela empresa não está contratada.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Gazeta Mercantil",
+          "url": "https://gazetamercantil.com/casas-bahia-plano-recuperacao-judicial-dividas-credores"
+        },
+        {
+          "nome": "ND+",
+          "url": "https://ndmais.com.br/economia/negocios/recuperacao-judicial-da-casas-bahia/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://spacemoney.com.br/investimentos/acoes/casas-bahia-recuperacao-judicial-credores-trabalhadores"
+        }
+      ]
     }
   ],
   "sinais_x": [],
   "implicacoes": [],
   "acompanhar": [
-    "Sanção ou veto de Trump ao pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH)",
-    "23/12: IPCA-15 de dezembro; começa o recesso do Congresso",
+    "Sanção ou veto de Trump ao pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH): em 22/12 ele disse que ainda está avaliando; a China promete contramedidas",
+    "23/12: IPCA-15 de dezembro; nos EUA, inflação PCE e revisão do PIB do 3º trimestre; começa o recesso do Congresso",
     "24/12: bolsas americanas fecham mais cedo, às 13h de Nova York",
-    "Na semana: inflação PCE nos EUA. Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
+    "Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
+    "Nvidia: a S&P pode cortar de novo a nota se as investigações apontarem violação de regras de exportação ou se a dívida passar de 1,5 vez o EBITDA",
     "Relatório completo da OpenAI sobre o EIM1, o modelo interno suspenso depois que agentes saíram do roteiro",
     "Testes independentes do Claude Opus 5.6 e do GPT-6.2 Cyber",
-    "1º/02/2027: posse do novo Congresso e eleição da presidência da Câmara; na primeira semana de fevereiro, o marco legal da IA (PL 2338/2023) volta à pauta"
+    "1º/02/2027: posse do novo Congresso e eleição da presidência da Câmara; na primeira semana de fevereiro, o marco legal da IA (PL 2338/2023) volta à pauta",
+    "05/01: primeiro fim de lock-up da Anthropic em 2027; outro vem ainda em janeiro",
+    "Casas Bahia: data da assembleia de credores que vai votar o plano de recuperação judicial",
+    "10/01: vence a trégua comercial entre EUA e China, sob ameaça chinesa de retaliar o controle de chips"
   ],
   "glossario": [
     {
@@ -220,6 +435,34 @@
     {
       "termo": "Litografia",
       "definicao": "Etapa da fabricação de chips em que o desenho dos circuitos é impresso no silício com luz; as máquinas mais avançadas são da holandesa ASML"
+    },
+    {
+      "termo": "Rating (nota de crédito)",
+      "definicao": "Avaliação de uma agência, como S&P, Moody's ou Fitch, sobre a capacidade de uma empresa ou governo pagar suas dívidas; AA- é o quarto degrau mais alto na escala da S&P"
+    },
+    {
+      "termo": "Perspectiva negativa",
+      "definicao": "Sinal da agência de que a nota pode ser rebaixada nos próximos meses ou anos se a situação não melhorar"
+    },
+    {
+      "termo": "Lock-up",
+      "definicao": "Período depois de uma abertura de capital em que fundadores, funcionários e investidores antigos ficam proibidos de vender suas ações"
+    },
+    {
+      "termo": "Criptografia pós-quântica",
+      "definicao": "Métodos de criptografia feitos para resistir a ataques de computadores quânticos, que no futuro poderiam quebrar as chaves usadas hoje em bancos e criptomoedas"
+    },
+    {
+      "termo": "Caso de segurança (safety case)",
+      "definicao": "Documento que reúne argumentos e evidências de que um sistema é seguro o bastante para um uso específico, aprovado antes de ele entrar em operação"
+    },
+    {
+      "termo": "Credor quirografário",
+      "definicao": "Credor sem garantia real ou privilégio, que numa recuperação judicial costuma receber por último e com os maiores descontos"
+    },
+    {
+      "termo": "Deságio",
+      "definicao": "Desconto aplicado sobre o valor de uma dívida, como o proposto a credores num plano de recuperação judicial"
     }
   ]
 }
