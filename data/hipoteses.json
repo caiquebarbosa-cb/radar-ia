@@ -1,6 +1,30 @@
 {
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "hipoteses": [
+    {
+      "id": "spacex-nvidia-250bi",
+      "pergunta": "A SpaceX vai comprar US$ 250 bilhões em chips da Nvidia em 2027?",
+      "categoria": "negocios",
+      "conexoes": [],
+      "status": "em_aberto",
+      "situacao": "O New York Times cita uma fonte anônima; não há contrato nem confirmação das empresas.",
+      "aberta_em": "2026-12-23",
+      "historico": [
+        {
+          "data": "2026-12-23",
+          "checagem": "nao_confirmado",
+          "titulo": "New York Times relata compra de cerca de US$ 250 bilhões",
+          "texto": "Seria um terço das vendas projetadas da Nvidia. A reportagem fala em descontos e prioridade; a Nvidia nega tratamento preferencial.",
+          "fontes": [
+            {
+              "nome": "Oninvest, sobre o New York Times",
+              "url": "https://en.oninvest.com/article/spacex-plans-to-purchase-250-billion-worth-of-nvidia-chips-in-2027-nyt"
+            }
+          ],
+          "edicao": "2026-12-28"
+        }
+      ]
+    },
     {
       "id": "bsd-openai",
       "pergunta": "A IA da OpenAI resolveu a conjectura de Birch e Swinnerton-Dyer?",

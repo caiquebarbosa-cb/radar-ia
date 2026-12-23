@@ -1023,11 +1023,11 @@
     },
     {
       "titulo": "Senado americano aprova por unanimidade lei ampla de controle de exportação de chips",
-      "texto": "Post de 20/12 sem link. O texto final da lei de defesa (NDAA), divulgado em 08/12, já incluía três projetos contra a venda de chips avançados à China; não achamos registro da votação descrita no post.",
+      "texto": "Post de 20/12. Confirmado depois: o Senado aprovou o pacote sem objeção na madrugada de 20/12, e a Câmara, por 331 a 0, em 21/12. Corrigido em 23/12: na primeira leitura não tínhamos achado registro da votação.",
       "conta": "Polymarket",
       "nivel": "C",
       "url": "https://x.com/Polymarket/status/2134704414204231792",
-      "checagem": "nao_confirmado"
+      "checagem": "confirmado"
     },
     {
       "titulo": "Executivos de bancos alertam que hackers podem preparar ataque para desestabilizar o sistema financeiro",
