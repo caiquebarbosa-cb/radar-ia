@@ -9,8 +9,8 @@
   "publicado_em": "2026-12-21",
   "destaques": [
     {
-      "titulo": "Chips: o Congresso fecha o cerco e a China estuda cortar terras raras",
-      "texto": "O pacote americano foi aprovado sem voto contrário e espera a decisão de Trump. A Reuters diz que Pequim avalia até proibir a exportação de terras raras, a poucos dias do fim da trégua comercial, em 10/01."
+      "titulo": "Chips: o Congresso fecha o cerco, a China ameaça e Trump fala em guerra comercial",
+      "texto": "O pacote americano foi aprovado sem voto contrário, mas Trump disse em 23/12 que a lei pode provocar uma guerra comercial e tem até 01/01 para decidir. A Reuters diz que Pequim avalia até proibir a exportação de terras raras, a poucos dias do fim da trégua comercial, em 10/01."
     },
     {
       "titulo": "Inflação incomoda aqui e nos EUA",
@@ -602,6 +602,117 @@
           "url": "https://particle.news/story/spacex-reportedly-to-buy-250-billion-in-nvidia-chips-in-2027"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "titulo": "Trump diz que a lei de chips pode causar guerra comercial e deixa o veto em aberto; prazo vence em 01/01",
+      "o_que": "Em 23/12, em mensagens ao Wall Street Journal, Trump disse que o pacote que restringe a venda de chips de IA à China provavelmente provocaria uma guerra comercial em larga escala e que está estudando o texto em detalhe. Defendeu barrar só os chips Blackwell da Nvidia e os futuros chips de ponta, vender o resto à China, e disse que os republicanos apoiaram a lei por nervosismo. Ele tem até 01/01 para sancionar ou vetar. As ações de chips, que tinham caído na véspera, se recuperaram, e o Nasdaq fechou em alta de 1,1%.",
+      "por_que": "É o sinal mais claro até agora de que o presidente pode vetar uma lei aprovada sem nenhum voto contrário. Um veto manteria aberta a venda de chips menos avançados à China, o que pesa na receita de Nvidia e AMD, e esfriaria a ameaça chinesa de cortar terras raras antes do fim da trégua comercial, em 10/01. Do outro lado, poria Trump contra os dois partidos às vésperas da posse do novo Congresso, de maioria democrata.",
+      "nota_checagem": "Trump não anunciou veto: disse que estuda o projeto. Se vetar, o Congresso atual só pode derrubar o veto, com dois terços em cada Casa, até a posse do novo, em 03/01; depois disso, o projeto teria de ser aprovado de novo.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        },
+        {
+          "nome": "Colorado Politics",
+          "url": "https://www.coloradopolitics.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
+        },
+        {
+          "nome": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
+        },
+        {
+          "nome": "Eurasia Business News, fechamento do mercado",
+          "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "juros"
+      ],
+      "titulo": "Trabuco anuncia a equipe da Fazenda para 2027, com Samuel Pessôa na Política Econômica e Felipe Salto no Tesouro",
+      "o_que": "Em 23/12, Luiz Carlos Trabuco, futuro ministro da Fazenda no novo mandato de Lula, anunciou a equipe depois de reunião no Palácio da Alvorada: George Santoro na Secretaria-Executiva, Samuel Pessôa na Secretaria de Política Econômica, Felipe Salto no Tesouro Nacional e Laura Carvalho na Secretaria de Reformas Econômicas. Robinson Barreirinhas, na Receita, e Anelize Almeida, na PGFN, já tinham sido anunciados. O Ibovespa fechou em alta de 0,62%, a 166.987 pontos, e o dólar caiu 0,10%, a R$ 5,648.",
+      "por_que": "Pessôa e Salto têm histórico de cobrar ajuste nas contas públicas, e o mercado recebeu os nomes com alívio. Os juros longos, porém, subiram um pouco no dia, com o DI para janeiro de 2035 a 13,77%: a equipe agrada, e a dúvida passa a ser o plano fiscal e o espaço que Lula dará a ela, com inflação acima do teto e PIB de 0,7% previsto pelo BC para 2027.",
+      "nota_checagem": "A nota da Fazenda traz só nomes e currículos, sem declaração de Trabuco sobre metas fiscais ou arcabouço. A leitura de alívio é de analistas e da imprensa; no dia, os juros curtos caíram e os longos subiram.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
+        },
+        {
+          "nome": "Bem Paraná, fechamento do mercado",
+          "url": "https://www.bemparana.com.br/noticias/economia/bolsa-fecha-em-alta-e-dolar-cai-apos-anuncio-da-equipe-economica-de-trabuco/"
+        },
+        {
+          "nome": "CNN Brasil, análise",
+          "url": "https://www.cnnbrasil.com.br/blogs/thais-heredia/economia/money/macroeconomia/analise-equipe-de-trabuco-ganha-cara-tera-autonomia/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "titulo": "Scanner da Anthropic manda 85 mil alertas de falha a projetos de código aberto em dois meses; um quarto já foi corrigido",
+      "o_que": "Em 22/12, a Anthropic publicou o primeiro balanço do OSS Scanner, serviço gratuito em que o Claude procura falhas de segurança em projetos de código aberto inscritos. Até 15/12, foram 85.077 relatórios para 594 projetos, e os responsáveis corrigiram 21.337, ou 25%; nas falhas de gravidade alta e crítica, 36%, com mediana de 4,7 dias até o conserto. Em 84% dos casos o alerta já vinha com uma correção proposta, e o custo foi de cerca de US$ 8,7 milhões em uso do modelo, perto de US$ 79 por relatório.",
+      "por_que": "Boa parte dos sistemas de bancos e gestoras roda sobre bibliotecas de código aberto. O balanço mostra o gargalo que a IA criou: achar falha ficou barato, mas corrigir continua dependendo de gente, e três em cada quatro alertas seguiam abertos. Quem mantém sistemas próprios deve esperar o mesmo descompasso, com o agravante de que atacantes têm acesso a ferramentas parecidas.",
+      "nota_checagem": "Os números são da própria Anthropic. A empresa admite que a taxa de correção pode estar inflada porque só entram projetos que pediram o serviço, que os resultados variam cerca de 11% entre varreduras do mesmo código e que muitos consertos ainda exigem revisão humana.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Anthropic",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+        },
+        {
+          "nome": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/anthropics-oss-scanner-has-sent-85077-bug-reports-25-are-patched/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "titulo": "Cloudflare diz que os chamados à sua equipe de resposta a incidentes subiram 3.000% em dezembro, com ataques feitos por agentes de IA",
+      "o_que": "Em 22/12, a Cloudflare relatou que os pedidos de ajuda à REACT, sua equipe de resposta a incidentes, cresceram 3.000% desde 01/12 e atribuiu a alta a ferramentas de ataque operadas por agentes de IA. Os casos descritos miram ambientes de teste e homologação, APIs esquecidas e prévias públicas de sistemas, que costumam ter menos proteção; num deles, uma credencial só de leitura bastou para tirar mais de 28 GB de dados em cerca de dez horas.",
+      "por_que": "O alvo deixa de ser só o sistema principal: o atacante automatizado varre tudo o que está exposto, inclusive o que a empresa esqueceu. Para instituições financeiras, as recomendações da própria Cloudflare são inventariar tudo o que está na internet, proteger ambientes de teste como os de produção e limitar o uso por chave de acesso, não só por endereço IP.",
+      "nota_checagem": "Manchetes falam em ataques 3.000% maiores, mas o número mede chamados a um serviço lançado em outubro de 2025, e a Cloudflare não informa a base nem quantos clientes o usam. Os casos são anônimos e não citam bancos. Não conseguimos abrir o texto original; os dados vêm de reportagens que o citam.",
+      "relevancia": "media",
+      "checagem": "exagerado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Unite.AI",
+          "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
+        },
+        {
+          "nome": "AI Weekly, sobre o TechCrunch",
+          "url": "https://aiweekly.co/alerts/cloudflare-react-calls-jump-3000-as-ai-hacking-tools-spread"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -632,8 +743,9 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "Sanção ou veto de Trump ao pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH): em 22/12 ele disse que ainda está avaliando; a China promete contramedidas",
+    "Sanção ou veto de Trump ao pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH) até 01/01: em 23/12 ele disse que a lei pode causar uma guerra comercial; um veto só pode ser derrubado pelo Congresso atual até 03/01, e a China promete contramedidas",
     "Congresso brasileiro em recesso desde 23/12",
+    "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe",
     "24/12: bolsas americanas fecham mais cedo, às 13h de Nova York",
     "Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
     "Nvidia: a S&P pode cortar de novo a nota se as investigações apontarem violação de regras de exportação ou se a dívida passar de 1,5 vez o EBITDA",
@@ -702,6 +814,18 @@
     {
       "termo": "Term sheet",
       "definicao": "Documento que resume os termos principais de uma operação antes do contrato definitivo"
+    },
+    {
+      "termo": "Veto presidencial",
+      "definicao": "Recusa do presidente em sancionar um projeto aprovado pelo Congresso; nos EUA, o veto pode ser derrubado por dois terços dos votos em cada Casa"
+    },
+    {
+      "termo": "Código aberto (open source)",
+      "definicao": "Software cujo código-fonte é público e pode ser usado e alterado por qualquer um; serve de base para boa parte dos sistemas de empresas e bancos"
+    },
+    {
+      "termo": "Ambiente de homologação (staging)",
+      "definicao": "Cópia de um sistema usada para testar mudanças antes de colocá-las em produção; costuma ter menos proteção do que o sistema real"
     }
   ]
 }
