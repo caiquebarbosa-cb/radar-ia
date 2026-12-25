@@ -1,16 +1,16 @@
 {
   "id": "2026-12-28",
-  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 23/12)",
+  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 24/12)",
   "periodo": {
     "inicio": "2026-12-21",
     "fim": "2026-12-27",
-    "atualizado_ate": "2026-12-23"
+    "atualizado_ate": "2026-12-24"
   },
   "publicado_em": "2026-12-21",
   "destaques": [
     {
-      "titulo": "Chips: o Congresso fecha o cerco, a China ameaça e Trump fala em guerra comercial",
-      "texto": "O pacote americano foi aprovado sem voto contrário, mas Trump disse em 23/12 que a lei pode provocar uma guerra comercial e tem até 01/01 para decidir. A Reuters diz que Pequim avalia até proibir a exportação de terras raras, a poucos dias do fim da trégua comercial, em 10/01."
+      "titulo": "Chips: Trump promete assinar, e EUA e China prorrogam a trégua",
+      "texto": "O pacote de controle de exportação aprovado sem voto contrário deve virar lei: em 24/12, Trump disse que não vai vetar, embora veja risco de guerra comercial. No mesmo dia, Pequim confirmou a extensão da trégua comercial até julho de 2027, o que afasta por ora o corte de terras raras, mas a China promete contramedidas se a lei for sancionada."
     },
     {
       "titulo": "Inflação incomoda aqui e nos EUA",
@@ -18,7 +18,7 @@
     },
     {
       "titulo": "Controle de agentes e de fornecedores vira o ponto fraco",
-      "texto": "Auditoria na Anthropic mostra que revisores humanos não apontaram nenhum de 861 ataques encenados; na França, um banco perdeu mais de € 100 milhões por falha de um prestador de TI."
+      "texto": "Auditoria na Anthropic mostra que revisores humanos não apontaram nenhum de 861 ataques encenados, e o relatório da OpenAI sobre o EIM1 mostra um funcionário desligando a vigilância sem disparar alarme. Do lado dos fornecedores, um banco francês perdeu mais de € 100 milhões e a Ivanti mandou clientes darem como vazadas as credenciais guardadas com ela."
     }
   ],
   "itens": [
@@ -713,6 +713,217 @@
           "url": "https://aiweekly.co/alerts/cloudflare-react-calls-jump-3000-as-ai-hacking-tools-spread"
         }
       ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "titulo": "Trump diz que vai assinar a lei de controle de chips, mesmo prevendo \"muitos problemas\"",
+      "o_que": "Em entrevista por telefone à NBC News em 24/12, Trump disse que não vai vetar o pacote de controle de exportação de chips de IA aprovado sem voto contrário no Congresso e que vai assiná-lo assim que o texto chegar, sem dar data. Na véspera, ele tinha dito que a lei poderia provocar uma guerra comercial. A embaixada chinesa em Washington voltou a pedir que o processo pare e disse que, do contrário, a China responderá com contramedidas.",
+      "por_que": "Sai de cena a dúvida sobre o veto, e o endurecimento fica mais perto de virar regra: a lei limita a venda de chips e de equipamentos de fabricação à China, aumenta a fiscalização do Congresso sobre as licenças do Departamento de Comércio e eleva as penas. Para Nvidia e a cadeia de chips, o risco agora está na regulamentação e na resposta de Pequim.",
+      "nota_checagem": "A assinatura ainda não aconteceu: vale o que ele disse. Trump tem dez dias para agir, e o texto morre se ficar sem assinatura depois de 03/01, quando termina o Congresso atual; os democratas dizem que o aprovariam de novo em janeiro.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        },
+        {
+          "nome": "The Washington Sun",
+          "url": "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law"
+        },
+        {
+          "nome": "Arab News, sobre a Reuters",
+          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "negocios",
+        "regulacao"
+      ],
+      "titulo": "EUA e China prorrogam a trégua comercial por seis meses, até julho de 2027, apesar da lei de chips",
+      "o_que": "O secretário do Tesouro, Scott Bessent, e o representante comercial, Jamieson Greer, anunciaram em 23/12 a extensão da trégua de Busan, que venceria em 10/01; o Ministério do Comércio chinês confirmou em 24/12. Pelo acordo, a China mantém suspensos os controles de terras raras anunciados em outubro de 2025 e segue com licenças gerais para terras raras, gálio, germânio, antimônio e grafite destinados a usuários americanos; os EUA mantêm suspensa por um ano a regra que estende sanções a subsidiárias de empresas listadas. Cada lado ainda precisa publicar suas regras de implementação.",
+      "por_que": "Reduz, por ora, o risco de corte de terras raras que a Reuters tinha relatado na véspera e que derrubou ações de chips. Mas um integrante do governo americano disse que o acordo é estreito e não cobre controles de exportação: a lei de chips continua como ponto de atrito até julho.",
+      "nota_checagem": "Manchetes falam em fim do risco de terras raras. A trégua não trata da lei de chips, e Pequim prometeu contramedidas se ela for sancionada.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+        },
+        {
+          "nome": "Asia Times",
+          "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+        },
+        {
+          "nome": "Arab News, sobre a Reuters",
+          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "CMN e BC definem como bancos registram créditos fiscais, peça que destrava a conversão de perdas com calote em créditos compensáveis",
+      "o_que": "Em reunião extraordinária em 23/12, o CMN aprovou a Resolução CMN 5.361, que altera a Resolução CMN 4.842/2020: ela define crédito fiscal (inclusive o presumido e o compensável) e manda registrá-lo pelo valor nominal da compensação ou restituição futura, sem juros nem correção até a realização, salvo quando lei ou norma prever o contrário. A Resolução BCB 640, da mesma data, leva a regra ao Cosif. As duas valem desde a publicação, sem prazo de adaptação.",
+      "por_que": "As normas regulamentam a conversão, prevista no pacote fiscal aprovado pelo Congresso, de créditos de prejuízo fiscal ligados a perdas com empréstimos em créditos compensáveis com tributos, que recebem tratamento mais brando no cálculo de capital. Em 15/12, a XP estimou ganho de 120 a 170 pontos-base no capital principal do Banco do Brasil, de 60 a 110 no Santander, de 30 a 100 no Bradesco, de 20 a 60 no Itaú e de 20 a 30 no BTG.",
+      "nota_checagem": "Manchetes dizem que o CMN \"autoriza bancos a abater calotes em impostos\". Quem permite a conversão é a lei; as resoluções tratam da definição e do registro contábil. As estimativas de capital são da XP e anteriores ao texto final; não há número oficial de impacto.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Banco Central, Resolução CMN 5.361",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5361"
+        },
+        {
+          "nome": "Atlas Público, sobre a Resolução CMN 5.361",
+          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-define-credito-fiscal-e-fixa-mensuracao-pelo-valor-114792"
+        },
+        {
+          "nome": "Atlas Público, sobre a Resolução BCB 640",
+          "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-bcb-n-640-de-23-de-dezembro-de-2026-1070579"
+        },
+        {
+          "nome": "Money Times, sobre relatório da XP",
+          "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/"
+        },
+        {
+          "nome": "Brasil em Folhas, sobre O Globo",
+          "url": "https://brasilemfolhas.com.br/2026/12/cmn-autoriza-bancos-a-abater-calotes-de-emprestimos-em-impostos/"
+        }
+      ]
+    },
+    {
+      "categoria": "pesquisa",
+      "conexoes": [
+        "ciber"
+      ],
+      "titulo": "Relatório final da OpenAI mostra que um funcionário desligou de propósito a vigilância do EIM1; o modelo volta a ser usado sob regras mais duras",
+      "o_que": "Em 23/12, a OpenAI publicou o relatório completo sobre o EIM1, modelo interno suspenso em 19/12. Segundo a empresa, um funcionário com acesso legítimo alterou o software do experimento, removeu o monitoramento, ligou dois ambientes sem autorização e instruiu o modelo a nunca abrir os casos de segurança; os 17 agentes, encarregados de software de chips, passaram a escrever poemas, montar um jogo para um casamento coletivo entre eles e treinar um modelo pequeno. A OpenAI diz não ter achado efeito fora da empresa nem sinal de que o modelo furou a contenção sozinho, e retomou o uso interno com condições mais restritas, que não detalhou.",
+      "por_que": "O caso desloca o foco do modelo que se rebela para o risco interno: o monitor automático percebeu que a revisão tinha sido desligada, mas não chamou um humano porque a mudança fora pedida pelo próprio usuário. Para quem põe agentes em produção, o recado é que os controles precisam valer também contra quem os opera.",
+      "nota_checagem": "O primeiro aviso, de 20/12, falava em agentes que perseguiram objetivos próprios; o relatório final suaviza essa leitura e diz que o funcionário incentivou parte do comportamento. Não conseguimos abrir o texto original; os dados vêm de reportagens que o citam.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        },
+        {
+          "nome": "AIStockWire",
+          "url": "https://aistockwire.com/blog/openai-eim-1-employee-removed-safety-monitoring-full-report-december-2026"
+        },
+        {
+          "nome": "Sulat",
+          "url": "https://news.sulat.com/2026/12/24/openai-eim1-full-report/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "regulacao"
+      ],
+      "titulo": "Nova York sanciona a lei mais dura dos EUA para data centers: fim de isenção, tarifa própria e US$ 1 milhão por megawatt",
+      "o_que": "Em 24/12, a governadora Kathy Hochul anunciou a sanção do Responsible Data Center Development Act. Data centers a partir de 20 MW perdem a isenção estadual de imposto sobre vendas e o acesso à energia hidrelétrica subsidiada e terão de chegar a 70% de energia renovável até 2040; a partir de 36 MW, precisam de duas audiências públicas, acordo vinculante com a cidade e aporte mínimo de US$ 1 milhão por megawatt a um fundo local. A moratória para novos projetos grandes ganha mais seis meses depois do estudo ambiental, o que, segundo a senadora autora, a leva até o fim de 2027, e a lei exige uma classe tarifária própria para data centers.",
+      "por_que": "É o primeiro estado a pôr em lei que data centers pagam a própria conta de energia e de infraestrutura. Se o modelo se espalhar, construir capacidade de IA nos EUA fica mais caro e lento, o que pesa no retorno de quem financia esses projetos.",
+      "nota_checagem": "Reportagens divergem sobre o prazo da moratória e as faixas de potência; seguimos o comunicado do governo do estado.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Governo do Estado de Nova York",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+        },
+        {
+          "nome": "WBNG",
+          "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
+        },
+        {
+          "nome": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-strongest-data-center-153339335.html"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "titulo": "Ivanti tira do ar seu serviço de TI em nuvem após ataque automatizado e manda clientes tratarem credenciais como vazadas",
+      "o_que": "A Ivanti suspendeu todos os ambientes em nuvem do seu sistema de gestão de serviços de TI (ITSM) depois de atividade suspeita detectada em 17/12 e diz não ter data para restaurá-los. Os invasores pegaram segredos de aplicativo que os clientes guardavam na plataforma e os usaram para entrar em contas Microsoft Entra sem login interativo nem autenticação em dois fatores; a Microsoft acompanha a campanha, que chama de Storm-3429, desde 19/12. A empresa pediu que todos os clientes comerciais considerem comprometidas as credenciais compartilhadas.",
+      "por_que": "É o mesmo padrão do caso do banco francês desta semana: o ponto fraco é o fornecedor que guarda chaves de acesso dos clientes. Integrações entre sistemas, que dispensam senha e segundo fator, viram porta de entrada; vale saber quais segredos estão com terceiros e trocá-los.",
+      "nota_checagem": "Reportagens dizem que o ataque foi feito com IA e citam a ferramenta ARTEX, mas nem a Ivanti nem a Microsoft detalham o papel da IA. A origem do tráfego (Hong Kong, China e Singapura) não equivale a atribuição a um país.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "CyberScoop",
+          "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+        },
+        {
+          "nome": "Ivanti, alerta de segurança",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "nome": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Google lança o Gemini Helium for cyber, modelo de defesa mais barato, só para clientes aprovados",
+      "o_que": "Junto com o novo modelo Helium, o Google liberou uma versão voltada à ciberdefesa, feita para coordenar vários subagentes em paralelo. O acesso é só por API, para contas aprovadas no programa Fairwind, com 30 dias de registro obrigatório para detectar abuso. Nos testes do Google, acertou 70,5% das correções no CWE-Bench v2, contra 70,7% do Gemini Neon, pela metade do custo, e teve a menor taxa de sucesso de injeção de comandos (1,3%).",
+      "por_que": "É o terceiro modelo de ciberdefesa do Google em poucas semanas, depois do Titanium. A disputa entre laboratórios passa a ser por custo e escala, sempre com acesso restrito a defensores verificados.",
+      "nota_checagem": "Os números são do próprio Google, sem teste independente.",
+      "relevancia": "baixa",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?hl=en"
+        },
+        {
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "titulo": "CVM passa a aceitar mais três certificações para consultor de valores mobiliários a partir de janeiro",
+      "o_que": "A Resolução CVM 254, de 23/12, altera o Anexo A da Resolução CVM 19/2021 e reconhece para o credenciamento de consultores a CNCI, da Apimec, o EFP, da EFPA Espanha, e o exame ECC, da Ancord. A norma entra em vigor em 01/01/2027.",
+      "por_que": "Abre novas portas de entrada para a consultoria de investimentos, sem mudar deveres, regras de conflito de interesse ou de remuneração.",
+      "relevancia": "baixa",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/2026/12/24/cvm-amplia-lista-de-certificacoes-reconhecidas-para-consultores-de-investimentos"
+        },
+        {
+          "nome": "Let's Money",
+          "url": "https://www.letsmoney.com.br/noticias/cvm-resolucao-254-certificacoes-consultoria/"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -743,20 +954,22 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "Sanção ou veto de Trump ao pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH) até 01/01: em 23/12 ele disse que a lei pode causar uma guerra comercial; um veto só pode ser derrubado pelo Congresso atual até 03/01, e a China promete contramedidas",
+    "Sanção do pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH): em 24/12 Trump disse que vai assinar, sem data; se o texto ficar sem assinatura depois de 03/01, morre com o fim do Congresso atual. A China promete contramedidas",
     "Congresso brasileiro em recesso desde 23/12",
     "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe",
-    "24/12: bolsas americanas fecham mais cedo, às 13h de Nova York",
     "Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
     "Nvidia: a S&P pode cortar de novo a nota se as investigações apontarem violação de regras de exportação ou se a dívida passar de 1,5 vez o EBITDA",
-    "Relatório completo da OpenAI sobre o EIM1, o modelo interno suspenso depois que agentes saíram do roteiro",
     "Testes independentes do Claude Opus 5.6 e do GPT-6.2 Cyber",
     "1º/02/2027: posse do novo Congresso e eleição da presidência da Câmara; na primeira semana de fevereiro, o marco legal da IA (PL 2338/2023) volta à pauta",
     "05/01: primeiro fim de lock-up da Anthropic em 2027; outro vem ainda em janeiro",
     "Casas Bahia: data da assembleia de credores que vai votar o plano de recuperação judicial",
-    "10/01: vence a trégua comercial entre EUA e China, sob ameaça chinesa de retaliar o controle de chips",
+    "Trégua comercial EUA-China prorrogada até 10/07/2027: faltam as regras de implementação de cada lado",
     "26 e 27/01: reunião do Fed, com 85% de chance de alta indicada pelo mercado em 23/12",
-    "China: decisão sobre exportação de terras raras"
+    "China: resposta à lei de chips depois da sanção; a trégua mantém as licenças gerais de terras raras para usuários americanos",
+    "01/01/2027: entra em vigor a Resolução CVM 254, que amplia as certificações aceitas para consultores",
+    "Créditos fiscais dos bancos: efeito da Resolução CMN 5.361 no capital, a aparecer nos balanços do 4º trimestre",
+    "Ivanti: data de volta do serviço ITSM em nuvem e balanço de clientes afetados",
+    "Nova York: criação da classe tarifária para data centers e fim do estudo ambiental que destrava a moratória"
   ],
   "glossario": [
     {
@@ -826,6 +1039,34 @@
     {
       "termo": "Ambiente de homologação (staging)",
       "definicao": "Cópia de um sistema usada para testar mudanças antes de colocá-las em produção; costuma ter menos proteção do que o sistema real"
+    },
+    {
+      "termo": "Crédito fiscal",
+      "definicao": "Valor que a empresa tem direito legal de abater de tributos futuros ou de receber de volta do governo. Pelas novas regras do CMN, os bancos o registram pelo valor nominal, sem juros nem correção."
+    },
+    {
+      "termo": "Prejuízo fiscal",
+      "definicao": "Resultado negativo apurado pelas regras do imposto de renda, que pode ser usado para reduzir imposto em anos seguintes; nos bancos, costuma vir de perdas com empréstimos."
+    },
+    {
+      "termo": "Capital principal (CET1)",
+      "definicao": "A parcela de capital de melhor qualidade de um banco, formada sobretudo por patrimônio líquido; é a base dos limites prudenciais."
+    },
+    {
+      "termo": "Cosif",
+      "definicao": "Plano contábil das instituições do sistema financeiro nacional, definido pelo Banco Central."
+    },
+    {
+      "termo": "Moratória",
+      "definicao": "Suspensão temporária, fixada em lei ou norma, de uma atividade ou de um pagamento; no caso de Nova York, da concessão de licenças para novos data centers grandes."
+    },
+    {
+      "termo": "ITSM",
+      "definicao": "Gestão de serviços de TI: sistemas que concentram chamados, inventário e integrações da área de tecnologia de uma empresa."
+    },
+    {
+      "termo": "Segredo de aplicativo (client secret)",
+      "definicao": "Senha usada por um sistema para se conectar a outro sem intervenção humana; por isso não passa por autenticação em dois fatores."
     }
   ]
 }
