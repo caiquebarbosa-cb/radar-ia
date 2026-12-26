@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-25",
   "hipoteses": [
     {
       "id": "spacex-nvidia-250bi",
@@ -383,7 +383,7 @@
         "modelos"
       ],
       "status": "em_aberto",
-      "situacao": "Só os enunciados foram publicados, sem as provas.",
+      "situacao": "O Lean aceitou as provas dos 41 enunciados na checagem de Sutherland (MIT), mas matemáticos criticam o código como ilegível, falta saber se os enunciados correspondem às conjecturas e não há revisão das provas por matemáticos.",
       "aberta_em": "2026-12-08",
       "historico": [
         {
@@ -415,6 +415,48 @@
             }
           ],
           "edicao": "2026-12-14"
+        },
+        {
+          "data": "2026-12-14",
+          "checagem": "nao_confirmado",
+          "titulo": "Sutherland (MIT) diz que o Lean aceita as provas dos 41 enunciados",
+          "texto": "Em 12/12, Alpöge mandou as provas completas, cerca de 14,6 milhões de linhas, a Andrew Sutherland, do MIT. Em 14/12, Sutherland informou que o Lean aceita as provas de todos os 41 enunciados divulgados em 07/12, entre eles abc; em 16/12, relatou mais 62 teoremas, 60 aprovados. A checagem confere a correção formal, não se os enunciados capturam as conjecturas.",
+          "fontes": [
+            {
+              "nome": "Andrew Sutherland (MIT), página de verificação",
+              "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+            },
+            {
+              "nome": "Magica",
+              "url": "https://magica.com/news/sutherland-independent-lean-checks-alpoge-anonymous-claude-statements"
+            },
+            {
+              "nome": "OfficeChai",
+              "url": "https://officechai.com/ai/hundreds-of-mathematicians-back-letter-condemning-anthropics-levent-alpoge-and-calling-for-his-boycott/"
+            }
+          ],
+          "edicao": "2026-12-28"
+        },
+        {
+          "data": "2026-12-18",
+          "checagem": "nao_confirmado",
+          "titulo": "Carta de matemáticos chama o código de ofuscado, e Alpöge pede desculpas",
+          "texto": "Carta aberta publicada em 16/12, com centenas de assinaturas, diz que o código em Lean foi ofuscado de propósito e pede boicote a Alpöge. Em 18/12, ele se desculpou no X pela comunicação confusa e pelas provas difíceis de ler. Sutherland pôs uma edição legível no GitHub; ainda não há revisão das provas por matemáticos.",
+          "fontes": [
+            {
+              "nome": "OfficeChai",
+              "url": "https://officechai.com/ai/hundreds-of-mathematicians-back-letter-condemning-anthropics-levent-alpoge-and-calling-for-his-boycott/"
+            },
+            {
+              "nome": "Magica",
+              "url": "https://magica.com/news/levent-alpoge-apology-claude-mathematical-proofs"
+            },
+            {
+              "nome": "Hürriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/turkish-mathematician-faces-boycott-call-over-ai-proofs-230774"
+            }
+          ],
+          "edicao": "2026-12-28"
         }
       ]
     },
