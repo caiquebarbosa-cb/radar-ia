@@ -1,6 +1,66 @@
 {
-  "atualizado_em": "2026-12-25",
+  "atualizado_em": "2026-12-27",
   "hipoteses": [
+    {
+      "id": "pagamentos-china-ia",
+      "pergunta": "Hackers com IA invadiram contas ligadas a mais de 50 empresas de pagamento na China?",
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "status": "em_aberto",
+      "situacao": "A Caixin relata o caso com fontes do setor; não há confirmação oficial nem prova técnica do uso de IA, e só uma empresa tem perda relatada.",
+      "aberta_em": "2026-12-27",
+      "historico": [
+        {
+          "data": "2026-12-26",
+          "checagem": "nao_confirmado",
+          "titulo": "Caixin relata ordens de pagamento forjadas",
+          "texto": "Invasores teriam alterado sistemas de gestão e enviado transferências não autorizadas aos bancos na noite de 24/12. Bloomberg e Reuters repercutiram a reportagem.",
+          "fontes": [
+            {
+              "nome": "Bloomberg, sobre a Caixin",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+            },
+            {
+              "nome": "Business Recorder, com Reuters",
+              "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+            }
+          ],
+          "edicao": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "sb-energy-ipo",
+      "pergunta": "A SoftBank suspendeu o IPO que ajudaria a pagar o data center de US$ 500 bilhões da OpenAI?",
+      "categoria": "negocios",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "A Bloomberg relata a pausa com fontes anônimas; a SoftBank não comentou, e a SB Energy diz que a obra segue em fases.",
+      "aberta_em": "2026-12-27",
+      "historico": [
+        {
+          "data": "2026-12-25",
+          "checagem": "nao_confirmado",
+          "titulo": "Bloomberg relata pausa no IPO da SB Energy",
+          "texto": "A captação seria de US$ 5 bilhões a US$ 7 bilhões. A SoftBank estuda a Malásia como alternativa se Ohio atrasar.",
+          "fontes": [
+            {
+              "nome": "The Next Web, sobre a Bloomberg",
+              "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+            },
+            {
+              "nome": "Dealroom",
+              "url": "https://dealroom.co/news/184874-softbank-s-sb-energy-ipo-pause-tests-500b-ohio-data-center-plan/"
+            }
+          ],
+          "edicao": "2026-12-28"
+        }
+      ]
+    },
     {
       "id": "spacex-nvidia-250bi",
       "pergunta": "A SpaceX vai comprar US$ 250 bilhões em chips da Nvidia em 2027?",
@@ -33,7 +93,7 @@
         "modelos"
       ],
       "status": "em_aberto",
-      "situacao": "O Lean passou na checagem independente de Sutherland (MIT); falta revisão do artigo de 896 páginas por matemáticos, e o Clay ainda lista o problema como aberto.",
+      "situacao": "Em 27/12, a OpenAI passou a alegar a versão completa, em 2.478 páginas novas; ninguém de fora verificou essa parte. O Lean da primeira parte passou na checagem de Sutherland (MIT), falta a revisão por matemáticos, e o Clay ainda lista o problema como aberto.",
       "aberta_em": "2026-12-20",
       "historico": [
         {
@@ -56,6 +116,23 @@
             }
           ],
           "edicao": "2026-12-21"
+        },
+        {
+          "data": "2026-12-27",
+          "checagem": "nao_confirmado",
+          "titulo": "OpenAI alega a versão forte da conjectura",
+          "texto": "Oito manuscritos e código em Lean afirmam provar também o valor exato do termo dominante, para uma classe maior de objetos. A checagem independente de Sutherland cobre só os resultados de 19/12, e há trechos que dependem de resultados fora do Lean.",
+          "fontes": [
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+            },
+            {
+              "nome": "ShiftDelete.Net",
+              "url": "https://shiftdelete.net/en/openai-strong-birch-swinnerton-dyer-conjecture-abelian-varieties"
+            }
+          ],
+          "edicao": "2026-12-28"
         }
       ]
     },
@@ -233,7 +310,7 @@
         "cripto"
       ],
       "status": "em_aberto",
-      "situacao": "As empresas confirmaram as fraquezas e o governo americano coordena a resposta; os novos ataques clássicos publicados com ajuda de IA em 15 e 16/12 são teóricos e não ameaçam as chaves atuais, e o alcance prático do ataque original segue sem confirmação independente.",
+      "situacao": "As empresas confirmaram as fraquezas e o governo americano coordena a resposta; Anthropic, OpenAI e, desde 27/12, Google bloqueiam o uso de seus modelos para quebrar criptografia. Nenhuma quebra de chave em uso foi mostrada, e o alcance prático do ataque original segue sem confirmação independente.",
       "aberta_em": "2026-11-30",
       "historico": [
         {
@@ -372,6 +449,23 @@
             }
           ],
           "edicao": "2026-12-21"
+        },
+        {
+          "data": "2026-12-27",
+          "checagem": "confirmado",
+          "titulo": "Google também bloqueia o Gemini para quebrar criptografia",
+          "texto": "As travas valem para o Gemini 4 Carbon e o Neon. A empresa diz que alguns esquemas em uso são menos seguros do que se pensava diante da IA ou de um computador quântico, mas não divulgou ataque novo.",
+          "fontes": [
+            {
+              "nome": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "nome": "Neowin",
+              "url": "https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/"
+            }
+          ],
+          "edicao": "2026-12-28"
         }
       ]
     },

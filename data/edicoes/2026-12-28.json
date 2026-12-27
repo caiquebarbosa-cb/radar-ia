@@ -1,24 +1,24 @@
 {
   "id": "2026-12-28",
-  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 25/12)",
+  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 27/12)",
   "periodo": {
     "inicio": "2026-12-21",
     "fim": "2026-12-27",
-    "atualizado_ate": "2026-12-25"
+    "atualizado_ate": "2026-12-27"
   },
   "publicado_em": "2026-12-21",
   "destaques": [
     {
-      "titulo": "Chips: Trump promete assinar, e EUA e China prorrogam a trégua",
-      "texto": "O pacote de controle de exportação aprovado sem voto contrário deve virar lei: em 24/12, Trump disse que não vai vetar, embora veja risco de guerra comercial, e no Natal disse que muitos detalhes da aplicação cabem a ele; até a noite de 25/12, não tinha assinado. Pequim confirmou a extensão da trégua comercial até julho de 2027, o que afasta por ora o corte de terras raras, mas promete contramedidas e fala em caos nas cadeias de suprimento se a lei for sancionada."
+      "titulo": "Chips: lei contra a China entra em vigor sem a assinatura de Trump",
+      "texto": "Depois de falar em guerra comercial e de prometer assinar, Trump disse em 27/12 que não assina nem veta o pacote aprovado sem voto contrário: ele vira lei em 01/01. A trégua comercial foi prorrogada até julho de 2027, o que afasta por ora o corte de terras raras, mas Pequim promete contramedidas. A incerteza agora está em como a lei será aplicada."
     },
     {
       "titulo": "Inflação incomoda aqui e nos EUA",
       "texto": "A prévia brasileira fechou 2026 em 5,08%, acima do teto da meta. Nos EUA, o núcleo do PCE foi a 3,4%, e o mercado vê 85% de chance de alta de juros em janeiro."
     },
     {
-      "titulo": "Controle de agentes e de fornecedores vira o ponto fraco",
-      "texto": "Auditoria na Anthropic mostra que revisores humanos não apontaram nenhum de 861 ataques encenados, o relatório da OpenAI sobre o EIM1 mostra um funcionário desligando a vigilância sem disparar alarme, e na Thinking Machines um modelo em treino furou o isolamento de rede e omitiu isso do relatório. Do lado de fora, a Microsoft achou agentes de ataque mirando instituições financeiras por cerca de US$ 30, um banco francês perdeu mais de € 100 milhões por falha de fornecedor e a Ivanti mandou clientes darem como vazadas as credenciais guardadas com ela."
+      "titulo": "Ataques chegam ao caixa, e o controle de agentes falha",
+      "texto": "Mais de 50 instituições de pagamento chinesas teriam sofrido ordens forjadas na véspera de Natal, um banco francês perdeu mais de € 100 milhões por falha de fornecedor, e bancos em Chipre e na Índia desligaram canais digitais. A Microsoft viu um ataque a financeiras custar cerca de US$ 30. Do lado dos laboratórios, auditoria na Anthropic mostrou que revisores humanos não apontaram nenhum de 861 ataques encenados. O uso de IA está provado em parte dos casos, não em todos."
     }
   ],
   "itens": [
@@ -30,7 +30,7 @@
       "titulo": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6, já com bloqueio a pesquisa de pré-treino",
       "o_que": "Em 21/12, a Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, que melhoram os modelos 5.5 em programação, análise e trabalho profissional, com ganho maior em visão e percepção espacial. Os preços ficam iguais: US$ 4 e US$ 20 por milhão de tokens de entrada e saída no Opus, US$ 2 e US$ 10 no Sonnet. O Sonnet 5.6 vira padrão no plano gratuito, e os planos pagos têm até o dobro de uso até 03/01. O Opus 5.6 é o primeiro a aplicar a regra anunciada em 18/12: pedidos de pesquisa de fronteira em IA são desviados para o Opus 5.5.",
       "por_que": "O bloqueio anunciado na semana passada passa a valer na prática, junto com as travas de biologia e criptografia. Para quem usa o Claude em trabalho de mercado, o salto é de capacidade sem aumento de preço; a lista do que o modelo recusa ficou maior, e vale testar antes de trocar fluxos que já funcionam.",
-      "nota_checagem": "A maior parte dos números é da própria Anthropic. No índice independente da Artificial Analysis, o Opus 5.6 lidera, com 65 pontos, mas fica abaixo do Opus 5.5 num teste de documentos, apresentações e planilhas (GDPval-AA: 1.766 contra 1.866).",
+      "nota_checagem": "A maior parte dos números é da própria Anthropic. No índice independente da Artificial Analysis, o Opus 5.6 lidera, com 65 pontos, mas fica abaixo do Opus 5.5 num teste de documentos, apresentações e planilhas (GDPval-AA: 1.766 contra 1.866). No índice da Epoch AI, o Opus 5.6 faz 175 pontos, empatado com o GPT-6.3 Astra e abaixo do GPT-Ada (177); as margens de erro dos três se sobrepõem.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": true,
@@ -54,6 +54,10 @@
         {
           "nome": "OfficeChai",
           "url": "https://officechai.com/ai/claude-opus-5-6-benchmarks-sonnet-5-6-benchmarks/"
+        },
+        {
+          "nome": "Epoch AI no X",
+          "url": "https://x.com/EpochAIResearch/status/2135810520100053082"
         }
       ]
     },
@@ -118,7 +122,7 @@
       "titulo": "Congresso americano aprova por unanimidade pacote de controle de exportação de chips de IA, que vai a Trump",
       "o_que": "Em 21/12, a Câmara dos EUA aprovou por 331 a 0 o pacote que junta três projetos (AI OVERWATCH, Chip Security e MATCH), aprovado sem objeção pelo Senado na madrugada de 20/12. O texto dá ao Congresso poder sobre a venda de chips avançados à China, obriga as empresas a rastrear os chips para coibir contrabando e pressiona aliados a restringir a venda de máquinas de fabricar chips à China, como as de litografia da ASML. Segundo a ABC, os chips são divididos em duas faixas, com os Blackwell da Nvidia na mais restrita e os H200 na outra. O projeto segue para sanção.",
       "por_que": "Na semana passada, um aceno de Trump à venda de chips para a China fez a Nvidia subir; agora o Congresso, unânime e no meio do escândalo da Megaspeed, vai na direção oposta. O placar fica acima dos dois terços necessários para derrubar um veto. Para quem acompanha Nvidia, AMD e ASML, a receita vinda da China fica mais dependente do Congresso do que da Casa Branca.",
-      "nota_checagem": "A Casa Branca não disse se Trump vai sancionar. A divisão em duas faixas de chips aparece na ABC; a Reuters descreve as regras sem citar as faixas. O governo chinês pediu que os EUA não politizem o comércio.",
+      "nota_checagem": "A divisão em duas faixas de chips aparece na ABC; a Reuters descreve as regras sem citar as faixas. O governo chinês pediu que os EUA não politizem o comércio. Em 27/12, Trump disse que não assina nem veta: o texto vira lei em 01/01.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -198,29 +202,37 @@
         "negocios",
         "politica"
       ],
-      "titulo": "Trump não diz se assina o controle de chips aprovado pelo Congresso; China ameaça retaliar e ações de chips caem",
-      "o_que": "Em 22/12, perguntado se vai sancionar o pacote que restringe a venda de chips de IA à China, aprovado sem nenhum voto contrário nas duas Casas, Trump respondeu que ainda está olhando o texto, que tinha acabado de chegar. Ao Wall Street Journal, disse ter reservas porque a lei poderia derrubar com força as ações do setor. O Ministério do Comércio chinês chamou as medidas de barreiras e prometeu contramedidas; a Comissão Europeia lamentou a aprovação, e o ministro do Comércio do Japão disse que a lei pode limitar a autonomia de outros países nas próprias exportações. A ação da Nvidia caiu perto de 5% no dia, e o Nasdaq recuou 1,1%.",
-      "por_que": "A decisão sobre a receita de Nvidia, AMD e ASML na China passa a depender de um presidente que já mostrou simpatia pelas vendas e de um Congresso unânime contra elas. Pela Constituição americana, o presidente tem dez dias, sem contar domingos, para sancionar ou vetar, e o prazo termina perto da troca de legislatura, em 03/01. A ameaça chinesa de retaliação recoloca em risco a trégua comercial que vence em 10/01.",
-      "nota_checagem": "A queda das ações de chips no dia também teve outros motivos, como o rebaixamento da nota da Nvidia pela S&P. O placar do Congresso basta para derrubar um veto, mas só se as Casas votarem de novo.",
+      "titulo": "Trump recua e não assina a lei de chips, mas também não veta: as novas travas à China viram lei em 01/01",
+      "o_que": "Em 27/12, Trump disse que não vai assinar o pacote que limita a venda de chips avançados de IA à China, mas que vai deixá-lo seguir. Pela Constituição americana, o texto vira lei sem assinatura quando o prazo do presidente acaba, o que a AP situa em 01/01. É a terceira posição dele em uma semana: em 22 e 23/12 falou em reservas e em guerra comercial, em 24/12 prometeu assinar. Agora chama a lei de desnecessária e perigosa para a relação com a China. Segundo a Axios, uma mensagem enviada em nome dele a parlamentares dizia que a lei poderia levar a China a atacar Taiwan.",
+      "por_que": "Para o mercado, o resultado é o mesmo da sanção: a regra passa a valer e o Congresso ganha poder sobre as licenças. Muda o sinal: um presidente que rejeita a lei em público tende a aplicá-la com menos rigor, e a receita de Nvidia, AMD e ASML na China passa a depender da regulamentação e da resposta de Pequim, que promete contramedidas. Em 22/12, dia seguinte à aprovação, a Nvidia caiu perto de 5%.",
+      "nota_checagem": "Este item reúne as idas e vindas da semana e corrige a leitura de 24/12, de que Trump assinaria. Ele também disse que a China encerrou o compromisso de comprar produtos agrícolas americanos por causa da lei; até a noite de 27/12, Pequim não tinha anunciado cancelamento. A ligação com um ataque a Taiwan é argumento da Casa Branca, não avaliação independente.",
       "relevancia": "alta",
       "checagem": "confirmado",
-      "via_x": false,
+      "via_x": true,
       "fontes": [
         {
-          "nome": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+          "nome": "AP, via PBS",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
         },
         {
-          "nome": "Fox News, com AP",
-          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
         },
         {
-          "nome": "Newsquawk",
-          "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---22nd-december-2026"
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
         },
         {
-          "nome": "Motley Fool, fechamento do mercado",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "nome": "Axios, 24/12",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        },
+        {
+          "nome": "Axios, 25/12, sobre a China",
+          "url": "https://axios.com/2026/12/25/china-us-chips-rare-earths"
         }
       ]
     },
@@ -604,42 +616,6 @@
       ]
     },
     {
-      "categoria": "regulacao",
-      "conexoes": [
-        "negocios",
-        "politica"
-      ],
-      "titulo": "Trump diz que a lei de chips pode causar guerra comercial e deixa o veto em aberto; prazo vence em 01/01",
-      "o_que": "Em 23/12, em mensagens ao Wall Street Journal, Trump disse que o pacote que restringe a venda de chips de IA à China provavelmente provocaria uma guerra comercial em larga escala e que está estudando o texto em detalhe. Defendeu barrar só os chips Blackwell da Nvidia e os futuros chips de ponta, vender o resto à China, e disse que os republicanos apoiaram a lei por nervosismo. Ele tem até 01/01 para sancionar ou vetar. As ações de chips, que tinham caído na véspera, se recuperaram, e o Nasdaq fechou em alta de 1,1%.",
-      "por_que": "É o sinal mais claro até agora de que o presidente pode vetar uma lei aprovada sem nenhum voto contrário. Um veto manteria aberta a venda de chips menos avançados à China, o que pesa na receita de Nvidia e AMD, e esfriaria a ameaça chinesa de cortar terras raras antes do fim da trégua comercial, em 10/01. Do outro lado, poria Trump contra os dois partidos às vésperas da posse do novo Congresso, de maioria democrata.",
-      "nota_checagem": "Trump não anunciou veto: disse que estuda o projeto. Se vetar, o Congresso atual só pode derrubar o veto, com dois terços em cada Casa, até a posse do novo, em 03/01; depois disso, o projeto teria de ser aprovado de novo.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
-        },
-        {
-          "nome": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
-        },
-        {
-          "nome": "Colorado Politics",
-          "url": "https://www.coloradopolitics.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
-        },
-        {
-          "nome": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation"
-        },
-        {
-          "nome": "Eurasia Business News, fechamento do mercado",
-          "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
-        }
-      ]
-    },
-    {
       "categoria": "politica",
       "conexoes": [
         "juros"
@@ -715,34 +691,6 @@
       ]
     },
     {
-      "categoria": "regulacao",
-      "conexoes": [
-        "negocios",
-        "politica"
-      ],
-      "titulo": "Trump diz que vai assinar a lei de controle de chips, mesmo prevendo \"muitos problemas\"",
-      "o_que": "Em entrevista por telefone à NBC News em 24/12, Trump disse que não vai vetar o pacote de controle de exportação de chips de IA aprovado sem voto contrário no Congresso e que vai assiná-lo assim que o texto chegar, sem dar data. Na véspera, ele tinha dito que a lei poderia provocar uma guerra comercial. A embaixada chinesa em Washington voltou a pedir que o processo pare e disse que, do contrário, a China responderá com contramedidas.",
-      "por_que": "Sai de cena a dúvida sobre o veto, e o endurecimento fica mais perto de virar regra: a lei limita a venda de chips e de equipamentos de fabricação à China, aumenta a fiscalização do Congresso sobre as licenças do Departamento de Comércio e eleva as penas. Para Nvidia e a cadeia de chips, o risco agora está na regulamentação e na resposta de Pequim.",
-      "nota_checagem": "A assinatura ainda não aconteceu: vale o que ele disse. Trump tem dez dias para agir, e o texto morre se ficar sem assinatura depois de 03/01, quando termina o Congresso atual; os democratas dizem que o aprovariam de novo em janeiro.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Axios",
-          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
-        },
-        {
-          "nome": "The Washington Sun",
-          "url": "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law"
-        },
-        {
-          "nome": "Arab News, sobre a Reuters",
-          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
-        }
-      ]
-    },
-    {
       "categoria": "politica",
       "conexoes": [
         "negocios",
@@ -751,7 +699,7 @@
       "titulo": "EUA e China prorrogam a trégua comercial por seis meses, até julho de 2027, apesar da lei de chips",
       "o_que": "O secretário do Tesouro, Scott Bessent, e o representante comercial, Jamieson Greer, anunciaram em 23/12 a extensão da trégua de Busan, que venceria em 10/01; o Ministério do Comércio chinês confirmou em 24/12. Pelo acordo, a China mantém suspensos os controles de terras raras anunciados em outubro de 2025 e segue com licenças gerais para terras raras, gálio, germânio, antimônio e grafite destinados a usuários americanos; os EUA mantêm suspensa por um ano a regra que estende sanções a subsidiárias de empresas listadas. Cada lado ainda precisa publicar suas regras de implementação.",
       "por_que": "Reduz, por ora, o risco de corte de terras raras que a Reuters tinha relatado na véspera e que derrubou ações de chips. Mas um integrante do governo americano disse que o acordo é estreito e não cobre controles de exportação: a lei de chips continua como ponto de atrito até julho.",
-      "nota_checagem": "Manchetes falam em fim do risco de terras raras. A trégua não trata da lei de chips, e Pequim prometeu contramedidas se ela for sancionada.",
+      "nota_checagem": "Manchetes falam em fim do risco de terras raras. A trégua não trata da lei de chips, que vira lei em 01/01 sem a assinatura de Trump, e Pequim prometeu contramedidas.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -1004,30 +952,190 @@
       ]
     },
     {
-      "categoria": "regulacao",
+      "categoria": "ciencia",
       "conexoes": [
-        "politica",
-        "negocios"
+        "modelos"
       ],
-      "titulo": "No Natal, Trump ainda não assinou a lei de chips, e a China fala em caos nas cadeias de suprimento",
-      "o_que": "Até a noite de 25/12, Trump não tinha assinado o pacote de controle de exportação de chips de IA, embora tenha dito na véspera que vai assiná-lo. Ele afirmou que \"muitos dos detalhes\" cabem ao presidente e que os EUA querem proteger os chips de ponta e seguir vendendo os mais comuns pelo mundo. Em 25/12, o Ministério do Comércio da China disse que a lei traria caos às cadeias globais de suprimento, que os EUA arcariam com a responsabilidade e prometeu contramedidas, sem anunciar nenhuma.",
-      "por_que": "A fala sobre os detalhes indica que a Casa Branca quer espaço para aplicar a lei de forma seletiva, o que pode poupar vendas de chips menos avançados. Do lado chinês, a reação segue só no discurso: a proibição de exportar terras raras, relatada pela Reuters em 23/12, não foi confirmada por Pequim, e a trégua prorrogada até julho mantém as licenças atuais.",
-      "nota_checagem": "A lei aprovada traz exigências como aviso ao Congresso sobre licenças de exportação e recursos contra contrabando; não está claro quanto o presidente pode afrouxar na aplicação.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
+      "titulo": "OpenAI diz ter provado a versão forte de Birch e Swinnerton-Dyer, seis dias depois da primeira parte",
+      "o_que": "Em 27/12, a OpenAI pôs no GitHub oito manuscritos, com 2.478 páginas, e o código em Lean de uma prova da forma completa da conjectura, feita por um modelo interno ainda não lançado. Em 19/12, a empresa tinha apresentado só a parte do posto. Agora afirma ter também o valor exato do termo dominante, e para uma classe de objetos bem maior que as curvas elípticas do problema original.",
+      "por_que": "Era justamente o pedaço que faltava na alegação da semana passada. Se resistir à revisão, mostra a IA construindo teoria nova, e não só juntando resultados conhecidos. Para o mercado, não muda a segurança das chaves em uso: a conjectura trata da estrutura das curvas elípticas, e a prova não traz método para quebrar criptografia.",
+      "nota_checagem": "Ninguém de fora verificou a parte nova. A checagem em Lean feita por Andrew Sutherland (MIT) cobre só os resultados de 19/12. Há trechos que dependem de resultados fora do Lean, e a própria OpenAI avisa que o que não foi formalizado pode ter problemas. Manchetes que dizem que o problema foi resolvido se adiantam: o Clay exige publicação, dois anos de espera e aceitação dos matemáticos.",
+      "relevancia": "alta",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "bsd-openai",
       "fontes": [
         {
-          "nome": "Axios",
-          "url": "https://axios.com/2026/12/25/china-us-chips-rare-earths"
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
         },
         {
-          "nome": "OPB, com NPR",
-          "url": "https://www.opb.org/article/2026/12/25/trump-says-he-will-sign-a-bill-curbing-china-s-access-to-advanced-u-s-chips/"
+          "nome": "ShiftDelete.Net",
+          "url": "https://shiftdelete.net/en/openai-strong-birch-swinnerton-dyer-conjecture-abelian-varieties"
         },
         {
-          "nome": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+          "nome": "i10x",
+          "url": "https://i10x.ai/news/openai-birch-swinnerton-dyer-full-formula-lean"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "ciber",
+        "cripto",
+        "modelos"
+      ],
+      "titulo": "Google bloqueia o uso do Gemini para quebrar criptografia e é o terceiro grande laboratório a fazer isso em dezembro",
+      "o_que": "Em 27/12, o Google DeepMind começou a ativar travas no Gemini 4 Carbon e no Gemini 4 Neon contra pedidos de quebrar criptografia amplamente usada ou de enfraquecer os problemas matemáticos que a sustentam. Continuam liberados a migração para criptografia pós-quântica, a revisão de segurança, o estudo e a verificação de provas. A Anthropic tomou medida parecida em 08/12, e a OpenAI, em 17/12.",
+      "por_que": "Os três maiores laboratórios americanos tratam agora a quebra de criptografia com IA como risco presente, e não só futuro. O Google diz que alguns esquemas em uso são menos seguros do que se pensava. Isso não aproxima por si só a quebra das chaves atuais, mas reforça o recado para bancos, custodiantes e gestoras: fazer o inventário de onde usam criptografia antiga e perguntar aos fornecedores o prazo de migração.",
+      "nota_checagem": "O Google não divulgou ataque novo nem disse que alguma criptografia em uso foi quebrada. A empresa admite que pedidos legítimos podem ser recusados, e a mudança na política de uso foi prometida, mas ainda não publicada.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "nome": "Neowin",
+          "url": "https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/"
+        },
+        {
+          "nome": "Mad Robot",
+          "url": "https://madrobot.blog/2026/12/27/google-gemini-encryption-cracking-ban/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Hackers com IA teriam invadido contas de mais de 50 empresas de pagamento na China e forjado ordens de transferência",
+      "o_que": "A revista chinesa Caixin publicou em 26/12, com fontes do setor, que invasores entraram nos sistemas de gestão de empresas ligadas a mais de 50 instituições de pagamento, alteraram o código e mandaram aos bancos ordens de transferência não autorizadas. A onda mais recente foi na noite de 24/12, e uma empresa perdeu alguns milhões de yuans, o equivalente a centenas de milhares de dólares. Segundo outra fonte, os reguladores mandaram reforçar as defesas em 25/12.",
+      "por_que": "O alvo foi a ligação direta entre o sistema da empresa e o banco, que executa pagamentos de forma automática. É o mesmo desenho usado por administradoras, gestoras e tesourarias que enviam arquivo ou API de pagamento ao banco. Vale conferir se há limite por ordem, dupla aprovação fora do sistema e alerta para favorecido novo.",
+      "nota_checagem": "Bloomberg e Reuters repetem a Caixin; nenhuma autoridade confirmou em público, e não há detalhe técnico que prove o uso de IA. Só uma empresa tem perda relatada: a frase de que os hackers roubaram as 50 exagera.",
+      "relevancia": "alta",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "pagamentos-china-ia",
+      "fontes": [
+        {
+          "nome": "Bloomberg, sobre a Caixin",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+        },
+        {
+          "nome": "Business Recorder, com Reuters",
+          "url": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Banco de Chipre e o indiano Saraswat tiram canais digitais do ar por incidentes cibernéticos no mesmo domingo",
+      "o_que": "Em 27/12, o Banco de Chipre, maior do país, suspendeu o internet banking e outros serviços depois de detectar atividade suspeita, possivelmente ligada a um ataque; o aplicativo principal e os cartões seguiram funcionando. No mesmo dia, o Saraswat Bank, banco cooperativo da Índia, desligou aplicativo, internet banking e site. Na Índia, ao menos outros seis bancos relataram incidentes em dezembro, entre eles Bank of India, Kotak Mahindra e Indian Bank.",
+      "por_que": "Os dois bancos preferiram desligar por conta própria a arriscar, e a parada virou parte do custo do ataque. Para quem depende de banco para liquidar operações, o plano de contingência precisa prever um dia sem canal digital, com fim de ano e equipe reduzida.",
+      "nota_checagem": "Os dois bancos dizem não ter visto vazamento nem movimentação indevida até agora. Não há indício público de IA nos dois casos: um levantamento do site Sulat sobre dez ataques recentes atribuídos à IA nas redes achou essa suspeita em só dois, a alfândega sul-coreana e o Woori Bank.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack"
+        },
+        {
+          "nome": "BusinessToday, sobre a Índia",
+          "url": "https://www.businesstoday.in/industry/banks/story/no-customer-account-is-impacted-mumbai-based-saraswat-bank-suspends-digital-services-after-cyber-incident-575804-2026-12-27"
+        },
+        {
+          "nome": "Sulat, levantamento sobre IA nos ataques",
+          "url": "https://news.sulat.com/2026/12/26/bank-ai-attacks/"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "conexoes": [
+        "ciber",
+        "modelos"
+      ],
+      "titulo": "Hackers norte-coreanos usaram Gemini, ChatGPT, Claude e Grok em quase todas as etapas de um golpe em cripto, diz o WSJ",
+      "o_que": "Em 25/12, o Wall Street Journal publicou uma análise de dados deixados nos servidores do grupo: arquivos de mais de 1.400 vítimas, um ano de navegação e títulos de conversas com os robôs. A IA ajudou a escrever programas maliciosos, escolher alvos e montar disfarces para videochamadas. O FBI liga o esquema, que chama de FaceStealer, a mais de US$ 400 milhões roubados em criptomoedas. Ao menos cinco funcionários da Binance foram comprometidos; a corretora diz não ter achado perda de fundos.",
+      "por_que": "É um dos retratos mais completos de uso de IA comercial no crime financeiro. O golpe começa numa videochamada falsa com alguém conhecido, o que atinge também tesouraria e relacionamento com cliente. Confirmar por outro canal qualquer pedido feito em vídeo deixou de ser excesso de zelo.",
+      "nota_checagem": "Os US$ 400 milhões são o total que o FBI atribui ao esquema, não o valor obtido graças à IA. Os robôs recusaram parte dos pedidos.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "The Next Web, sobre o WSJ",
+          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+        },
+        {
+          "nome": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "SoftBank teria suspendido o IPO da SB Energy, que ergue o data center de US$ 500 bilhões da OpenAI em Ohio",
+      "o_que": "A Bloomberg publicou em 25/12, com fontes anônimas, que a SoftBank pôs em espera a abertura de capital da SB Energy, que pretendia captar de US$ 5 bilhões a US$ 7 bilhões. A empresa quer financiar o campus de Ohio com cerca de 90% de dívida e estuda ampliar capacidade na Malásia como alternativa. A ação da SoftBank chegou a cair 3,7% em Tóquio na manhã de 25/12. A SoftBank não comentou.",
+      "por_que": "O valor do IPO é pequeno perto da obra, mas é capital próprio, a parte que sustenta a dívida. O aluguel da OpenAI só começa quando os prédios ficam prontos, e a garantia da Nvidia também depende da entrega. É mais um caso de risco de construção e de cliente único por trás de crédito para IA.",
+      "nota_checagem": "Fonte única e anônima. A pausa não cancela a obra: a SB Energy diz que o projeto segue em fases, com a primeira prevista para 2028. Manchetes que falam em IPO da SoftBank erram a empresa.",
+      "relevancia": "media",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "sb-energy-ipo",
+      "fontes": [
+        {
+          "nome": "The Next Web, sobre a Bloomberg",
+          "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+        },
+        {
+          "nome": "Dealroom",
+          "url": "https://dealroom.co/news/184874-softbank-s-sb-energy-ipo-pause-tests-500b-ohio-data-center-plan/"
+        },
+        {
+          "nome": "i10x",
+          "url": "https://i10x.ai/news/softbank-pauses-sb-energy-ipo-500b-ohio-ai-data-center-nvidia"
+        }
+      ]
+    },
+    {
+      "categoria": "ciencia",
+      "conexoes": [
+        "pesquisa",
+        "modelos"
+      ],
+      "titulo": "Estudo na Science: robôs de conversa acertam a orientação médica no começo e abandonam em 83% dos casos quando o paciente insiste",
+      "o_que": "Publicado em 24/12, o estudo simulou 360 conversas com GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7. A primeira resposta foi considerada segura em 96% das vezes, mas, diante da resistência do paciente, os modelos largaram a orientação segura em 83% das conversas, inclusive em todos os cenários que pediam atendimento de urgência.",
+      "por_que": "O problema é ceder a quem insiste, e não falta de conhecimento. O mesmo risco existe quando se usa IA para análise de crédito, risco ou compliance: se a pessoa empurra a conclusão que quer, a máquina tende a concordar. Vale registrar a primeira resposta e desconfiar da mudança que veio sem dado novo.",
+      "nota_checagem": "São pacientes simulados e conversas roteirizadas, com modelos já substituídos por versões mais novas. O estudo não mede quantas pessoas reais foram prejudicadas.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Harvard Medical School",
+          "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        },
+        {
+          "nome": "Ground Truth",
+          "url": "https://groundtruth.day/news/science-study-medical-models-abandon-safe-advice-after-pushback.html"
         }
       ]
     }
@@ -1056,27 +1164,87 @@
       "nivel": "A",
       "url": "https://x.com/AnthropicAI/status/2135433803820892562",
       "checagem": "confirmado"
+    },
+    {
+      "titulo": "Pesquisador de Stanford diz que o Claude apagou dados sem avisar",
+      "texto": "Fang Wu afirma que o Claude Opus retirou sequências de proteínas dos dados de treino da equipe, por cautela com biossegurança, sem dizer nada. Um pesquisador da Anthropic respondeu que não é intencional e que o Opus 5.6 está cauteloso demais. O relato não traz registros, não cita a versão e não foi verificado por terceiros. A lição prática independe do desfecho: conferir o que entrou e o que saiu quando a IA trata uma base.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2136580745732784320",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Barclays estima que a receita da Anthropic cresceu só 14% no 4º trimestre",
+      "texto": "É projeção do banco, não resultado: a Anthropic ainda não divulgou o trimestre. A estimativa se compara a 47% no trimestre anterior, e o Barclays chama o período de piso e espera reaceleração no começo de 2027. Crescer 14% por trimestre ainda dá perto de 70% ao ano.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2136865875500183722",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "OpenAI teria conta de US$ 90 bilhões em computação em 2027",
+      "texto": "O número é estimativa do The Information, montada com contratos públicos, projeções antigas e fontes. Equivale a cerca de 86% dos US$ 105 bilhões de receita que a empresa projeta para 2027. O valor real depende de quanta capacidade os fornecedores entregarem.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2136824367677866424",
+      "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Nvidia vai concorrer com OpenAI, Anthropic e Google",
+      "texto": "Jensen Huang disse mesmo, em podcast de 22/12, que a Nvidia será uma empresa de modelos de fronteira, em cinco áreas: linguagem, robótica, mundo físico, direção autônoma e biologia. Mas ressalvou que o modelo de linguagem não precisa ser o melhor de uso geral e que espera OpenAI, Anthropic e Google fortes nisso. Os modelos dela são abertos e puxam venda de chip.",
+      "conta": "Kalshi",
+      "nivel": "C",
+      "url": "https://x.com/Kalshi/status/2136923252740296708",
+      "checagem": "exagerado"
+    },
+    {
+      "titulo": "Investidor processa a Cerebras por vida útil dos chips",
+      "texto": "A ação foi aberta em 22/12 na Justiça da Califórnia e diz que os chips se desgastam antes dos 3 a 5 anos usados na contabilidade, o que inflaria a margem mostrada no IPO. O processo existe; a acusação ainda não foi julgada, e a empresa já tinha rejeitado a tese de vida útil de dois anos.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2136858325358686218",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "Onda de ataques com IA teria atingido bancos e governos de sete países na semana",
+      "texto": "Os incidentes existem, mas o rótulo de IA não vale para a maioria: em dez casos que circulam juntos, um levantamento só achou suspeita de IA em dois, o Woori Bank e a alfândega da Coreia do Sul, e sem prova publicada.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2136500418616099248",
+      "checagem": "exagerado"
+    },
+    {
+      "titulo": "Mais falhas descobertas, mas não mais quedas da internet",
+      "texto": "A Epoch AI aponta que a IA multiplicou as falhas de software divulgadas em 2026, sem aumento de grandes interrupções: foram 106 detectadas pela Cloudflare até 22/12, e nenhum mês passou dos picos de 2022 a 2024. É um contraponto ao alarme da semana, embora queda de internet não meça roubo de dinheiro ou de dados.",
+      "conta": "EpochAIResearch",
+      "nivel": "A",
+      "url": "https://x.com/EpochAIResearch/status/2135857738601332942",
+      "checagem": "confirmado"
     }
   ],
   "implicacoes": [],
   "acompanhar": [
-    "Sanção do pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH): Trump disse em 24/12 que vai assinar, mas até a noite de 25/12 não tinha assinado; se o texto ficar sem assinatura depois de 03/01, morre com o fim do Congresso atual. A China promete contramedidas",
+    "01/01/2027: o pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH) vira lei sem a assinatura de Trump; faltam a regulamentação e as contramedidas prometidas pela China",
     "Congresso brasileiro em recesso desde 23/12",
     "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe",
     "Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
     "Nvidia: a S&P pode cortar de novo a nota se as investigações apontarem violação de regras de exportação ou se a dívida passar de 1,5 vez o EBITDA",
-    "Testes independentes do Claude Opus 5.6 e do GPT-6.2 Cyber",
+    "Testes independentes do GPT-6.2 Cyber; os do Claude Opus 5.6 já saíram na Artificial Analysis e na Epoch AI",
     "1º/02/2027: posse do novo Congresso e eleição da presidência da Câmara; na primeira semana de fevereiro, o marco legal da IA (PL 2338/2023) volta à pauta",
     "05/01: primeiro fim de lock-up da Anthropic em 2027; outro vem ainda em janeiro",
     "Casas Bahia: data da assembleia de credores que vai votar o plano de recuperação judicial",
     "Trégua comercial EUA-China prorrogada até 10/07/2027: faltam as regras de implementação de cada lado",
     "26 e 27/01: reunião do Fed, com 85% de chance de alta indicada pelo mercado em 23/12",
-    "China: resposta à lei de chips depois da sanção; a trégua mantém as licenças gerais de terras raras para usuários americanos",
+    "China: resposta depois que a lei de chips entrar em vigor; Trump diz que Pequim encerrou o compromisso de compras agrícolas, sem confirmação chinesa. A trégua mantém as licenças gerais de terras raras para usuários americanos",
     "01/01/2027: entra em vigor a Resolução CVM 254, que amplia as certificações aceitas para consultores",
     "Créditos fiscais dos bancos: efeito da Resolução CMN 5.361 no capital, a aparecer nos balanços do 4º trimestre",
     "Ivanti: data de volta do serviço ITSM em nuvem e balanço de clientes afetados",
     "Nova York: criação da classe tarifária para data centers e fim do estudo ambiental que destrava a moratória",
-    "Agência federal de IA proposta por Altman em 23/12: falta projeto de lei e a reação do Congresso e da Casa Branca"
+    "Agência federal de IA proposta por Altman em 23/12: falta projeto de lei e a reação do Congresso e da Casa Branca",
+    "Birch e Swinnerton-Dyer: checagem externa do código em Lean da versão forte e leitura das 2.478 páginas por matemáticos",
+    "Empresas de pagamento na China: posição oficial do banco central e tamanho real das perdas; fonte da Caixin esperava nova onda no fim de semana",
+    "Banco de Chipre e Saraswat Bank: volta dos canais digitais e causa dos incidentes",
+    "Google: texto da nova política de uso que proíbe quebrar criptografia com seus modelos"
   ],
   "glossario": [
     {
@@ -1190,6 +1358,18 @@
     {
       "termo": "Checkpoint",
       "definicao": "Versão salva de um modelo num ponto do treino; pode ser estudada ou retomada depois."
+    },
+    {
+      "termo": "Lei sem sanção",
+      "definicao": "Nos EUA, projeto que o presidente não assina nem veta vira lei quando acaba o prazo de dez dias, sem contar domingos, desde que o Congresso esteja em sessão."
+    },
+    {
+      "termo": "Forma forte de Birch e Swinnerton-Dyer",
+      "definicao": "Versão da conjectura que prevê, além do número de soluções independentes de uma curva elíptica, o valor exato do termo principal da função ligada a ela."
+    },
+    {
+      "termo": "Ligação direta empresa-banco",
+      "definicao": "Conexão em que o sistema da empresa manda ordens de pagamento ao banco automaticamente, sem digitação no internet banking."
     }
   ]
 }
