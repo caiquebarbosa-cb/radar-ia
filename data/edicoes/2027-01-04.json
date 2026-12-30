@@ -30,7 +30,7 @@
       "titulo": "EUA bombardeiam alvos militares em Havana, primeira ação contra Cuba desde 1961, e Trump diz que pode haver mais",
       "o_que": "Na madrugada de 28/12, caças F-35 atingiram um estaleiro naval e uma instalação militar no porto de Havana que, segundo Trump, fabricavam e testavam drones de ataque; ele falou em 32 bombas guiadas e chamou a ação de sucesso completo. O presidente cubano, Miguel Díaz-Canel, relatou um ferido e negou ter armas para atacar os EUA. Os líderes democratas Chuck Schumer e Hakeem Jeffries dizem que o Congresso não foi consultado nem viu provas de ameaça iminente.",
       "por_que": "É a primeira operação militar americana contra Cuba desde a Baía dos Porcos, e Trump sugeriu que o regime pode ser o próximo alvo. Os mercados reagiram pouco: o S&P 500 caiu 0,2%, a Nasdaq 0,4%, o Ibovespa fechou estável (+0,01%, aos 166.997 pontos) e o bitcoin perdeu cerca de 1%, para US$ 48,7 mil. O risco é de escalada, que somaria aversão a risco em emergentes à lei de chips que entra em vigor em 01/01.",
-      "nota_checagem": "A ameaça à segurança americana é alegação do governo, sem provas públicas. As mensagens são contraditórias: Trump disse ao Wall Street Journal que não procura novos ataques e, em outra fala, que os EUA vão continuar até Cuba ser livre. Depois do ataque, Cuba rompeu relações diplomáticas, e os democratas marcaram para 05/01 a votação de uma resolução que limita novas ações.",
+      "nota_checagem": "A ameaça à segurança americana é alegação do governo, sem provas públicas. As mensagens são contraditórias: Trump disse ao Wall Street Journal que não procura novos ataques e, na entrevista coletiva de 28/12, que os EUA podem ir até o fim e não terminaram se Cuba não mudar de rumo. Depois do ataque, Cuba rompeu relações diplomáticas, e os democratas marcaram para 05/01 a votação de uma resolução que limita novas ações.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -58,6 +58,10 @@
         {
           "nome": "Anadolu, sobre a votação na Câmara",
           "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"
+        },
+        {
+          "nome": "Washington Times, sobre a entrevista",
+          "url": "https://washingtontimes.com/news/2026/dec/28/trump-cuba-threat-not-remote-theoretical-threat-homeland"
         }
       ]
     },
@@ -227,7 +231,7 @@
         "modelos",
         "negocios"
       ],
-      "titulo": "Hacker rouba código de dois modelos Gemini, no primeiro furto conhecido em um grande laboratório de IA",
+      "titulo": "Hacker rouba código de dois modelos Gemini, o primeiro furto conhecido em um grande laboratório de IA, segundo especialistas",
       "o_que": "Em 29/12, o Google informou que um invasor usou uma falha ligada à credencial de um funcionário para entrar num ambiente de testes em nuvem e copiar código de versões do Gemini 4 Hydrogen e do Gemini 4 Carbon, em 24 e 25/12. A empresa diz não ter visto adulteração dos modelos, participação interna nem acesso a dados de clientes, e avisou o FBI, que investiga, segundo o Financial Times.",
       "por_que": "A porta foi uma credencial num ambiente de testes, que costuma ter menos proteção que o sistema principal. O mesmo desenho existe em bancos, gestoras e fornecedores de sistemas: cópia de base real em homologação, com acesso amplo, é o elo fraco. Vale perguntar quem entra nesses ambientes e o que há neles.",
       "nota_checagem": "O Google não esclareceu se os pesos, que são os parâmetros que fazem o modelo funcionar, também foram levados. Se foi só o código que roda o modelo, o dano é bem menor, dizem especialistas ouvidos pela Reuters. Posts que falam em modelos roubados por inteiro vão além do que se sabe.",
@@ -316,7 +320,7 @@
       "titulo": "BC fixa regras para empréstimo oferecido na hora do Pix: consentimento prévio e custo total na tela, a partir de julho de 2027",
       "o_que": "A Instrução Normativa BCB nº 801, de 28/12, atualiza o manual de experiência do usuário do Pix. O banco ou a fintech só pode oferecer crédito durante o pagamento se o cliente tiver autorizado antes, e a primeira oferta só aparece 24 horas depois da autorização. Antes de contratar, a tela tem de mostrar valor, parcelas, custo total em reais e Custo Efetivo Total. As exigências valem a partir de 01/07/2027 e detalham a Resolução BCB nº 603, de outubro.",
       "por_que": "Quem origina crédito por Pix perde o impulso da oferta na hora e passa a precisar de prova de consentimento. Para fundos e securitizadoras que compram esses recebíveis, a formalização do aceite vira item de verificação da carteira, porque contrato sem consentimento válido é contrato contestável.",
-      "nota_checagem": "A regra trata da oferta e da transparência; não limita juros nem proíbe o produto. A leitura é de reportagens sobre a norma, não do texto oficial.",
+      "nota_checagem": "A regra trata da oferta e da transparência; as reportagens não citam limite de juros nem proibição do produto. A leitura é de reportagens sobre a norma, não do texto oficial.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": true,
@@ -369,7 +373,7 @@
       ],
       "titulo": "Desemprego cai a 5%, menor da série, e IGP-M fecha 2026 em 6,73%",
       "o_que": "No trimestre até novembro, a desocupação medida pelo IBGE foi a 5%, a menor desde 2012, com renda média recorde de R$ 3.843. O IGP-M desacelerou de 1,24% para 0,43% em dezembro, acima dos 0,38% esperados, e acumulou 6,73% no ano. O Ibovespa fechou 29/12 em alta de 0,74%, aos 168.225 pontos.",
-      "por_que": "Emprego forte com inflação acima da meta dá ao Copom pouco espaço para cortar a Selic de 13,75% em janeiro. O IGP-M corrige aluguéis e contratos: quem tem recebível ou despesa indexada já pode atualizar o fluxo de 2027.",
+      "por_que": "Emprego forte com inflação acima da meta reforça a leitura de juros altos por mais tempo, com a Selic em 13,75%. O IGP-M corrige aluguéis e contratos: quem tem recebível ou despesa indexada já pode atualizar o fluxo de 2027.",
       "nota_checagem": "Parte da queda do desemprego é sazonal, segundo o próprio IBGE. Emprego recorde convive com inadimplência recorde das famílias, então o dado não prova folga no orçamento.",
       "relevancia": "media",
       "checagem": "confirmado",
@@ -395,7 +399,7 @@
         "politica"
       ],
       "titulo": "Governo indica Rossano Maranhão para presidir o Banco do Brasil no lugar de Tarciana Medeiros",
-      "o_que": "O banco confirmou a indicação em fato relevante de 29/12. Maranhão, funcionário de carreira, presidiu o BB entre 2004 e 2006, e o nome foi levado a Lula por Luiz Carlos Trabuco, futuro ministro da Fazenda. A troca vem depois de o lucro do terceiro trimestre cair 66,5%, para R$ 1,27 bilhão, com a crise no crédito rural.",
+      "o_que": "O banco confirmou a indicação em fato relevante de 29/12. Maranhão, funcionário de carreira, presidiu o BB entre 2004 e 2006, e o nome foi levado a Lula por Luiz Carlos Trabuco, futuro ministro da Fazenda. A troca vem depois de o lucro ajustado do terceiro trimestre cair 66,5%, para R$ 1,27 bilhão, com a crise no crédito rural.",
       "por_que": "O BB é o maior financiador do agro, e a inadimplência rural bateu recorde em novembro. Uma nova gestão costuma rever provisões e política de crédito, o que afeta o balanço do banco e a oferta de crédito para produtores e para operações com lastro rural.",
       "nota_checagem": "É indicação: o nome ainda passa pela governança do banco, e Tarciana fica no cargo até a posse. O Globo cita 05/01 como data; o fato relevante não a confirma.",
       "relevancia": "media",
@@ -422,7 +426,7 @@
         "negocios"
       ],
       "titulo": "Juro americano de dez anos volta a passar de 5%, e as bolsas dos EUA recuam no fim do ano",
-      "o_que": "O rendimento do título de dez anos tocou 5,1% em 29/12 e fechou perto de 5,06%, o maior fechamento desde o começo do mês, depois de um leilão fraco. O S&P 500 caiu 0,34%, para 7.393 pontos, e a Nasdaq, 0,6%, com ações de tecnologia pressionadas pelo roubo de código do Google e pelo custo da dívida da IA.",
+      "o_que": "O rendimento do título de dez anos tocou 5,1% em 29/12 e fechou perto de 5,06%, o maior fechamento desde o começo do mês, depois de um leilão fraco. O S&P 500 caiu 0,34%, para 7.393 pontos, e a Nasdaq, 0,6%, com ações de tecnologia pressionadas pelo roubo de código do Google e por dúvidas sobre o retorno do investimento em IA.",
       "por_que": "Juro longo americano nesse nível encarece o financiamento de data centers e reduz o apelo de emergentes, o que limita a queda da taxa longa no Brasil. A ata do Fed, em 30/12 à tarde, pode mexer nessa conta antes da reunião de janeiro.",
       "nota_checagem": "Muitas manchetes destacaram a cruz da morte do S&P 500, quando a média de 50 dias cai abaixo da de 200. É um retrato do que já caiu, não previsão: segundo levantamento citado na imprensa, o índice estava mais alto um ano depois em cerca de 70% dos casos desde 1950.",
       "relevancia": "media",
@@ -556,12 +560,12 @@
       "conexoes": [
         "modelos"
       ],
-      "titulo": "Broadcom emprestaria até US$ 15,7 bilhões à Oracle para comprar os chips que ela mesma faz com a OpenAI",
+      "titulo": "Oracle tem linha de até US$ 15,7 bilhões de um fornecedor para comprar chips; seria a Broadcom, para os chips da OpenAI",
       "o_que": "O balanço da Oracle confirma um empréstimo com garantia de até US$ 15,7 bilhões, dado por um fornecedor não nomeado, ainda sem saques em 30/11. Em 29/12, o The Information informou, com duas fontes, que o fornecedor é a Broadcom e que o dinheiro serve para comprar os chips Jalapeño, desenhados pela OpenAI, que a Oracle poderia alugar à própria OpenAI.",
       "por_que": "O fornecedor financia o cliente, que aluga ao usuário final: se a demanda da OpenAI falhar, o prejuízo volta para quem vendeu. É o mesmo tipo de circularidade que levou o seguro contra calote da Oracle ao recorde na semana passada.",
-      "nota_checagem": "O empréstimo é fato, está no documento entregue à SEC. O nome da Broadcom e o destino do dinheiro vêm de fontes anônimas, embora ela tenha informado um empréstimo do mesmo valor. O post que diz que a Oracle já tomou o dinheiro se adianta: é um limite.",
+      "nota_checagem": "A linha de crédito está no balanço entregue à SEC, sem saque até 30/11 e sem o nome do fornecedor. Que o credor é a Broadcom e o destino são os chips Jalapeño vem do The Information, com duas fontes; a Broadcom informou um empréstimo do mesmo valor a um cliente. O post que diz que a Oracle já tomou o dinheiro se adianta: é um limite.",
       "relevancia": "media",
-      "checagem": "exagerado",
+      "checagem": "confirmado",
       "via_x": true,
       "fontes": [
         {

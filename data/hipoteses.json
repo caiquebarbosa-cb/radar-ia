@@ -92,6 +92,23 @@
             }
           ],
           "edicao": "2026-12-28"
+        },
+        {
+          "data": "2026-12-27",
+          "checagem": "nao_confirmado",
+          "titulo": "Fonte da UnionPay confirma invasão da interface de um prestador",
+          "texto": "Segundo a Caixin, a perda relatada passou pela interface de um agente de pagamentos de Xangai. Bancos chineses pediram a clientes empresariais etapas extras de aprovação para transferências, depois de alerta atribuído ao banco central.",
+          "fontes": [
+            {
+              "nome": "Pivot News, sobre a Caixin",
+              "url": "https://pivotnews.ai/security/ai-assisted-hackers-targeted-over-50-chinese-payment-firms"
+            },
+            {
+              "nome": "Dealroom",
+              "url": "https://dealroom.co/news/184999-ai-driven-hack-hits-50-chinese-payment-firms-one-loses-millions-of-yuan/"
+            }
+          ],
+          "edicao": "2027-01-04"
         }
       ]
     },
