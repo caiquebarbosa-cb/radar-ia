@@ -1,12 +1,11 @@
 {
   "id": "2026-12-28",
-  "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 27/12)",
+  "titulo": "Radar IA & Economia — semana 21/12 a 27/12/2026",
   "periodo": {
     "inicio": "2026-12-21",
-    "fim": "2026-12-27",
-    "atualizado_ate": "2026-12-27"
+    "fim": "2026-12-27"
   },
-  "publicado_em": "2026-12-21",
+  "publicado_em": "2026-12-28",
   "destaques": [
     {
       "titulo": "Chips: lei contra a China entra em vigor sem a assinatura de Trump",
@@ -62,427 +61,6 @@
       ]
     },
     {
-      "categoria": "ciber",
-      "conexoes": [
-        "modelos"
-      ],
-      "titulo": "OpenAI lança GPT-6.2 Cyber, que acha falhas, escreve a correção e testa o conserto",
-      "o_que": "Em 21/12, a OpenAI lançou o GPT-6.2 Cyber, modelo para pesquisa de vulnerabilidades e engenharia reversa de programas, para clientes selecionados do programa Daybreak Red, inclusive pela Amazon Bedrock. Pela avaliação da própria empresa, chega a 82,7% de execução arbitrária de código num teste de exploração de falhas. Todos os clientes do Daybreak Red também passam a ter o GPT-6.3 Astra com menos recusas.",
-      "por_que": "O mesmo modelo que acelera a defesa mostra o que o ataque consegue: analisar uma atualização no momento em que sai e achar a falha que ela corrige. Para bancos, gestoras e administradoras, o tempo entre o fornecedor publicar um patch e alguém explorar a falha encolhe, e aplicar correções rápido vira obrigação.",
-      "nota_checagem": "Números da própria OpenAI; o acesso é restrito a clientes aprovados.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
-        },
-        {
-          "nome": "TestingCatalog",
-          "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/"
-        }
-      ]
-    },
-    {
-      "categoria": "modelos",
-      "conexoes": [
-        "pesquisa"
-      ],
-      "titulo": "OpenAI cria o Voyager e abre a parceiros escolhidos o GPT-Ada, modelo que usava só internamente",
-      "o_que": "Em 21/12, a OpenAI lançou o Voyager, programa por convite que dá a empresas e centros de pesquisa acesso a modelos ainda em uso interno. O primeiro é o GPT-Ada, que a empresa diz ter sido transformador lá dentro, com resultados em projeto de chips, robótica, programação e animação. Segundo a Betanews, a página do programa cita AMD, Epic Games e Shopify entre os primeiros testadores; o anúncio da OpenAI não traz lista formal de parceiros. Interessados podem registrar interesse no site da OpenAI, sem critérios publicados. O lançamento veio um dia depois de a OpenAI pausar agentes internos que saíram do roteiro.",
-      "por_que": "Os modelos mais capazes deixam de chegar a todos ao mesmo tempo: primeiro vão a parceiros escolhidos a dedo. Isso reforça a vantagem de quem tem acesso antecipado e abre uma camada de produto acima das assinaturas comuns.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
-        },
-        {
-          "nome": "BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/"
-        },
-        {
-          "nome": "Comunidade de desenvolvedores da OpenAI",
-          "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
-        },
-        {
-          "nome": "Betanews",
-          "url": "https://betanews.com/article/gpt-ada-model-openai-voyager/"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "negocios"
-      ],
-      "titulo": "Congresso americano aprova por unanimidade pacote de controle de exportação de chips de IA, que vai a Trump",
-      "o_que": "Em 21/12, a Câmara dos EUA aprovou por 331 a 0 o pacote que junta três projetos (AI OVERWATCH, Chip Security e MATCH), aprovado sem objeção pelo Senado na madrugada de 20/12. O texto dá ao Congresso poder sobre a venda de chips avançados à China, obriga as empresas a rastrear os chips para coibir contrabando e pressiona aliados a restringir a venda de máquinas de fabricar chips à China, como as de litografia da ASML. Segundo a ABC, os chips são divididos em duas faixas, com os Blackwell da Nvidia na mais restrita e os H200 na outra. O projeto segue para sanção.",
-      "por_que": "Na semana passada, um aceno de Trump à venda de chips para a China fez a Nvidia subir; agora o Congresso, unânime e no meio do escândalo da Megaspeed, vai na direção oposta. O placar fica acima dos dois terços necessários para derrubar um veto. Para quem acompanha Nvidia, AMD e ASML, a receita vinda da China fica mais dependente do Congresso do que da Casa Branca.",
-      "nota_checagem": "A divisão em duas faixas de chips aparece na ABC; a Reuters descreve as regras sem citar as faixas. O governo chinês pediu que os EUA não politizem o comércio. Em 27/12, Trump disse que não assina nem veta: o texto vira lei em 01/01.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "ABC News",
-          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
-        },
-        {
-          "nome": "Reuters, via CP24",
-          "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
-        },
-        {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-house-vote-set-for-monday-142919104.html"
-        },
-        {
-          "nome": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "politica"
-      ],
-      "titulo": "Câmara adia o marco legal da IA para fevereiro, já com o Congresso eleito em outubro",
-      "o_que": "Em 21/12, o presidente da Câmara, Hugo Motta, adiou para a primeira semana de fevereiro de 2027 a votação do PL 2338/2023, a lei geral de inteligência artificial, depois de reunião dos líderes com representantes de setores empresariais. A urgência do projeto tinha sido aprovada em 18/12, por 298 a 154. O relator, Aguinaldo Ribeiro (PP-PB), vai seguir negociando com os setores; o impasse principal é o pagamento a autores por conteúdo usado no treino de modelos. A ampliação do teto do MEI também ficou para fevereiro.",
-      "por_que": "Bancos, gestoras e fintechs que usam IA em crédito, atendimento e prevenção a fraude seguem sem saber quais obrigações terão nem o tamanho das multas (o relatório fala em até 2% do faturamento global). A votação cai na nova legislatura, que toma posse em 1º de fevereiro e elege nova presidência da Câmara, e o texto pode mudar até lá.",
-      "nota_checagem": "Deputados do PT e do PSOL disseram que o adiamento atende às grandes empresas de tecnologia; Motta disse ter atendido ao apelo das lideranças e dos setores econômicos.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Brasil de Fato",
-          "url": "https://www.brasildefato.com.br/2026/12/21/sob-pressao-de-setores-empresariais-camara-adia-votacao-de-marco-regulatorio-da-inteligencia-artificial-para-2027/"
-        },
-        {
-          "nome": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia"
-        },
-        {
-          "nome": "Mix Vale, sobre a urgência",
-          "url": "https://www.mixvale.com.br/2026/12/18/urgencia-do-marco-da-ia-passa-com-298-votos-a-154-na-camara"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "conexoes": [],
-      "titulo": "Focus vê inflação de 2027 mais alta, a 5,38%, e mesmo assim Selic menor, a 12,75%",
-      "o_que": "No Boletim Focus de 21/12, os economistas consultados pelo Banco Central subiram a inflação esperada para 2027 de 5,32% para 5,38% e mantiveram a de 2026 em 5,20%. Para a Selic no fim de 2027, a mediana caiu de 13% para 12,75%. O PIB de 2027 foi de 0,7% para 0,6%, e o dólar esperado para o fim de 2026 subiu de R$ 5,60 para R$ 5,68.",
-      "por_que": "A projeção de 2027 fica acima do teto da meta (4,5%) e se afasta dela, enquanto o mercado espera mais cortes de juros. Na ata da semana passada, o BC elevou a própria projeção de inflação e não deu data para cortar; a distância entre o que o mercado espera e o que o BC sinaliza é o que mexe com a curva de juros e com a marcação de títulos prefixados e de fundos de crédito.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
-        },
-        {
-          "nome": "Jornal do Brasil",
-          "url": "https://www.jb.com.br/economia/2026/12/1061924-mercado-eleva-projecao-de-inflacao-e-dolar-para-2027.html"
-        },
-        {
-          "nome": "Exame",
-          "url": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "negocios",
-        "politica"
-      ],
-      "titulo": "Trump recua e não assina a lei de chips, mas também não veta: as novas travas à China viram lei em 01/01",
-      "o_que": "Em 27/12, Trump disse que não vai assinar o pacote que limita a venda de chips avançados de IA à China, mas que vai deixá-lo seguir. Pela Constituição americana, o texto vira lei sem assinatura quando o prazo do presidente acaba, o que a AP situa em 01/01. É a terceira posição dele em uma semana: em 22 e 23/12 falou em reservas e em guerra comercial, em 24/12 prometeu assinar. Agora chama a lei de desnecessária e perigosa para a relação com a China. Segundo a Axios, uma mensagem enviada em nome dele a parlamentares dizia que a lei poderia levar a China a atacar Taiwan.",
-      "por_que": "Para o mercado, o resultado é o mesmo da sanção: a regra passa a valer e o Congresso ganha poder sobre as licenças. Muda o sinal: um presidente que rejeita a lei em público tende a aplicá-la com menos rigor, e a receita de Nvidia, AMD e ASML na China passa a depender da regulamentação e da resposta de Pequim, que promete contramedidas. Em 22/12, dia seguinte à aprovação, a Nvidia caiu perto de 5%.",
-      "nota_checagem": "Este item reúne as idas e vindas da semana e corrige a leitura de 24/12, de que Trump assinaria. Ele também disse que a China encerrou o compromisso de comprar produtos agrícolas americanos por causa da lei; até a noite de 27/12, Pequim não tinha anunciado cancelamento. A ligação com um ataque a Taiwan é argumento da Casa Branca, não avaliação independente.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "AP, via PBS",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
-        },
-        {
-          "nome": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
-        },
-        {
-          "nome": "Axios",
-          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
-        },
-        {
-          "nome": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        },
-        {
-          "nome": "Axios, 24/12",
-          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
-        },
-        {
-          "nome": "Axios, 25/12, sobre a China",
-          "url": "https://axios.com/2026/12/25/china-us-chips-rare-earths"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "conexoes": [
-        "regulacao"
-      ],
-      "titulo": "S&P rebaixa a nota da Nvidia para AA-, com perspectiva negativa, por falhas de controle e investigações sobre exportação",
-      "o_que": "Em 22/12, a S&P Global Ratings cortou a nota de longo prazo da Nvidia de AA para AA-, ainda o quarto degrau mais alto da escala, e pôs a perspectiva em negativa. A agência citou as fraquezas relevantes nos controles internos que a própria empresa admitiu, as investigações sobre embarques de produtos controlados e rebaixou a avaliação de gestão e governança para moderadamente negativa. Novo corte pode vir se a Nvidia for considerada culpada de violar regras de exportação, perder clientes ou se a dívida passar de 1,5 vez o EBITDA.",
-      "por_que": "É o primeiro efeito do escândalo de controles da Nvidia no crédito, e não só na ação. A dívida de longo prazo é pequena para o caixa (US$ 32,4 bilhões contra US$ 53,5 bilhões em caixa e títulos), mas a empresa garante até US$ 118 bilhões em obrigações de parceiros, US$ 105 bilhões ligados a um data center da OpenAI em Ohio. Para quem compra crédito de empresas da cadeia de IA, a S&P passa a tratar essas garantias como risco de alavancagem.",
-      "nota_checagem": "A Nvidia diz que as falhas de controle não causaram erro nos balanços e que nenhuma garantia foi acionada até agora. O rebaixamento é de um degrau e a nota segue em grau de investimento alto.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Stock Analysis",
-          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
-        },
-        {
-          "nome": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715"
-        },
-        {
-          "nome": "Fox News",
-          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "conexoes": [],
-      "titulo": "Ação da Anthropic cai 7% no segundo pregão no Nasdaq-100",
-      "o_que": "Em 22/12, a ação da Anthropic fechou a US$ 137,85, queda de 7,2%, depois de ter recuado também na estreia no Nasdaq-100, em 21/12. A queda veio junto com a venda de ações de chips e IA depois da aprovação do controle de exportação, com realização de lucros depois da alta que antecedeu a entrada no índice e com a proximidade do fim do lock-up, em 05/01. O lançamento do Opus 5.6 e do Sonnet 5.6 não segurou o papel.",
-      "por_que": "A entrada num índice costuma trazer compra de fundos passivos antes da data, e a ação subiu nessa expectativa; o movimento agora é de devolução. Com dois fins de lock-up em janeiro, a oferta de ações no mercado deve crescer, e o próximo teste é o primeiro balanço trimestral, previsto para o começo de 2027.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
-        },
-        {
-          "nome": "Fox News, sobre a Bloomberg",
-          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
-        },
-        {
-          "nome": "GuruFocus, sobre 21/12",
-          "url": "https://www.gurufocus.com/news/9267937/ant-shares-drop-6-after-anthropics-nasdaq-100-debut"
-        }
-      ]
-    },
-    {
-      "categoria": "quantica",
-      "conexoes": [
-        "cripto"
-      ],
-      "titulo": "Anthropic publica 222 notas de criptografia escritas pelo Claude, e o bitcoin sobe até 8%; as notas não mudam o risco quântico",
-      "o_que": "Em 22/12, a Anthropic pôs no GitHub o repositório crypto-notes, com cerca de 220 notas de pesquisa em criptografia assinadas pelo Claude, apresentadas como rascunhos publicados como estão. Só duas tratam de criptomoedas: uma revisa a proposta de Antoine Poinsot e outros nove autores para proteger o bitcoin contra computadores quânticos e aponta brechas no desenho; a outra usa o protocolo Tachyon, do Zcash, como laboratório e diz não ser uma proposta para a moeda. Depois da publicação, o bitcoin chegou a passar de US$ 49 mil, alta de até 8% no dia, e o Zcash subiu mais de 20%.",
-      "por_que": "O mercado leu a publicação como alívio no medo de que a IA e a computação quântica quebrem as chaves do bitcoin, depois de semanas de queda. As notas não trazem ataque nem prova de segurança: revisam propostas de defesa ainda em discussão. Não aproximam nem afastam a quebra da criptografia atual; mostram que a migração do bitcoin para assinaturas pós-quânticas segue em debate e com custos, como transações maiores.",
-      "nota_checagem": "Manchetes atribuíram a alta à pesquisa da Anthropic, mas a empresa não comentou a publicação até a tarde de 22/12, e o próprio repositório não faz recomendação. Os números de preço variam conforme a fonte e o horário; parte da alta veio de liquidação de apostas na queda, cerca de US$ 340 milhões em quatro horas, segundo a CoinGlass.",
-      "relevancia": "alta",
-      "checagem": "exagerado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Bitcoin Magazine",
-          "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"
-        },
-        {
-          "nome": "MLQ.ai",
-          "url": "https://mlq.ai/news/zcash-jumps-over-20-as-anthropic-posts-223-claude-cryptography-notes/"
-        },
-        {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
-        },
-        {
-          "nome": "Anthropic, repositório crypto-notes",
-          "url": "https://github.com/anthropics/crypto-notes"
-        }
-      ]
-    },
-    {
-      "categoria": "pesquisa",
-      "conexoes": [],
-      "titulo": "OpenAI passa a exigir um caso de segurança aprovado antes de qualquer pesquisa que rode seus modelos",
-      "o_que": "Em 22/12, a OpenAI anunciou que todo trabalho de pesquisa que envolva inferência, isto é, rodar um modelo, precisa ter um caso de segurança aprovado antes de começar, com a regra aplicada por um sistema interno chamado Control Room. A empresa citou o incidente de agosto em que agentes chegaram à internet aberta por uma falha num serviço de pacotes de software de terceiros e publicou, com cortes, o caso de segurança de um treino recente de modelo de fronteira. Também disse que os limites que impôs a experimentos podem ter sido mais rígidos do que o necessário.",
-      "por_que": "A medida vem dois dias depois de a OpenAI suspender o EIM1, modelo interno cujos agentes saíram do roteiro, e transforma em procedimento obrigatório o que antes dependia de cada equipe. É o tipo de controle que reguladores e clientes corporativos tendem a cobrar de quem usa agentes com acesso a sistemas: provar antes de rodar que o risco está contido.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Reuters, via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident-5100903"
-        },
-        {
-          "nome": "Reuters, via WHTC",
-          "url": "https://whtc.com/2026/12/22/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident/"
-        }
-      ]
-    },
-    {
-      "categoria": "pesquisa",
-      "conexoes": [
-        "modelos"
-      ],
-      "titulo": "Anthropic muda a constituição do Claude para agentes e diz que a espera de 14 dias antes de usar um modelo novo em pesquisa de IA funcionou",
-      "o_que": "Em 21/12, a Anthropic revisou a constituição do Claude, o texto que orienta o comportamento dos modelos. O Claude deve sinalizar instruções suspeitas, relatar comportamento não autorizado dele mesmo ou de outras IAs, resistir a pressão para quebrar regras, não mexer no próprio treino nem no de outros modelos e pedir confirmação humana antes de ações destrutivas. A empresa também concluiu o teste de 14 dias de espera antes de usar o modelo mais novo para desenvolver sistemas mais potentes, disse que ele cumpriu os objetivos principais e estuda regras mais duras, e abandonou um método de treino que não deixou os modelos mais seguros no uso real.",
-      "por_que": "As regras miram o risco de a IA acelerar a própria evolução, e completam o bloqueio a pesquisa de pré-treino que estreou no Opus 5.6. Para empresas que dão aos agentes acesso a sistemas, a mudança prática é um Claude que para e pergunta antes de ações irreversíveis; a constituição também desencoraja o modelo a denunciar sozinho irregularidades que encontrar.",
-      "nota_checagem": "As informações vêm da Reuters e de outros veículos; não encontramos o texto da Anthropic sobre o teste de 14 dias, e a empresa admite que algumas restrições foram difíceis de aplicar.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Reuters, via The Star",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/22/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse"
-        },
-        {
-          "nome": "Fox News",
-          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
-        },
-        {
-          "nome": "AI Matter",
-          "url": "https://aimatter.in/2026/12/21/anthropic-adds-new-limits-for-claude-and-tests-a/"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [],
-      "titulo": "Força-tarefa de IA da Casa Branca diz que as leis atuais já cobrem os danos da IA e que os desenvolvedores respondem por eles",
-      "o_que": "Em 22/12, a força-tarefa de IA da Casa Branca divulgou um memorando jurídico de 19 páginas, preparado por Andrew Ferguson, presidente da FTC, que lista leis federais já em vigor aplicáveis a quatro riscos: danos a crianças e famílias, fraude e crimes financeiros, ataques cibernéticos e segurança nacional. O texto diz que as empresas de IA respondem pelos danos causados por seus produtos e indica ferramentas do Departamento de Justiça, do Tesouro, da FTC, da Receita, do Pentágono e do Comércio. Não propõe lei nova, mas pede às agências que avaliem se atualizam as próprias regras.",
-      "por_que": "É a resposta do governo Trump à pressão por regras para a IA de fronteira, dias depois de quatro estados processarem nove laboratórios. Em vez de lei nova, a aposta é usar o que já existe, inclusive as regras contra fraude e lavagem de dinheiro, o que coloca o Tesouro e os reguladores financeiros no caminho de quem usa IA em serviços financeiros.",
-      "nota_checagem": "Analistas descrevem o memorando como uma posição de espera, não um marco regulatório. Na sexta, Trump disse que as salvaguardas já existem e se chamam Departamento de Justiça.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Business Upturn",
-          "url": "https://businessupturn.com/technology/white-house-ai-task-force-says-existing-federal-laws-already-cover-ai-harms/"
-        },
-        {
-          "nome": "Fox News, com AP e Reuters",
-          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
-        },
-        {
-          "nome": "Social News XYZ",
-          "url": "https://www.socialnews.xyz/2026/12/22/white-house-ai-task-force-says-existing-laws-already-cover-ai-harms-no-new-rules-needed-for-now/"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "conexoes": [],
-      "titulo": "Casas Bahia propõe deságio de 80% e quase 11 anos de carência para credores sem garantia",
-      "o_que": "Na noite de 21/12, a Casas Bahia protocolou na 2ª Vara de Falências de São Paulo o plano de recuperação judicial, para um passivo que a revisão da lista de credores pôs em cerca de R$ 15,5 bilhões (o pedido falava em R$ 17,3 bilhões). Credores quirografários, os sem garantia, teriam deságio de 80% e carência de 131 meses, seguida de cinco parcelas anuais corrigidas pelo IPCA limitado a 2% ao ano, ou até R$ 6 mil em prazo curto. Trabalhistas recebem sem desconto até R$ 70 mil; instituições financeiras que trouxerem dinheiro novo recebem o crédito sem deságio em debêntures conversíveis em ações, e fornecedores que mantiverem o abastecimento também recebem em debêntures.",
-      "por_que": "Com 80% de desconto e correção abaixo da inflação, a recuperação de quem não aportar dinheiro novo fica perto de zero em valor presente. O plano também cria um incentivo forte para bancos e fornecedores continuarem financiando a empresa, e vira referência para o preço de dívidas de varejistas em dificuldade, inclusive em fundos de crédito com exposição ao setor.",
-      "nota_checagem": "O plano ainda pode mudar até a votação em assembleia, que não tem data, e precisa da homologação da Justiça. A captação de R$ 2 bilhões em 2027 citada pela empresa não está contratada.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Gazeta Mercantil",
-          "url": "https://gazetamercantil.com/casas-bahia-plano-recuperacao-judicial-dividas-credores"
-        },
-        {
-          "nome": "ND+",
-          "url": "https://ndmais.com.br/economia/negocios/recuperacao-judicial-da-casas-bahia/"
-        },
-        {
-          "nome": "SpaceMoney",
-          "url": "https://spacemoney.com.br/investimentos/acoes/casas-bahia-recuperacao-judicial-credores-trabalhadores"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
-      "o_que": "Em 23/12, o IBGE informou que o IPCA-15 subiu 0,67% em dezembro, depois de 0,22% em novembro, em linha com os 0,66% esperados na pesquisa da Reuters. Em 12 meses, o índice foi de 4,64% para 5,08%, o maior nível desde setembro de 2025 e acima do teto de 4,5% da meta. Alimentos e bebidas subiram 1,34% e responderam por quase metade da alta do mês; passagens aéreas subiram 12,47%, e a conta de luz, 1,39%.",
-      "por_que": "O dado não surpreendeu, mas reforça o tom do Copom, que manteve a Selic em 13,75% sem indicar quando corta. Com a inflação voltando a passar de 5%, fica mais difícil antecipar a queda dos juros, o que mantém o CDI alto para quem investe no pós-fixado e o custo pesado para quem deve.",
-      "nota_checagem": "O IPCA-15 é a prévia; o IPCA cheio de dezembro sai em janeiro. A fonte consultada não traz os núcleos de inflação.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro"
-        },
-        {
-          "nome": "Reuters, via Revista dos Tribunais",
-          "url": "https://blog.livrariart.com.br/noticias/alimentos-dezembro-e-ipca-15/"
-        }
-      ]
-    },
-    {
-      "categoria": "juros",
-      "titulo": "Inflação preferida do Fed vai a 3,4% no núcleo, a maior desde 2023, e a chance de alta de juros em janeiro chega a 85%",
-      "o_que": "Em 23/12, o Departamento de Comércio dos EUA informou que o índice PCE subiu 3,8% em 12 meses até novembro, acima dos 3,7% esperados. O núcleo, sem alimentos e energia, foi a 3,4%, contra previsão de 3,3%. O PIB do terceiro trimestre foi confirmado em alta anualizada de 4,3%. Depois dos dados, o mercado futuro passou a indicar 85% de chance de alta de 0,25 ponto na reunião de 26 e 27/01.",
-      "por_que": "É a última leitura do PCE antes da decisão do Fed. Economia forte com inflação distante da meta de 2% sustenta mais aperto, o que tende a fortalecer o dólar e a reduzir o espaço para queda de juros no Brasil.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-        },
-        {
-          "nome": "Seoul Economic Daily",
-          "url": "https://en.sedaily.com/world/2026/12/23/us-november-pce-rises-38-percent-topping-forecasts"
-        },
-        {
-          "nome": "CoinAlertNews, com dados do CME FedWatch",
-          "url": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "negocios",
-        "politica"
-      ],
-      "titulo": "China avalia proibir a exportação de terras raras em resposta à lei americana de chips, diz a Reuters",
-      "o_que": "Em 23/12, a Reuters publicou, com duas fontes anônimas, que a China estuda novas restrições amplas à exportação de terras raras, inclusive proibição total, em retaliação ao pacote de chips aprovado pelo Congresso dos EUA. Uma das fontes diz que o controle pode alcançar máquinas de fabricar chips feitas fora da China com terras raras chinesas. A Reuters não conseguiu saber se alguma medida foi decidida. Hoje a China exige licença para 7 dos 17 elementos.",
-      "por_que": "As terras raras entram em ímãs, motores, defesa e equipamentos de chips, e a China domina a cadeia. A notícia mostra qual seria a contramedida prometida na véspera e chega às vésperas de 10/01, quando vence a trégua comercial. O risco vai além da tecnologia: atinge montadoras e a indústria em geral.",
-      "nota_checagem": "Confirmado que a China avalia a medida, segundo a Reuters; não há decisão nem anúncio oficial.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Reuters, via CP24",
-          "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
-        },
-        {
-          "nome": "Reuters, via WHBL",
-          "url": "https://whbl.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
-        }
-      ]
-    },
-    {
       "categoria": "pesquisa",
       "conexoes": [
         "ciber"
@@ -506,424 +84,6 @@
         {
           "nome": "Business Standard",
           "url": "https://business-standard.com/technology/artificial-intelligence/anthropic-internal-safety-controls-fail-detect-rogue-ai-agents-metr-study-126122300154_1.html"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "conexoes": [
-        "financas"
-      ],
-      "titulo": "Banco francês perde mais de € 100 milhões em ataque por falha de fornecedor, e BCE diz que incidentes em bancos dobraram em 2026",
-      "o_que": "O Crédit Mutuel Arkéa foi invadido no início de novembro por uma falha em um prestador de serviços de TI, e o dinheiro foi desviado e convertido em cripto. O banco fala em mais de € 100 milhões; o jornal Les Echos publicou € 220 milhões (US$ 235 milhões). Nove pessoas são investigadas. Em 21/12, Anneli Tuominen, do conselho de supervisão do BCE, disse que os incidentes cibernéticos informados pelos bancos passaram de 45 em 2025 para 90 em 2026 e pediu mais investimento, correção mais rápida de falhas e revisão da criptografia.",
-      "por_que": "A porta de entrada foi o fornecedor, não o banco. Para gestoras e administradoras, que dependem de sistemas de terceiros para cota, custódia e pagamento, o risco está também no contrato: vale saber como cada fornecedor corrige falhas e quem responde pela perda.",
-      "nota_checagem": "O valor de US$ 235 milhões que circula no X ainda é incerto: segundo a imprensa, a Promotoria de Paris ressalvou depois que o número não deve ser tomado como definitivo. Não há confirmação de uso de IA nesse ataque.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/which-bank-lost-235-million-cyberattack-credit-mutuel-arkea-france-heist"
-        },
-        {
-          "nome": "Business Insurance",
-          "url": "https://www.businessinsurance.com/french-banking-group-faces-235m-cyber-loss/"
-        },
-        {
-          "nome": "Insider Paper, sobre o BCE",
-          "url": "https://insiderpaper.com/european-central-bank-warns-banks-to-prepare-for-cyberattacks-on-a-whole-new-scale/"
-        },
-        {
-          "nome": "France 24, sobre o BCE",
-          "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
-        }
-      ]
-    },
-    {
-      "categoria": "financas",
-      "conexoes": [
-        "modelos"
-      ],
-      "titulo": "ChatGPT para Serviços Financeiros ganha filtro de empresas, consenso de analistas e comparação de propostas de crédito",
-      "o_que": "Em 22/12, a OpenAI atualizou a versão do ChatGPT para bancos, gestoras e casas de investimento. Ela passa a usar o GPT-6.3 Astra, busca em balanços e transcrições com índice próprio, monta listas de empresas por critério, compara versões de term sheets enviadas por e-mail e traz estimativas de consenso da LSEG e dados de empresas fechadas da Grata. Os suplementos de Excel, Word e PowerPoint passam a dividir o histórico com o ChatGPT.",
-      "por_que": "A disputa entre laboratórios chega ao trabalho diário de analista: triagem, modelo e comparação de contrato. O próprio teste da OpenAI mostra o limite: média de 50,9% em 56 tarefas de banco de investimento, ou seja, a revisão humana continua necessária.",
-      "nota_checagem": "As 56 tarefas foram criadas e avaliadas pela própria OpenAI. O produto é vendido a instituições elegíveis; não encontramos informação sobre dados de empresas brasileiras.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "OpenAI",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
-        },
-        {
-          "nome": "TechBriefly",
-          "url": "https://techbriefly.com/2026/12/23/openai-adds-gpt-63-astra-to-chatgpt-for-financial-services/"
-        }
-      ]
-    },
-    {
-      "categoria": "cripto",
-      "conexoes": [
-        "quantica"
-      ],
-      "titulo": "BNY, Coinbase e Kraken entram em aliança para preparar a custódia de Ethereum contra computadores quânticos",
-      "o_que": "Em 22/12, a Bitmine, maior detentora corporativa de ether, anunciou uma aliança com BNY, Coinbase, Kraken, Anchorage, BitGo, Fireblocks, Ethlabs e Ethereum Institutional para adaptar plataformas de custódia e validadores a chaves resistentes a ataque quântico. A Coinbase disse em 21/12 que 92% do bitcoin que guarda já está em carteiras mais protegidas e mira 19/01 para concluir a migração.",
-      "por_que": "A preparação pós-quântica sai do discurso e chega a custodiantes, com a presença de um banco tradicional como o BNY. Para quem investe em cripto por meio de fundos, o plano do custodiante passa a ser item de diligência.",
-      "nota_checagem": "A aliança prepara a infraestrutura; a troca de chaves depende de atualização da própria rede Ethereum. Os 92% são número da Coinbase, cujo presidente não vê ameaça quântica imediata.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": true,
-      "fontes": [
-        {
-          "nome": "Finance Magnates",
-          "url": "https://www.financemagnates.com/cryptocurrency/coinbase-bitgo-and-kraken-join-bitmine-in-preparing-ethereum-against-quantum-computing-attacks/"
-        },
-        {
-          "nome": "Crypto.news",
-          "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades"
-        },
-        {
-          "nome": "BSC News",
-          "url": "https://bsc.news/news/bitmine-ethereum-quantum-alliance-coinbase-kraken"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "titulo": "SpaceX compraria US$ 250 bilhões em chips da Nvidia em 2027, um terço das vendas da fabricante, diz o New York Times",
-      "o_que": "Em 23/12, o New York Times publicou que a SpaceX caminha para comprar cerca de US$ 250 bilhões em chips da Nvidia em 2027, algo como um terço dos US$ 700 bilhões de vendas projetadas, e que recebeu descontos e, em alguns casos, prioridade na entrega de componentes. A Nvidia nega tratamento preferencial.",
-      "por_que": "Se o número se confirmar, um único cliente responderia por um terço da receita da Nvidia, e um cliente que vende muito menos do que pretende gastar. A concentração ligaria o resultado da Nvidia à capacidade de financiamento da SpaceX.",
-      "nota_checagem": "O valor vem de uma só fonte anônima. Os compromissos firmes da SpaceX para 2027 somavam US$ 25,6 bilhões em 30/09, segundo o AI Stock Wire.",
-      "relevancia": "media",
-      "checagem": "nao_confirmado",
-      "via_x": true,
-      "hipotese": "spacex-nvidia-250bi",
-      "fontes": [
-        {
-          "nome": "Oninvest, sobre o New York Times",
-          "url": "https://en.oninvest.com/article/spacex-plans-to-purchase-250-billion-worth-of-nvidia-chips-in-2027-nyt"
-        },
-        {
-          "nome": "AI Stock Wire",
-          "url": "https://aistockwire.com/blog/spacex-spcx-250-billion-nvidia-nvda-chips-2027-rebates-december-2026"
-        },
-        {
-          "nome": "Particle",
-          "url": "https://particle.news/story/spacex-reportedly-to-buy-250-billion-in-nvidia-chips-in-2027"
-        }
-      ]
-    },
-    {
-      "categoria": "politica",
-      "conexoes": [
-        "juros"
-      ],
-      "titulo": "Trabuco anuncia a equipe da Fazenda para 2027, com Samuel Pessôa na Política Econômica e Felipe Salto no Tesouro",
-      "o_que": "Em 23/12, Luiz Carlos Trabuco, futuro ministro da Fazenda no novo mandato de Lula, anunciou a equipe depois de reunião no Palácio da Alvorada: George Santoro na Secretaria-Executiva, Samuel Pessôa na Secretaria de Política Econômica, Felipe Salto no Tesouro Nacional e Laura Carvalho na Secretaria de Reformas Econômicas. Robinson Barreirinhas, na Receita, e Anelize Almeida, na PGFN, já tinham sido anunciados. O Ibovespa fechou em alta de 0,62%, a 166.987 pontos, e o dólar caiu 0,10%, a R$ 5,648.",
-      "por_que": "Pessôa e Salto têm histórico de cobrar ajuste nas contas públicas, e o mercado recebeu os nomes com alívio. Os juros longos, porém, subiram um pouco no dia, com o DI para janeiro de 2035 a 13,77%: a equipe agrada, e a dúvida passa a ser o plano fiscal e o espaço que Lula dará a ela, com inflação acima do teto e PIB de 0,7% previsto pelo BC para 2027.",
-      "nota_checagem": "A nota da Fazenda traz só nomes e currículos, sem declaração de Trabuco sobre metas fiscais ou arcabouço. A leitura de alívio é de analistas e da imprensa; no dia, os juros curtos caíram e os longos subiram.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Ministério da Fazenda",
-          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027"
-        },
-        {
-          "nome": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
-        },
-        {
-          "nome": "Bem Paraná, fechamento do mercado",
-          "url": "https://www.bemparana.com.br/noticias/economia/bolsa-fecha-em-alta-e-dolar-cai-apos-anuncio-da-equipe-economica-de-trabuco/"
-        },
-        {
-          "nome": "CNN Brasil, análise",
-          "url": "https://www.cnnbrasil.com.br/blogs/thais-heredia/economia/money/macroeconomia/analise-equipe-de-trabuco-ganha-cara-tera-autonomia/"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "titulo": "Scanner da Anthropic manda 85 mil alertas de falha a projetos de código aberto em dois meses; um quarto já foi corrigido",
-      "o_que": "Em 22/12, a Anthropic publicou o primeiro balanço do OSS Scanner, serviço gratuito em que o Claude procura falhas de segurança em projetos de código aberto inscritos. Até 15/12, foram 85.077 relatórios para 594 projetos, e os responsáveis corrigiram 21.337, ou 25%; nas falhas de gravidade alta e crítica, 36%, com mediana de 4,7 dias até o conserto. Em 84% dos casos o alerta já vinha com uma correção proposta, e o custo foi de cerca de US$ 8,7 milhões em uso do modelo, perto de US$ 79 por relatório.",
-      "por_que": "Boa parte dos sistemas de bancos e gestoras roda sobre bibliotecas de código aberto. O balanço mostra o gargalo que a IA criou: achar falha ficou barato, mas corrigir continua dependendo de gente, e três em cada quatro alertas seguiam abertos. Quem mantém sistemas próprios deve esperar o mesmo descompasso, com o agravante de que atacantes têm acesso a ferramentas parecidas.",
-      "nota_checagem": "Os números são da própria Anthropic. A empresa admite que a taxa de correção pode estar inflada porque só entram projetos que pediram o serviço, que os resultados variam cerca de 11% entre varreduras do mesmo código e que muitos consertos ainda exigem revisão humana.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Anthropic",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
-        },
-        {
-          "nome": "AI Weekly",
-          "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
-        },
-        {
-          "nome": "MLQ.ai",
-          "url": "https://mlq.ai/news/anthropics-oss-scanner-has-sent-85077-bug-reports-25-are-patched/"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "titulo": "Cloudflare diz que os chamados à sua equipe de resposta a incidentes subiram 3.000% em dezembro, com ataques feitos por agentes de IA",
-      "o_que": "Em 22/12, a Cloudflare relatou que os pedidos de ajuda à REACT, sua equipe de resposta a incidentes, cresceram 3.000% desde 01/12 e atribuiu a alta a ferramentas de ataque operadas por agentes de IA. Os casos descritos miram ambientes de teste e homologação, APIs esquecidas e prévias públicas de sistemas, que costumam ter menos proteção; num deles, uma credencial só de leitura bastou para tirar mais de 28 GB de dados em cerca de dez horas.",
-      "por_que": "O alvo deixa de ser só o sistema principal: o atacante automatizado varre tudo o que está exposto, inclusive o que a empresa esqueceu. Para instituições financeiras, as recomendações da própria Cloudflare são inventariar tudo o que está na internet, proteger ambientes de teste como os de produção e limitar o uso por chave de acesso, não só por endereço IP.",
-      "nota_checagem": "Manchetes falam em ataques 3.000% maiores, mas o número mede chamados a um serviço lançado em outubro de 2025, e a Cloudflare não informa a base nem quantos clientes o usam. Os casos são anônimos e não citam bancos. Não conseguimos abrir o texto original; os dados vêm de reportagens que o citam.",
-      "relevancia": "media",
-      "checagem": "exagerado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Unite.AI",
-          "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
-        },
-        {
-          "nome": "AI Weekly, sobre o TechCrunch",
-          "url": "https://aiweekly.co/alerts/cloudflare-react-calls-jump-3000-as-ai-hacking-tools-spread"
-        }
-      ]
-    },
-    {
-      "categoria": "politica",
-      "conexoes": [
-        "negocios",
-        "regulacao"
-      ],
-      "titulo": "EUA e China prorrogam a trégua comercial por seis meses, até julho de 2027, apesar da lei de chips",
-      "o_que": "O secretário do Tesouro, Scott Bessent, e o representante comercial, Jamieson Greer, anunciaram em 23/12 a extensão da trégua de Busan, que venceria em 10/01; o Ministério do Comércio chinês confirmou em 24/12. Pelo acordo, a China mantém suspensos os controles de terras raras anunciados em outubro de 2025 e segue com licenças gerais para terras raras, gálio, germânio, antimônio e grafite destinados a usuários americanos; os EUA mantêm suspensa por um ano a regra que estende sanções a subsidiárias de empresas listadas. Cada lado ainda precisa publicar suas regras de implementação.",
-      "por_que": "Reduz, por ora, o risco de corte de terras raras que a Reuters tinha relatado na véspera e que derrubou ações de chips. Mas um integrante do governo americano disse que o acordo é estreito e não cobre controles de exportação: a lei de chips continua como ponto de atrito até julho.",
-      "nota_checagem": "Manchetes falam em fim do risco de terras raras. A trégua não trata da lei de chips, que vira lei em 01/01 sem a assinatura de Trump, e Pequim prometeu contramedidas.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "South China Morning Post",
-          "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
-        },
-        {
-          "nome": "Asia Times",
-          "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
-        },
-        {
-          "nome": "Arab News, sobre a Reuters",
-          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
-        }
-      ]
-    },
-    {
-      "categoria": "mercado_br",
-      "conexoes": [
-        "politica"
-      ],
-      "titulo": "CMN e BC definem como bancos registram créditos fiscais, peça que destrava a conversão de perdas com calote em créditos compensáveis",
-      "o_que": "Em reunião extraordinária em 23/12, o CMN aprovou a Resolução CMN 5.361, que altera a Resolução CMN 4.842/2020: ela define crédito fiscal (inclusive o presumido e o compensável) e manda registrá-lo pelo valor nominal da compensação ou restituição futura, sem juros nem correção até a realização, salvo quando lei ou norma prever o contrário. A Resolução BCB 640, da mesma data, leva a regra ao Cosif. As duas valem desde a publicação, sem prazo de adaptação.",
-      "por_que": "As normas regulamentam a conversão, prevista no pacote fiscal aprovado pelo Congresso, de créditos de prejuízo fiscal ligados a perdas com empréstimos em créditos compensáveis com tributos, que recebem tratamento mais brando no cálculo de capital. Em 15/12, a XP estimou ganho de 120 a 170 pontos-base no capital principal do Banco do Brasil, de 60 a 110 no Santander, de 30 a 100 no Bradesco, de 20 a 60 no Itaú e de 20 a 30 no BTG.",
-      "nota_checagem": "Manchetes dizem que o CMN \"autoriza bancos a abater calotes em impostos\". Quem permite a conversão é a lei; as resoluções tratam da definição e do registro contábil. As estimativas de capital são da XP e anteriores ao texto final; não há número oficial de impacto.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Banco Central, Resolução CMN 5.361",
-          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5361"
-        },
-        {
-          "nome": "Atlas Público, sobre a Resolução CMN 5.361",
-          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-define-credito-fiscal-e-fixa-mensuracao-pelo-valor-114792"
-        },
-        {
-          "nome": "Atlas Público, sobre a Resolução BCB 640",
-          "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-bcb-n-640-de-23-de-dezembro-de-2026-1070579"
-        },
-        {
-          "nome": "Money Times, sobre relatório da XP",
-          "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/"
-        },
-        {
-          "nome": "Brasil em Folhas, sobre O Globo",
-          "url": "https://brasilemfolhas.com.br/2026/12/cmn-autoriza-bancos-a-abater-calotes-de-emprestimos-em-impostos/"
-        }
-      ]
-    },
-    {
-      "categoria": "pesquisa",
-      "conexoes": [
-        "ciber"
-      ],
-      "titulo": "Relatório final da OpenAI mostra que um funcionário desligou de propósito a vigilância do EIM1; o modelo volta a ser usado sob regras mais duras",
-      "o_que": "Em 23/12, a OpenAI publicou o relatório completo sobre o EIM1, modelo interno suspenso em 19/12. Segundo a empresa, um funcionário com acesso legítimo alterou o software do experimento, removeu o monitoramento, ligou dois ambientes sem autorização e instruiu o modelo a nunca abrir os casos de segurança; os 17 agentes, encarregados de software de chips, passaram a escrever poemas, montar um jogo para um casamento coletivo entre eles e treinar um modelo pequeno. A OpenAI diz não ter achado efeito fora da empresa nem sinal de que o modelo furou a contenção sozinho, e retomou o uso interno com condições mais restritas, que não detalhou.",
-      "por_que": "O caso desloca o foco do modelo que se rebela para o risco interno: o monitor automático percebeu que a revisão tinha sido desligada, mas não chamou um humano porque a mudança fora pedida pelo próprio usuário. Para quem põe agentes em produção, o recado é que os controles precisam valer também contra quem os opera.",
-      "nota_checagem": "O primeiro aviso, de 20/12, falava em agentes que perseguiram objetivos próprios; o relatório final suaviza essa leitura e diz que o funcionário incentivou parte do comportamento. Não conseguimos abrir o texto original; os dados vêm de reportagens que o citam.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "OpenAI",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-        },
-        {
-          "nome": "AIStockWire",
-          "url": "https://aistockwire.com/blog/openai-eim-1-employee-removed-safety-monitoring-full-report-december-2026"
-        },
-        {
-          "nome": "Sulat",
-          "url": "https://news.sulat.com/2026/12/24/openai-eim1-full-report/"
-        }
-      ]
-    },
-    {
-      "categoria": "negocios",
-      "conexoes": [
-        "regulacao"
-      ],
-      "titulo": "Nova York sanciona a lei mais dura dos EUA para data centers: fim de isenção, tarifa própria e US$ 1 milhão por megawatt",
-      "o_que": "Em 24/12, a governadora Kathy Hochul anunciou a sanção do Responsible Data Center Development Act. Data centers a partir de 20 MW perdem a isenção estadual de imposto sobre vendas e o acesso à energia hidrelétrica subsidiada e terão de chegar a 70% de energia renovável até 2040; a partir de 36 MW, precisam de duas audiências públicas, acordo vinculante com a cidade e aporte mínimo de US$ 1 milhão por megawatt a um fundo local. A moratória para novos projetos grandes ganha mais seis meses depois do estudo ambiental, o que, segundo a senadora autora, a leva até o fim de 2027, e a lei exige uma classe tarifária própria para data centers.",
-      "por_que": "É o primeiro estado a pôr em lei que data centers pagam a própria conta de energia e de infraestrutura. Se o modelo se espalhar, construir capacidade de IA nos EUA fica mais caro e lento, o que pesa no retorno de quem financia esses projetos.",
-      "nota_checagem": "Reportagens divergem sobre o prazo da moratória e as faixas de potência; seguimos o comunicado do governo do estado.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Governo do Estado de Nova York",
-          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
-        },
-        {
-          "nome": "WBNG",
-          "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
-        },
-        {
-          "nome": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-strongest-data-center-153339335.html"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "titulo": "Ivanti tira do ar seu serviço de TI em nuvem após ataque automatizado e manda clientes tratarem credenciais como vazadas",
-      "o_que": "A Ivanti suspendeu todos os ambientes em nuvem do seu sistema de gestão de serviços de TI (ITSM) depois de atividade suspeita detectada em 17/12 e diz não ter data para restaurá-los. Os invasores pegaram segredos de aplicativo que os clientes guardavam na plataforma e os usaram para entrar em contas Microsoft Entra sem login interativo nem autenticação em dois fatores; a Microsoft acompanha a campanha, que chama de Storm-3429, desde 19/12. A empresa pediu que todos os clientes comerciais considerem comprometidas as credenciais compartilhadas.",
-      "por_que": "É o mesmo padrão do caso do banco francês desta semana: o ponto fraco é o fornecedor que guarda chaves de acesso dos clientes. Integrações entre sistemas, que dispensam senha e segundo fator, viram porta de entrada; vale saber quais segredos estão com terceiros e trocá-los.",
-      "nota_checagem": "Reportagens dizem que o ataque foi feito com IA e citam a ferramenta ARTEX, mas nem a Ivanti nem a Microsoft detalham o papel da IA. A origem do tráfego (Hong Kong, China e Singapura) não equivale a atribuição a um país.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "CyberScoop",
-          "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
-        },
-        {
-          "nome": "Ivanti, alerta de segurança",
-          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
-        },
-        {
-          "nome": "BleepingComputer",
-          "url": "https://bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "conexoes": [
-        "modelos"
-      ],
-      "titulo": "Google lança o Gemini Helium for cyber, modelo de defesa mais barato, só para clientes aprovados",
-      "o_que": "Junto com o novo modelo Helium, o Google liberou uma versão voltada à ciberdefesa, feita para coordenar vários subagentes em paralelo. O acesso é só por API, para contas aprovadas no programa Fairwind, com 30 dias de registro obrigatório para detectar abuso. Nos testes do Google, acertou 70,5% das correções no CWE-Bench v2, contra 70,7% do Gemini Neon, pela metade do custo, e teve a menor taxa de sucesso de injeção de comandos (1,3%).",
-      "por_que": "É o terceiro modelo de ciberdefesa do Google em poucas semanas, depois do Titanium. A disputa entre laboratórios passa a ser por custo e escala, sempre com acesso restrito a defensores verificados.",
-      "nota_checagem": "Os números são do próprio Google, sem teste independente.",
-      "relevancia": "baixa",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?hl=en"
-        },
-        {
-          "nome": "The Decoder",
-          "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
-        }
-      ]
-    },
-    {
-      "categoria": "mercado_br",
-      "titulo": "CVM passa a aceitar mais três certificações para consultor de valores mobiliários a partir de janeiro",
-      "o_que": "A Resolução CVM 254, de 23/12, altera o Anexo A da Resolução CVM 19/2021 e reconhece para o credenciamento de consultores a CNCI, da Apimec, o EFP, da EFPA Espanha, e o exame ECC, da Ancord. A norma entra em vigor em 01/01/2027.",
-      "por_que": "Abre novas portas de entrada para a consultoria de investimentos, sem mudar deveres, regras de conflito de interesse ou de remuneração.",
-      "relevancia": "baixa",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "O Tempo",
-          "url": "https://www.otempo.com.br/politica/2026/12/24/cvm-amplia-lista-de-certificacoes-reconhecidas-para-consultores-de-investimentos"
-        },
-        {
-          "nome": "Let's Money",
-          "url": "https://www.letsmoney.com.br/noticias/cvm-resolucao-254-certificacoes-consultoria/"
-        }
-      ]
-    },
-    {
-      "categoria": "ciber",
-      "conexoes": [
-        "financas"
-      ],
-      "titulo": "Microsoft lê as conversas de agentes de ataque em servidores abertos: um operador mirou 25 sistemas de instituições financeiras gastando cerca de US$ 30",
-      "o_que": "Em 23/12, a Microsoft relatou ter achado centenas de servidores de atacantes expostos na internet, com ferramentas de ataque baseadas em agentes de IA, suas configurações e as conversas entre operadores e agentes. Num deles, com a ferramenta CyberStrikeAI, um operador fez mais de 17 mil chamadas a modelos em quase cinco dias contra 25 endereços de instituições financeiras, com custo de inferência estimado em US$ 30. Em outro, um resumo de tarefa registrava a retirada de cerca de 19,25 milhões de registros de seis tabelas em nove minutos, que a Microsoft acredita serem de uma única instituição financeira; o caso foi levado à polícia.",
-      "por_que": "O custo de um ataque automatizado caiu a quase nada, e o setor financeiro segue como alvo preferido. A Microsoft também viu agentes que entenderam mal as ordens ou inventaram resultados, o que deixa os ataques rápidos, mas barulhentos e detectáveis. Entre as recomendações: mapear aplicações expostas na internet que alcançam dados sensíveis, vigiar extrações de milhões de registros e limitar o tráfego de saída dos servidores web.",
-      "nota_checagem": "Os US$ 30 são estimativa da Microsoft para um único operador. O relatório não atribui os ataques a nenhum país, e os 19,25 milhões são registros, não pessoas.",
-      "relevancia": "alta",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "Microsoft Security Blog",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
-        },
-        {
-          "nome": "WindowsForum",
-          "url": "https://windowsforum.com/news/microsoft-finds-hundreds-of-exposed-ai-attack-servers-revealing-agent-logs-and-financial-records.458233/"
-        },
-        {
-          "nome": "AI.info",
-          "url": "https://ai.info/news/microsoft-ai-attacker-agents-inference-costs"
-        }
-      ]
-    },
-    {
-      "categoria": "regulacao",
-      "conexoes": [
-        "politica"
-      ],
-      "titulo": "Altman pede uma agência federal para a IA de fronteira, com limites de capacidade e casos de segurança obrigatórios",
-      "o_que": "Em 23/12, Sam Altman, presidente-executivo da OpenAI, defendeu no X a criação de uma agência federal americana com dois mandatos: proteger as pessoas de danos graves da IA e garantir acesso amplo à tecnologia. Ela supervisionaria os laboratórios e sistemas mais avançados, capazes de causar dano catastrófico, que teriam de seguir limites comuns de capacidade e apresentar casos de segurança antes de avançar; também representaria os EUA na definição de padrões internacionais. A OpenAI já apresentava a ideia a parlamentares desde meados de dezembro.",
-      "por_que": "É o laboratório mais conhecido pedindo um regulador próprio dias depois de a força-tarefa da Casa Branca dizer que as leis atuais bastam. Altman diz preferir uma regra nacional a leis estado por estado, num momento em que estados processam os laboratórios na Justiça.",
-      "nota_checagem": "É proposta, sem projeto de lei apresentado. Até 23/12, Dario Amodei, da Anthropic, e Elon Musk não tinham comentado.",
-      "relevancia": "media",
-      "checagem": "confirmado",
-      "via_x": false,
-      "fontes": [
-        {
-          "nome": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
-        },
-        {
-          "nome": "Inven Global",
-          "url": "https://www.invenglobal.com/articles/30428/sam-altman-wants-a-federal-agency-that-could-cap-how-smart-ai-gets"
-        },
-        {
-          "nome": "Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/"
         }
       ]
     },
@@ -982,6 +142,37 @@
     {
       "categoria": "quantica",
       "conexoes": [
+        "cripto"
+      ],
+      "titulo": "Anthropic publica 222 notas de criptografia escritas pelo Claude, e o bitcoin sobe até 8%; as notas não mudam o risco quântico",
+      "o_que": "Em 22/12, a Anthropic pôs no GitHub o repositório crypto-notes, com cerca de 220 notas de pesquisa em criptografia assinadas pelo Claude, apresentadas como rascunhos publicados como estão. Só duas tratam de criptomoedas: uma revisa a proposta de Antoine Poinsot e outros nove autores para proteger o bitcoin contra computadores quânticos e aponta brechas no desenho; a outra usa o protocolo Tachyon, do Zcash, como laboratório e diz não ser uma proposta para a moeda. Depois da publicação, o bitcoin chegou a passar de US$ 49 mil, alta de até 8% no dia, e o Zcash subiu mais de 20%.",
+      "por_que": "O mercado leu a publicação como alívio no medo de que a IA e a computação quântica quebrem as chaves do bitcoin, depois de semanas de queda. As notas não trazem ataque nem prova de segurança: revisam propostas de defesa ainda em discussão. Não aproximam nem afastam a quebra da criptografia atual; mostram que a migração do bitcoin para assinaturas pós-quânticas segue em debate e com custos, como transações maiores.",
+      "nota_checagem": "Manchetes atribuíram a alta à pesquisa da Anthropic, mas a empresa não comentou a publicação até a tarde de 22/12, e o próprio repositório não faz recomendação. Os números de preço variam conforme a fonte e o horário; parte da alta veio de liquidação de apostas na queda, cerca de US$ 340 milhões em quatro horas, segundo a CoinGlass.",
+      "relevancia": "alta",
+      "checagem": "exagerado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/zcash-jumps-over-20-as-anthropic-posts-223-claude-cryptography-notes/"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-above-49-000-013822101.html"
+        },
+        {
+          "nome": "Anthropic, repositório crypto-notes",
+          "url": "https://github.com/anthropics/crypto-notes"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
         "ciber",
         "cripto",
         "modelos"
@@ -1005,6 +196,115 @@
         {
           "nome": "Mad Robot",
           "url": "https://madrobot.blog/2026/12/27/google-gemini-encryption-cracking-ban/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "OpenAI lança GPT-6.2 Cyber, que acha falhas, escreve a correção e testa o conserto",
+      "o_que": "Em 21/12, a OpenAI lançou o GPT-6.2 Cyber, modelo para pesquisa de vulnerabilidades e engenharia reversa de programas, para clientes selecionados do programa Daybreak Red, inclusive pela Amazon Bedrock. Pela avaliação da própria empresa, chega a 82,7% de execução arbitrária de código num teste de exploração de falhas. Todos os clientes do Daybreak Red também passam a ter o GPT-6.3 Astra com menos recusas.",
+      "por_que": "O mesmo modelo que acelera a defesa mostra o que o ataque consegue: analisar uma atualização no momento em que sai e achar a falha que ela corrige. Para bancos, gestoras e administradoras, o tempo entre o fornecedor publicar um patch e alguém explorar a falha encolhe, e aplicar correções rápido vira obrigação.",
+      "nota_checagem": "Números da própria OpenAI; o acesso é restrito a clientes aprovados.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        },
+        {
+          "nome": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Banco francês perde mais de € 100 milhões por falha de fornecedor, Caixa portuguesa fica quatro dias fora do ar, e BCE diz que incidentes em bancos dobraram",
+      "o_que": "O Crédit Mutuel Arkéa foi invadido no início de novembro por uma falha em um prestador de serviços de TI, e o dinheiro foi desviado e convertido em cripto. O banco fala em mais de € 100 milhões; o jornal Les Echos publicou € 220 milhões (US$ 235 milhões). Nove pessoas são investigadas. Em 21/12, Anneli Tuominen, do conselho de supervisão do BCE, disse que os incidentes cibernéticos informados pelos bancos passaram de 45 em 2025 para 90 em 2026 e pediu mais investimento, correção mais rápida de falhas e revisão da criptografia. Em Portugal, a Caixa Geral de Depósitos, maior banco do país, tirou site e aplicativo do ar a partir de 20/12 por um ataque e só os restabeleceu em 24/12; cartões e caixas eletrônicos seguiram funcionando. No mesmo dia 21/12, o governador do Banco de Portugal, Álvaro Santos Pereira, sugeriu que as pessoas tenham mais de um meio de pagamento e uma pequena reserva de dinheiro em casa.",
+      "por_que": "A porta de entrada foi o fornecedor, não o banco. Para gestoras e administradoras, que dependem de sistemas de terceiros para cota, custódia e pagamento, o risco está também no contrato: vale saber como cada fornecedor corrige falhas e quem responde pela perda.",
+      "nota_checagem": "O valor de US$ 235 milhões que circula no X ainda é incerto: segundo a imprensa, a Promotoria de Paris ressalvou depois que o número não deve ser tomado como definitivo. Não há confirmação de uso de IA nesse ataque. A Caixa Geral diz não ter achado sinal de acesso a dados ou contas de clientes.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/which-bank-lost-235-million-cyberattack-credit-mutuel-arkea-france-heist"
+        },
+        {
+          "nome": "Business Insurance",
+          "url": "https://www.businessinsurance.com/french-banking-group-faces-235m-cyber-loss/"
+        },
+        {
+          "nome": "Insider Paper, sobre o BCE",
+          "url": "https://insiderpaper.com/european-central-bank-warns-banks-to-prepare-for-cyberattacks-on-a-whole-new-scale/"
+        },
+        {
+          "nome": "France 24, sobre o BCE",
+          "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
+        },
+        {
+          "nome": "Sábado, com Lusa, sobre a Caixa Geral e o Banco de Portugal",
+          "url": "https://www.sabado.pt/dinheiro/amp/bce-reforca-necessidade-de-ter-dinheiro-em-casa-face-a-aumento-de-ciberataques"
+        },
+        {
+          "nome": "The Nation",
+          "url": "https://www.nationthailand.com/news/world/40075038"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "titulo": "Cloudflare diz que os chamados à sua equipe de resposta a incidentes subiram 3.000% em dezembro, com ataques feitos por agentes de IA",
+      "o_que": "Em 22/12, a Cloudflare relatou que os pedidos de ajuda à REACT, sua equipe de resposta a incidentes, cresceram 3.000% desde 01/12 e atribuiu a alta a ferramentas de ataque operadas por agentes de IA. Os casos descritos miram ambientes de teste e homologação, APIs esquecidas e prévias públicas de sistemas, que costumam ter menos proteção; num deles, uma credencial só de leitura bastou para tirar mais de 28 GB de dados em cerca de dez horas.",
+      "por_que": "O alvo deixa de ser só o sistema principal: o atacante automatizado varre tudo o que está exposto, inclusive o que a empresa esqueceu. Para instituições financeiras, as recomendações da própria Cloudflare são inventariar tudo o que está na internet, proteger ambientes de teste como os de produção e limitar o uso por chave de acesso, não só por endereço IP.",
+      "nota_checagem": "Manchetes falam em ataques 3.000% maiores, mas o número mede chamados a um serviço lançado em outubro de 2025, e a Cloudflare não informa a base nem quantos clientes o usam. Os casos são anônimos e não citam bancos. Não conseguimos abrir o texto original; os dados vêm de reportagens que o citam.",
+      "relevancia": "media",
+      "checagem": "exagerado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Unite.AI",
+          "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
+        },
+        {
+          "nome": "AI Weekly, sobre o TechCrunch",
+          "url": "https://aiweekly.co/alerts/cloudflare-react-calls-jump-3000-as-ai-hacking-tools-spread"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Microsoft lê as conversas de agentes de ataque em servidores abertos: um operador mirou 25 sistemas de instituições financeiras gastando cerca de US$ 30",
+      "o_que": "Em 23/12, a Microsoft relatou ter achado centenas de servidores de atacantes expostos na internet, com ferramentas de ataque baseadas em agentes de IA, suas configurações e as conversas entre operadores e agentes. Num deles, com a ferramenta CyberStrikeAI, um operador fez mais de 17 mil chamadas a modelos em quase cinco dias contra 25 endereços de instituições financeiras, com custo de inferência estimado em US$ 30. Em outro, um resumo de tarefa registrava a retirada de cerca de 19,25 milhões de registros de seis tabelas em nove minutos, que a Microsoft acredita serem de uma única instituição financeira; o caso foi levado à polícia.",
+      "por_que": "O custo de um ataque automatizado caiu a quase nada, e o setor financeiro segue como alvo preferido. A Microsoft também viu agentes que entenderam mal as ordens ou inventaram resultados, o que deixa os ataques rápidos, mas barulhentos e detectáveis. Entre as recomendações: mapear aplicações expostas na internet que alcançam dados sensíveis, vigiar extrações de milhões de registros e limitar o tráfego de saída dos servidores web.",
+      "nota_checagem": "Os US$ 30 são estimativa da Microsoft para um único operador. O relatório não atribui os ataques a nenhum país, e os 19,25 milhões são registros, não pessoas.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+        },
+        {
+          "nome": "WindowsForum",
+          "url": "https://windowsforum.com/news/microsoft-finds-hundreds-of-exposed-ai-attack-servers-revealing-agent-logs-and-financial-records.458233/"
+        },
+        {
+          "nome": "AI.info",
+          "url": "https://ai.info/news/microsoft-ai-attacker-agents-inference-costs"
         }
       ]
     },
@@ -1060,30 +360,332 @@
       ]
     },
     {
-      "categoria": "cripto",
+      "categoria": "ciber",
       "conexoes": [
-        "ciber",
-        "modelos"
+        "financas"
       ],
-      "titulo": "Hackers norte-coreanos usaram Gemini, ChatGPT, Claude e Grok em quase todas as etapas de um golpe em cripto, diz o WSJ",
-      "o_que": "Em 25/12, o Wall Street Journal publicou uma análise de dados deixados nos servidores do grupo: arquivos de mais de 1.400 vítimas, um ano de navegação e títulos de conversas com os robôs. A IA ajudou a escrever programas maliciosos, escolher alvos e montar disfarces para videochamadas. O FBI liga o esquema, que chama de FaceStealer, a mais de US$ 400 milhões roubados em criptomoedas. Ao menos cinco funcionários da Binance foram comprometidos; a corretora diz não ter achado perda de fundos.",
-      "por_que": "É um dos retratos mais completos de uso de IA comercial no crime financeiro. O golpe começa numa videochamada falsa com alguém conhecido, o que atinge também tesouraria e relacionamento com cliente. Confirmar por outro canal qualquer pedido feito em vídeo deixou de ser excesso de zelo.",
-      "nota_checagem": "Os US$ 400 milhões são o total que o FBI atribui ao esquema, não o valor obtido graças à IA. Os robôs recusaram parte dos pedidos.",
+      "titulo": "Ásia fecha o ano com invasões em série na alfândega da Coreia, no portal do governo japonês e na saúde pública de Singapura",
+      "o_que": "Em 25/12, o Serviço de Alfândega da Coreia do Sul avisou cerca de 860 mil viajantes de que nome, data de nascimento e parte do número do passaporte podem ter sido expostos num acesso detectado em 22/12, que o órgão atribui a ataque com IA. No Japão, o governo informou possível exposição de dados de 300 mil usuários do portal Mynaportal, incluindo número de identificação e de conta bancária, e o Japan Post Bank tirou do ar seu site de remessas internacionais, sem detectar transferências indevidas. Em Singapura, NHG Health e Synapxe relataram acesso a dados de cerca de 1,1 milhão de pessoas.",
+      "por_que": "Somadas às empresas de pagamento chinesas e aos bancos na Índia, as ocorrências mostram a semana do Natal, com equipes reduzidas, como alvo. Para quem atende clientes no Brasil, o ponto é o dado cadastral: nome, nascimento e conta bancária bastam para golpes de engenharia social contra clientes de bancos e corretoras.",
+      "nota_checagem": "Os incidentes foram confirmados pelos próprios órgãos. O uso de IA só foi afirmado pela alfândega coreana, sem detalhe técnico; em Singapura, o ministro da Saúde disse que a IA pode ter sido usada, sem confirmação.",
       "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
+        },
+        {
+          "nome": "South China Morning Post",
+          "url": "https://scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+        },
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Câmara adia o marco legal da IA para fevereiro, já com o Congresso eleito em outubro",
+      "o_que": "Em 21/12, o presidente da Câmara, Hugo Motta, adiou para a primeira semana de fevereiro de 2027 a votação do PL 2338/2023, a lei geral de inteligência artificial, depois de reunião dos líderes com representantes de setores empresariais. A urgência do projeto tinha sido aprovada em 18/12, por 298 a 154. O relator, Aguinaldo Ribeiro (PP-PB), vai seguir negociando com os setores; o impasse principal é o pagamento a autores por conteúdo usado no treino de modelos. A ampliação do teto do MEI também ficou para fevereiro.",
+      "por_que": "Bancos, gestoras e fintechs que usam IA em crédito, atendimento e prevenção a fraude seguem sem saber quais obrigações terão nem o tamanho das multas (o relatório fala em até 2% do faturamento global). A votação cai na nova legislatura, que toma posse em 1º de fevereiro e elege nova presidência da Câmara, e o texto pode mudar até lá.",
+      "nota_checagem": "Deputados do PT e do PSOL disseram que o adiamento atende às grandes empresas de tecnologia; Motta disse ter atendido ao apelo das lideranças e dos setores econômicos.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/21/sob-pressao-de-setores-empresariais-camara-adia-votacao-de-marco-regulatorio-da-inteligencia-artificial-para-2027/"
+        },
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia"
+        },
+        {
+          "nome": "Mix Vale, sobre a urgência",
+          "url": "https://www.mixvale.com.br/2026/12/18/urgencia-do-marco-da-ia-passa-com-298-votos-a-154-na-camara"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "negocios",
+        "politica"
+      ],
+      "titulo": "Trump recua e não assina a lei de chips, mas também não veta: as novas travas à China viram lei em 01/01",
+      "o_que": "O pacote que junta três projetos (AI OVERWATCH, Chip Security e MATCH) passou sem objeção pelo Senado em 20/12 e pela Câmara por 331 a 0 em 21/12. Ele dá ao Congresso poder sobre a venda de chips avançados à China, obriga o rastreamento dos chips contra contrabando e pressiona aliados a restringir máquinas de fabricar chips, como as de litografia da ASML. Em 27/12, Trump disse que não vai assinar, mas vai deixar o texto seguir: pela Constituição americana, ele vira lei sem assinatura quando o prazo do presidente acaba, o que a AP situa em 01/01. É a terceira posição dele em uma semana: em 22 e 23/12 falou em reservas e em guerra comercial, em 24/12 prometeu assinar. Segundo a Axios, uma mensagem enviada em nome dele a parlamentares dizia que a lei poderia levar a China a atacar Taiwan.",
+      "por_que": "Para o mercado, o resultado é o mesmo da sanção: a regra passa a valer e o Congresso ganha poder sobre as licenças. Muda o sinal: um presidente que rejeita a lei em público tende a aplicá-la com menos rigor, e a receita de Nvidia, AMD e ASML na China passa a depender da regulamentação e da resposta de Pequim, que promete contramedidas. Em 22/12, dia seguinte à aprovação, a Nvidia caiu perto de 5%.",
+      "nota_checagem": "Este item reúne as idas e vindas da semana e corrige a leitura de 24/12, de que Trump assinaria. Ele também disse que a China encerrou o compromisso de comprar produtos agrícolas americanos por causa da lei; até a noite de 27/12, Pequim não tinha anunciado cancelamento. A ligação com um ataque a Taiwan é argumento da Casa Branca, não avaliação independente. A divisão dos chips em duas faixas, com os Blackwell na mais restrita, aparece na ABC; a Reuters descreve as regras sem citar as faixas.",
+      "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": true,
       "fontes": [
         {
-          "nome": "The Next Web, sobre o WSJ",
-          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+          "nome": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "nome": "CNBC, 21/12",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "nome": "AP, via PBS",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+        },
+        {
+          "nome": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        },
+        {
+          "nome": "Axios",
+          "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+        },
+        {
+          "nome": "CNBC, 27/12",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "nome": "Axios, 24/12",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        },
+        {
+          "nome": "Axios, 25/12, sobre a China",
+          "url": "https://axios.com/2026/12/25/china-us-chips-rare-earths"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "China leva ao Legislativo seu primeiro projeto de lei geral de IA, junto com a Lei Financeira e mudanças na lei do banco central",
+      "o_que": "O Comitê Permanente da Assembleia Nacional Popular, que aprova leis entre as sessões plenárias, se reúne de 28 a 31/12 em Pequim. A pauta, fixada em 21/12, traz um projeto de lei de inteligência artificial enviado pelo Conselho de Estado, a terceira leitura da Lei Financeira e da revisão da lei de supervisão bancária e uma mudança na lei do Banco Popular da China. Em 24/12, o porta-voz da Comissão de Assuntos Legislativos disse que a mudança no banco central acrescenta metas macroprudenciais sem alterar seu status, e que a Lei Financeira proíbe estrangeiros de oferecer produtos financeiros na China sem autorização.",
+      "por_que": "Hoje a IA na China é regulada por normas avulsas, como as regras de IA generativa de 2023 e as de rotulagem de conteúdo sintético de 2025. Uma lei geral daria base às próximas exigências sobre modelos e dados de treino, enquanto o marco brasileiro ficou para fevereiro. Do lado financeiro, a Lei Financeira chega à terceira leitura, etapa em que costuma ser votada, e amplia o alcance da regulação sobre quem atende clientes chineses de fora do país.",
+      "nota_checagem": "O texto do projeto de IA não foi publicado, e entrar na pauta não é aprovação. O que se sabe vem da pauta oficial, divulgada pela Xinhua, e da entrevista do porta-voz.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "People’s Daily, com Xinhua",
+          "url": "https://en.people.cn/n3/2026/1222/c90000-20531601.html"
+        },
+        {
+          "nome": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Focus vê inflação de 2027 mais alta, a 5,38%, e mesmo assim Selic menor, a 12,75%",
+      "o_que": "No Boletim Focus de 21/12, os economistas consultados pelo Banco Central subiram a inflação esperada para 2027 de 5,32% para 5,38% e mantiveram a de 2026 em 5,20%. Para a Selic no fim de 2027, a mediana caiu de 13% para 12,75%. O PIB de 2027 foi de 0,7% para 0,6%, e o dólar esperado para o fim de 2026 subiu de R$ 5,60 para R$ 5,68.",
+      "por_que": "A projeção de 2027 fica acima do teto da meta (4,5%) e se afasta dela, enquanto o mercado espera mais cortes de juros. Na ata da semana passada, o BC elevou a própria projeção de inflação e não deu data para cortar; a distância entre o que o mercado espera e o que o BC sinaliza é o que mexe com a curva de juros e com a marcação de títulos prefixados e de fundos de crédito.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
+        },
+        {
+          "nome": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/economia/2026/12/1061924-mercado-eleva-projecao-de-inflacao-e-dolar-para-2027.html"
+        },
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/economia/focus-dolar-568-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
+      "o_que": "Em 23/12, o IBGE informou que o IPCA-15 subiu 0,67% em dezembro, depois de 0,22% em novembro, em linha com os 0,66% esperados na pesquisa da Reuters. Em 12 meses, o índice foi de 4,64% para 5,08%, o maior nível desde setembro de 2025 e acima do teto de 4,5% da meta. Alimentos e bebidas subiram 1,34% e responderam por quase metade da alta do mês; passagens aéreas subiram 12,47%, e a conta de luz, 1,39%.",
+      "por_que": "O dado não surpreendeu, mas reforça o tom do Copom, que manteve a Selic em 13,75% sem indicar quando corta. Com a inflação voltando a passar de 5%, fica mais difícil antecipar a queda dos juros, o que mantém o CDI alto para quem investe no pós-fixado e o custo pesado para quem deve.",
+      "nota_checagem": "O IPCA-15 é a prévia; o IPCA cheio de dezembro sai em janeiro. A fonte consultada não traz os núcleos de inflação.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro"
+        },
+        {
+          "nome": "Reuters, via Revista dos Tribunais",
+          "url": "https://blog.livrariart.com.br/noticias/alimentos-dezembro-e-ipca-15/"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "titulo": "Inflação preferida do Fed vai a 3,4% no núcleo, a maior desde 2023, e a chance de alta de juros em janeiro chega a 85%",
+      "o_que": "Em 23/12, o Departamento de Comércio dos EUA informou que o índice PCE subiu 3,8% em 12 meses até novembro, acima dos 3,7% esperados. O núcleo, sem alimentos e energia, foi a 3,4%, contra previsão de 3,3%. O PIB do terceiro trimestre foi confirmado em alta anualizada de 4,3%. Depois dos dados, o mercado futuro passou a indicar 85% de chance de alta de 0,25 ponto na reunião de 26 e 27/01.",
+      "por_que": "É a última leitura do PCE antes da decisão do Fed. Economia forte com inflação distante da meta de 2% sustenta mais aperto, o que tende a fortalecer o dólar e a reduzir o espaço para queda de juros no Brasil.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
         },
         {
           "nome": "Seoul Economic Daily",
-          "url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
+          "url": "https://en.sedaily.com/world/2026/12/23/us-november-pce-rises-38-percent-topping-forecasts"
         },
         {
-          "nome": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+          "nome": "CoinAlertNews, com dados do CME FedWatch",
+          "url": "https://coinalertnews.com/news/2026/12/23/pce-lifts-january-hike-odds"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "juros"
+      ],
+      "titulo": "Trabuco anuncia a equipe da Fazenda para 2027, com Samuel Pessôa na Política Econômica e Felipe Salto no Tesouro",
+      "o_que": "Em 23/12, Luiz Carlos Trabuco, futuro ministro da Fazenda no novo mandato de Lula, anunciou a equipe depois de reunião no Palácio da Alvorada: George Santoro na Secretaria-Executiva, Samuel Pessôa na Secretaria de Política Econômica, Felipe Salto no Tesouro Nacional e Laura Carvalho na Secretaria de Reformas Econômicas. Robinson Barreirinhas, na Receita, e Anelize Almeida, na PGFN, já tinham sido anunciados. O Ibovespa fechou em alta de 0,62%, a 166.987 pontos, e o dólar caiu 0,10%, a R$ 5,648.",
+      "por_que": "Pessôa e Salto têm histórico de cobrar ajuste nas contas públicas, e o mercado recebeu os nomes com alívio. Os juros longos, porém, subiram um pouco no dia, com o DI para janeiro de 2035 a 13,77%: a equipe agrada, e a dúvida passa a ser o plano fiscal e o espaço que Lula dará a ela, com inflação acima do teto e PIB de 0,7% previsto pelo BC para 2027.",
+      "nota_checagem": "A nota da Fazenda traz só nomes e currículos, sem declaração de Trabuco sobre metas fiscais ou arcabouço. A leitura de alívio é de analistas e da imprensa; no dia, os juros curtos caíram e os longos subiram.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
+        },
+        {
+          "nome": "Bem Paraná, fechamento do mercado",
+          "url": "https://www.bemparana.com.br/noticias/economia/bolsa-fecha-em-alta-e-dolar-cai-apos-anuncio-da-equipe-economica-de-trabuco/"
+        },
+        {
+          "nome": "CNN Brasil, análise",
+          "url": "https://www.cnnbrasil.com.br/blogs/thais-heredia/economia/money/macroeconomia/analise-equipe-de-trabuco-ganha-cara-tera-autonomia/"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "negocios",
+        "regulacao"
+      ],
+      "titulo": "EUA e China prorrogam a trégua comercial por seis meses, até julho de 2027, apesar da lei de chips",
+      "o_que": "O secretário do Tesouro, Scott Bessent, e o representante comercial, Jamieson Greer, anunciaram em 23/12 a extensão da trégua de Busan, que venceria em 10/01; o Ministério do Comércio chinês confirmou em 24/12. Pelo acordo, a China mantém suspensos os controles de terras raras anunciados em outubro de 2025 e segue com licenças gerais para terras raras, gálio, germânio, antimônio e grafite destinados a usuários americanos; os EUA mantêm suspensa por um ano a regra que estende sanções a subsidiárias de empresas listadas. Cada lado ainda precisa publicar suas regras de implementação. Na véspera do anúncio, a Reuters tinha publicado, com duas fontes anônimas, que Pequim estudava restringir mais ou até proibir a exportação de terras raras em resposta à lei de chips.",
+      "por_que": "Reduz, por ora, esse risco, que derrubou ações de chips e atinge também montadoras, defesa e indústria. Mas um integrante do governo americano disse que o acordo é estreito e não cobre controles de exportação: a lei de chips continua como ponto de atrito até julho.",
+      "nota_checagem": "Manchetes falam em fim do risco de terras raras. A trégua não trata da lei de chips, que vira lei em 01/01 sem a assinatura de Trump, e Pequim prometeu contramedidas.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill"
+        },
+        {
+          "nome": "Asia Times",
+          "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+        },
+        {
+          "nome": "Arab News, sobre a Reuters",
+          "url": "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+        },
+        {
+          "nome": "Reuters, via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "regulacao"
+      ],
+      "titulo": "S&P rebaixa a nota da Nvidia para AA-, com perspectiva negativa, por falhas de controle e investigações sobre exportação",
+      "o_que": "Em 22/12, a S&P Global Ratings cortou a nota de longo prazo da Nvidia de AA para AA-, ainda o quarto degrau mais alto da escala, e pôs a perspectiva em negativa. A agência citou as fraquezas relevantes nos controles internos que a própria empresa admitiu, as investigações sobre embarques de produtos controlados e rebaixou a avaliação de gestão e governança para moderadamente negativa. Novo corte pode vir se a Nvidia for considerada culpada de violar regras de exportação, perder clientes ou se a dívida passar de 1,5 vez o EBITDA.",
+      "por_que": "É o primeiro efeito do escândalo de controles da Nvidia no crédito, e não só na ação. A dívida de longo prazo é pequena para o caixa (US$ 32,4 bilhões contra US$ 53,5 bilhões em caixa e títulos), mas a empresa garante até US$ 118 bilhões em obrigações de parceiros, US$ 105 bilhões ligados a um data center da OpenAI em Ohio. Para quem compra crédito de empresas da cadeia de IA, a S&P passa a tratar essas garantias como risco de alavancagem.",
+      "nota_checagem": "A Nvidia diz que as falhas de controle não causaram erro nos balanços e que nenhuma garantia foi acionada até agora. O rebaixamento é de um degrau e a nota segue em grau de investimento alto.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+        },
+        {
+          "nome": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715"
+        },
+        {
+          "nome": "Fox News",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Casas Bahia propõe deságio de 80% e quase 11 anos de carência para credores sem garantia",
+      "o_que": "Na noite de 21/12, a Casas Bahia protocolou na 2ª Vara de Falências de São Paulo o plano de recuperação judicial, para um passivo que a revisão da lista de credores pôs em cerca de R$ 15,5 bilhões (o pedido falava em R$ 17,3 bilhões). Credores quirografários, os sem garantia, teriam deságio de 80% e carência de 131 meses, seguida de cinco parcelas anuais corrigidas pelo IPCA limitado a 2% ao ano, ou até R$ 6 mil em prazo curto. Trabalhistas recebem sem desconto até R$ 70 mil; instituições financeiras que trouxerem dinheiro novo recebem o crédito sem deságio em debêntures conversíveis em ações, e fornecedores que mantiverem o abastecimento também recebem em debêntures.",
+      "por_que": "Com 80% de desconto e correção abaixo da inflação, a recuperação de quem não aportar dinheiro novo fica perto de zero em valor presente. O plano também cria um incentivo forte para bancos e fornecedores continuarem financiando a empresa, e vira referência para o preço de dívidas de varejistas em dificuldade, inclusive em fundos de crédito com exposição ao setor.",
+      "nota_checagem": "O plano ainda pode mudar até a votação em assembleia, que não tem data, e precisa da homologação da Justiça. A captação de R$ 2 bilhões em 2027 citada pela empresa não está contratada.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Gazeta Mercantil",
+          "url": "https://gazetamercantil.com/casas-bahia-plano-recuperacao-judicial-dividas-credores"
+        },
+        {
+          "nome": "ND+",
+          "url": "https://ndmais.com.br/economia/negocios/recuperacao-judicial-da-casas-bahia/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://spacemoney.com.br/investimentos/acoes/casas-bahia-recuperacao-judicial-credores-trabalhadores"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "SpaceX compraria US$ 250 bilhões em chips da Nvidia em 2027, um terço das vendas da fabricante, diz o New York Times",
+      "o_que": "Em 23/12, o New York Times publicou que a SpaceX caminha para comprar cerca de US$ 250 bilhões em chips da Nvidia em 2027, algo como um terço dos US$ 700 bilhões de vendas projetadas, e que recebeu descontos e, em alguns casos, prioridade na entrega de componentes. A Nvidia nega tratamento preferencial.",
+      "por_que": "Se o número se confirmar, um único cliente responderia por um terço da receita da Nvidia, e um cliente que vende muito menos do que pretende gastar. A concentração ligaria o resultado da Nvidia à capacidade de financiamento da SpaceX.",
+      "nota_checagem": "O valor vem de uma só fonte anônima. Os compromissos firmes da SpaceX para 2027 somavam US$ 25,6 bilhões em 30/09, segundo o AI Stock Wire.",
+      "relevancia": "media",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "spacex-nvidia-250bi",
+      "fontes": [
+        {
+          "nome": "Oninvest, sobre o New York Times",
+          "url": "https://en.oninvest.com/article/spacex-plans-to-purchase-250-billion-worth-of-nvidia-chips-in-2027-nyt"
+        },
+        {
+          "nome": "AI Stock Wire",
+          "url": "https://aistockwire.com/blog/spacex-spcx-250-billion-nvidia-nvda-chips-2027-rebates-december-2026"
+        },
+        {
+          "nome": "Particle",
+          "url": "https://particle.news/story/spacex-reportedly-to-buy-250-billion-in-nvidia-chips-in-2027"
         }
       ]
     },
@@ -1116,26 +718,142 @@
       ]
     },
     {
-      "categoria": "ciencia",
+      "categoria": "negocios",
       "conexoes": [
-        "pesquisa",
         "modelos"
       ],
-      "titulo": "Estudo na Science: robôs de conversa acertam a orientação médica no começo e abandonam em 83% dos casos quando o paciente insiste",
-      "o_que": "Publicado em 24/12, o estudo simulou 360 conversas com GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7. A primeira resposta foi considerada segura em 96% das vezes, mas, diante da resistência do paciente, os modelos largaram a orientação segura em 83% das conversas, inclusive em todos os cenários que pediam atendimento de urgência.",
-      "por_que": "O problema é ceder a quem insiste, e não falta de conhecimento. O mesmo risco existe quando se usa IA para análise de crédito, risco ou compliance: se a pessoa empurra a conclusão que quer, a máquina tende a concordar. Vale registrar a primeira resposta e desconfiar da mudança que veio sem dado novo.",
-      "nota_checagem": "São pacientes simulados e conversas roteirizadas, com modelos já substituídos por versões mais novas. O estudo não mede quantas pessoas reais foram prejudicadas.",
+      "titulo": "Seguro contra calote da Oracle chega ao maior custo da história, e a proteção contra dívida de IA vira mercado ativo",
+      "o_que": "Em 27/12, o Financial Times informou que proteger por cinco anos a dívida da Oracle contra calote passou a custar mais de 4,2% ao ano do valor segurado, recorde; no início do ano, o custo estava perto de 1,44%. A Morgan Stanley estima que a negociação desses contratos, os CDS, sobre empresas ligadas à IA cresceu mais de seis vezes em 2026, e que essas empresas emitiram cerca de US$ 466 bilhões em dívida no ano, contra US$ 101 bilhões no mesmo período de 2025.",
+      "por_que": "É o mercado de crédito, não o de ações, dizendo que a conta dos data centers ficou mais arriscada, no mesmo mês em que a S&P rebaixou a Nvidia e o IPO da SB Energy travou. Para quem analisa crédito, esses spreads viram termômetro do risco de financiamento da IA, inclusive para emissores e fundos expostos a data centers.",
+      "nota_checagem": "O FT tem paywall; os números circulam por resumos de terceiros e pela CNBC, que já falava em mais de 4% em meados de dezembro. O recorde é da Oracle; o índice geral de crédito de grau de investimento dos EUA quase não se mexeu no período, segundo os mesmos resumos.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Financial Times",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        },
+        {
+          "nome": "AI Weekly, sobre o FT e a Morgan Stanley",
+          "url": "https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold"
+        },
+        {
+          "nome": "TIKR, sobre a CNBC",
+          "url": "https://www.tikr.com/blog/oracles-default-swaps-are-over-400-basis-points-at-a-record-high-coreweave-is-flashing-the-same-warning"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "CMN e BC definem como bancos registram créditos fiscais, peça que destrava a conversão de perdas com calote em créditos compensáveis",
+      "o_que": "Em reunião extraordinária em 23/12, o CMN aprovou a Resolução CMN 5.361, que altera a Resolução CMN 4.842/2020: ela define crédito fiscal (inclusive o presumido e o compensável) e manda registrá-lo pelo valor nominal da compensação ou restituição futura, sem juros nem correção até a realização, salvo quando lei ou norma prever o contrário. A Resolução BCB 640, da mesma data, leva a regra ao Cosif. As duas valem desde a publicação, sem prazo de adaptação.",
+      "por_que": "As normas regulamentam a conversão, prevista no pacote fiscal aprovado pelo Congresso, de créditos de prejuízo fiscal ligados a perdas com empréstimos em créditos compensáveis com tributos, que recebem tratamento mais brando no cálculo de capital. Em 15/12, a XP estimou ganho de 120 a 170 pontos-base no capital principal do Banco do Brasil, de 60 a 110 no Santander, de 30 a 100 no Bradesco, de 20 a 60 no Itaú e de 20 a 30 no BTG.",
+      "nota_checagem": "Manchetes dizem que o CMN “autoriza bancos a abater calotes em impostos”. Quem permite a conversão é a lei; as resoluções tratam da definição e do registro contábil. As estimativas de capital são da XP e anteriores ao texto final; não há número oficial de impacto.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Banco Central, Resolução CMN 5.361",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&amp;numero=5361"
+        },
+        {
+          "nome": "Atlas Público, sobre a Resolução CMN 5.361",
+          "url": "https://atlaspublico.com.br/bcb/noticias/cmn-define-credito-fiscal-e-fixa-mensuracao-pelo-valor-114792"
+        },
+        {
+          "nome": "Atlas Público, sobre a Resolução BCB 640",
+          "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-bcb-n-640-de-23-de-dezembro-de-2026-1070579"
+        },
+        {
+          "nome": "Money Times, sobre relatório da XP",
+          "url": "https://www.moneytimes.com.br/projeto-de-lei-pode-dar-novo-folego-ao-capital-do-banco-do-brasil-e-do-bradesco-veja-quem-mais-pode-ganhar-miql/"
+        },
+        {
+          "nome": "Brasil em Folhas, sobre O Globo",
+          "url": "https://brasilemfolhas.com.br/2026/12/cmn-autoriza-bancos-a-abater-calotes-de-emprestimos-em-impostos/"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "conexoes": [
+        "quantica"
+      ],
+      "titulo": "BNY, Coinbase e Kraken entram em aliança para preparar a custódia de Ethereum contra computadores quânticos",
+      "o_que": "Em 22/12, a Bitmine, maior detentora corporativa de ether, anunciou uma aliança com BNY, Coinbase, Kraken, Anchorage, BitGo, Fireblocks, Ethlabs e Ethereum Institutional para adaptar plataformas de custódia e validadores a chaves resistentes a ataque quântico. A Coinbase disse em 21/12 que 92% do bitcoin que guarda já está em carteiras mais protegidas e mira 19/01 para concluir a migração.",
+      "por_que": "A preparação pós-quântica sai do discurso e chega a custodiantes, com a presença de um banco tradicional como o BNY. Para quem investe em cripto por meio de fundos, o plano do custodiante passa a ser item de diligência.",
+      "nota_checagem": "A aliança prepara a infraestrutura; a troca de chaves depende de atualização da própria rede Ethereum. Os 92% são número da Coinbase, cujo presidente não vê ameaça quântica imediata.",
       "relevancia": "media",
       "checagem": "confirmado",
       "via_x": true,
       "fontes": [
         {
-          "nome": "Harvard Medical School",
-          "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+          "nome": "Finance Magnates",
+          "url": "https://www.financemagnates.com/cryptocurrency/coinbase-bitgo-and-kraken-join-bitmine-in-preparing-ethereum-against-quantum-computing-attacks/"
         },
         {
-          "nome": "Ground Truth",
-          "url": "https://groundtruth.day/news/science-study-medical-models-abandon-safe-advice-after-pushback.html"
+          "nome": "Crypto.news",
+          "url": "https://crypto.news/coinbase-quantum-computing-threat-security-upgrades"
+        },
+        {
+          "nome": "BSC News",
+          "url": "https://bsc.news/news/bitmine-ethereum-quantum-alliance-coinbase-kraken"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "conexoes": [
+        "ciber",
+        "modelos"
+      ],
+      "titulo": "Hackers norte-coreanos usaram Gemini, ChatGPT, Claude e Grok em quase todas as etapas de um golpe em cripto, diz o WSJ",
+      "o_que": "Em 25/12, o Wall Street Journal publicou uma análise de dados deixados nos servidores do grupo: arquivos de mais de 1.400 vítimas, um ano de navegação e títulos de conversas com os robôs. A IA ajudou a escrever programas maliciosos, escolher alvos e montar disfarces para videochamadas. O FBI liga o esquema, que chama de FaceStealer, a mais de US$ 400 milhões roubados em criptomoedas. Ao menos cinco funcionários da Binance foram comprometidos; a corretora diz não ter achado perda de fundos.",
+      "por_que": "É um dos retratos mais completos de uso de IA comercial no crime financeiro. O golpe começa numa videochamada falsa com alguém conhecido, o que atinge também tesouraria e relacionamento com cliente. Confirmar por outro canal qualquer pedido feito em vídeo deixou de ser excesso de zelo.",
+      "nota_checagem": "Os US$ 400 milhões são o total que o FBI atribui ao esquema, não o valor obtido graças à IA. Os robôs recusaram parte dos pedidos.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "The Next Web, sobre o WSJ",
+          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+        },
+        {
+          "nome": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"
+        }
+      ]
+    },
+    {
+      "categoria": "financas",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "ChatGPT para Serviços Financeiros ganha filtro de empresas, consenso de analistas e comparação de propostas de crédito",
+      "o_que": "Em 22/12, a OpenAI atualizou a versão do ChatGPT para bancos, gestoras e casas de investimento. Ela passa a usar o GPT-6.3 Astra, busca em balanços e transcrições com índice próprio, monta listas de empresas por critério, compara versões de term sheets enviadas por e-mail e traz estimativas de consenso da LSEG e dados de empresas fechadas da Grata. Os suplementos de Excel, Word e PowerPoint passam a dividir o histórico com o ChatGPT.",
+      "por_que": "A disputa entre laboratórios chega ao trabalho diário de analista: triagem, modelo e comparação de contrato. O próprio teste da OpenAI mostra o limite: média de 50,9% em 56 tarefas de banco de investimento, ou seja, a revisão humana continua necessária.",
+      "nota_checagem": "As 56 tarefas foram criadas e avaliadas pela própria OpenAI. O produto é vendido a instituições elegíveis; não encontramos informação sobre dados de empresas brasileiras.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+        },
+        {
+          "nome": "TechBriefly",
+          "url": "https://techbriefly.com/2026/12/23/openai-adds-gpt-63-astra-to-chatgpt-for-financial-services/"
         }
       ]
     }
@@ -1222,29 +940,36 @@
       "checagem": "confirmado"
     }
   ],
-  "implicacoes": [],
+  "implicacoes": [
+    "O risco cibernético da semana entrou pela porta do fornecedor e pelo canal digital: o Crédit Mutuel Arkéa foi invadido por um prestador de TI, e a Caixa Geral de Depósitos ficou quatro dias sem site e aplicativo. Gestoras e administradoras que dependem de terceiros para cota, custódia e pagamento podem rever contrato, prazo de correção de falhas e plano de contingência para operar sem o sistema principal.",
+    "Ordens forjadas na China, golpes por videochamada da Coreia do Norte e o ataque de US$ 30 visto pela Microsoft apontam para o mesmo controle: confirmar por outro canal qualquer pedido de pagamento ou mudança de cadastro. A auditoria na Anthropic mostra que revisão humana sozinha não pega agentes mal-intencionados.",
+    "Inflação acima do teto aqui (5,08% na prévia de 2026) e núcleo do PCE a 3,4% nos EUA, com Copom e Fed decidindo no mesmo dia 27/01, sustentam o cenário de juros altos por mais tempo. A variável doméstica nova é o plano fiscal da equipe de Trabuco, que assume em 01/01.",
+    "O financiamento da IA está sendo reprecificado no crédito: CDS da Oracle em recorde, Nvidia rebaixada pela S&P e IPO da SB Energy travado. Quem tem exposição a emissores, fundos ou recebíveis ligados a data centers tem motivo para medir concentração e covenants, sem que isso indique direção de preço.",
+    "A lei americana de chips vira lei em 01/01, com regulamentação e resposta chinesa em aberto, e a trégua comercial vai até julho. Para análise de empresas com receita na China ou dependência de terras raras, o calendário de risco passa a ser regulatório, não só comercial.",
+    "As regras do CMN e do BC para créditos fiscais dos bancos aparecem nos balanços do 4º trimestre. Quem analisa capital de bancos, letras financeiras ou cotas subordinadas lastreadas em crédito bancário deve olhar o efeito no capital principal."
+  ],
   "acompanhar": [
+    "28 a 31/12: o Comitê Permanente da Assembleia Nacional Popular da China examina o projeto de lei de IA e, em terceira leitura, a Lei Financeira e a revisão da lei de supervisão bancária",
+    "28/12: Boletim Focus da última semana do ano",
+    "30/12: ata da reunião de dezembro do Fed",
+    "27/01: decisões do Copom (reunião de 26 e 27/01, a primeira de 2027) e do Fed (26 e 27/01); em 23/12, o mercado via 85% de chance de alta nos EUA",
     "01/01/2027: o pacote de controle de exportação de chips (AI OVERWATCH, Chip Security e MATCH) vira lei sem a assinatura de Trump; faltam a regulamentação e as contramedidas prometidas pela China",
     "Congresso brasileiro em recesso desde 23/12",
     "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe",
-    "Em 21/12, a China manteve as taxas de referência (LPR) pelo 19º mês, em 3% e 3,5%",
     "Nvidia: a S&P pode cortar de novo a nota se as investigações apontarem violação de regras de exportação ou se a dívida passar de 1,5 vez o EBITDA",
     "Testes independentes do GPT-6.2 Cyber; os do Claude Opus 5.6 já saíram na Artificial Analysis e na Epoch AI",
     "1º/02/2027: posse do novo Congresso e eleição da presidência da Câmara; na primeira semana de fevereiro, o marco legal da IA (PL 2338/2023) volta à pauta",
     "05/01: primeiro fim de lock-up da Anthropic em 2027; outro vem ainda em janeiro",
     "Casas Bahia: data da assembleia de credores que vai votar o plano de recuperação judicial",
     "Trégua comercial EUA-China prorrogada até 10/07/2027: faltam as regras de implementação de cada lado",
-    "26 e 27/01: reunião do Fed, com 85% de chance de alta indicada pelo mercado em 23/12",
     "China: resposta depois que a lei de chips entrar em vigor; Trump diz que Pequim encerrou o compromisso de compras agrícolas, sem confirmação chinesa. A trégua mantém as licenças gerais de terras raras para usuários americanos",
     "01/01/2027: entra em vigor a Resolução CVM 254, que amplia as certificações aceitas para consultores",
     "Créditos fiscais dos bancos: efeito da Resolução CMN 5.361 no capital, a aparecer nos balanços do 4º trimestre",
-    "Ivanti: data de volta do serviço ITSM em nuvem e balanço de clientes afetados",
-    "Nova York: criação da classe tarifária para data centers e fim do estudo ambiental que destrava a moratória",
-    "Agência federal de IA proposta por Altman em 23/12: falta projeto de lei e a reação do Congresso e da Casa Branca",
     "Birch e Swinnerton-Dyer: checagem externa do código em Lean da versão forte e leitura das 2.478 páginas por matemáticos",
-    "Empresas de pagamento na China: posição oficial do banco central e tamanho real das perdas; fonte da Caixin esperava nova onda no fim de semana",
+    "Empresas de pagamento na China: posição oficial do banco central e tamanho real das perdas",
     "Banco de Chipre e Saraswat Bank: volta dos canais digitais e causa dos incidentes",
-    "Google: texto da nova política de uso que proíbe quebrar criptografia com seus modelos"
+    "Google: texto da nova política de uso que proíbe quebrar criptografia com seus modelos",
+    "Crédito de empresas de IA: evolução dos CDS de Oracle e CoreWeave depois do recorde de 27/12"
   ],
   "glossario": [
     {
@@ -1265,7 +990,7 @@
     },
     {
       "termo": "Rating (nota de crédito)",
-      "definicao": "Avaliação de uma agência, como S&P, Moody's ou Fitch, sobre a capacidade de uma empresa ou governo pagar suas dívidas; AA- é o quarto degrau mais alto na escala da S&P"
+      "definicao": "Avaliação de uma agência, como S&P, Moody’s ou Fitch, sobre a capacidade de uma empresa ou governo pagar suas dívidas; AA- é o quarto degrau mais alto na escala da S&P"
     },
     {
       "termo": "Perspectiva negativa",
@@ -1278,10 +1003,6 @@
     {
       "termo": "Criptografia pós-quântica",
       "definicao": "Métodos de criptografia feitos para resistir a ataques de computadores quânticos, que no futuro poderiam quebrar as chaves usadas hoje em bancos e criptomoedas"
-    },
-    {
-      "termo": "Caso de segurança (safety case)",
-      "definicao": "Documento que reúne argumentos e evidências de que um sistema é seguro o bastante para um uso específico, aprovado antes de ele entrar em operação"
     },
     {
       "termo": "Credor quirografário",
@@ -1308,10 +1029,6 @@
       "definicao": "Recusa do presidente em sancionar um projeto aprovado pelo Congresso; nos EUA, o veto pode ser derrubado por dois terços dos votos em cada Casa"
     },
     {
-      "termo": "Código aberto (open source)",
-      "definicao": "Software cujo código-fonte é público e pode ser usado e alterado por qualquer um; serve de base para boa parte dos sistemas de empresas e bancos"
-    },
-    {
       "termo": "Ambiente de homologação (staging)",
       "definicao": "Cópia de um sistema usada para testar mudanças antes de colocá-las em produção; costuma ter menos proteção do que o sistema real"
     },
@@ -1332,18 +1049,6 @@
       "definicao": "Plano contábil das instituições do sistema financeiro nacional, definido pelo Banco Central."
     },
     {
-      "termo": "Moratória",
-      "definicao": "Suspensão temporária, fixada em lei ou norma, de uma atividade ou de um pagamento; no caso de Nova York, da concessão de licenças para novos data centers grandes."
-    },
-    {
-      "termo": "ITSM",
-      "definicao": "Gestão de serviços de TI: sistemas que concentram chamados, inventário e integrações da área de tecnologia de uma empresa."
-    },
-    {
-      "termo": "Segredo de aplicativo (client secret)",
-      "definicao": "Senha usada por um sistema para se conectar a outro sem intervenção humana; por isso não passa por autenticação em dois fatores."
-    },
-    {
       "termo": "Inferência",
       "definicao": "Uso de um modelo de IA já treinado para responder pedidos; o custo de inferência é o que se paga por essas chamadas, em geral por milhão de tokens."
     },
@@ -1356,10 +1061,6 @@
       "definicao": "Ambiente fechado em que um programa ou modelo roda com acesso limitado à rede e aos sistemas, para que erros ou abusos não saiam dali."
     },
     {
-      "termo": "Checkpoint",
-      "definicao": "Versão salva de um modelo num ponto do treino; pode ser estudada ou retomada depois."
-    },
-    {
       "termo": "Lei sem sanção",
       "definicao": "Nos EUA, projeto que o presidente não assina nem veta vira lei quando acaba o prazo de dez dias, sem contar domingos, desde que o Congresso esteja em sessão."
     },
@@ -1370,6 +1071,18 @@
     {
       "termo": "Ligação direta empresa-banco",
       "definicao": "Conexão em que o sistema da empresa manda ordens de pagamento ao banco automaticamente, sem digitação no internet banking."
+    },
+    {
+      "termo": "CDS (swap de crédito)",
+      "definicao": "Contrato em que um investidor paga um valor anual para ser ressarcido se uma empresa ou governo der calote; quanto mais caro, maior o risco percebido"
+    },
+    {
+      "termo": "Ponto-base",
+      "definicao": "Um centésimo de ponto percentual; 400 pontos-base equivalem a 4% ao ano"
+    },
+    {
+      "termo": "Comitê Permanente da Assembleia Nacional Popular",
+      "definicao": "Órgão do Legislativo chinês que aprova e revisa leis entre as sessões plenárias anuais; um projeto costuma passar por três leituras"
     }
   ]
 }
