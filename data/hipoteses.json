@@ -1,6 +1,70 @@
 {
-  "atualizado_em": "2026-12-28",
+  "atualizado_em": "2026-12-30",
   "hipoteses": [
+    {
+      "id": "gemini-pesos",
+      "pergunta": "O hacker que invadiu o Google levou também os pesos dos modelos Gemini?",
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "O Google confirmou o roubo de código de dois modelos, mas não disse se os pesos foram copiados; o FBI investiga.",
+      "aberta_em": "2026-12-30",
+      "historico": [
+        {
+          "data": "2026-12-29",
+          "checagem": "nao_confirmado",
+          "titulo": "Google confirma roubo de código e não esclarece os pesos",
+          "texto": "O invasor entrou em 24 e 25/12 num ambiente de testes com a credencial de um funcionário. Especialistas dizem que a gravidade depende de os pesos terem sido levados.",
+          "fontes": [
+            {
+              "nome": "Reuters, via Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+            },
+            {
+              "nome": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+            },
+            {
+              "nome": "Global Banking & Finance, com Reuters",
+              "url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/"
+            }
+          ],
+          "edicao": "2027-01-04"
+        }
+      ]
+    },
+    {
+      "id": "langlands-anonimo",
+      "pergunta": "O código anônimo prova a reciprocidade de Langlands para GL(n)?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "Cinco de oito checagens de Andrew Sutherland (MIT) passaram, sem erro encontrado; falta saber se as definições correspondem às conjecturas, e o autor é desconhecido.",
+      "aberta_em": "2026-12-30",
+      "historico": [
+        {
+          "data": "2026-12-29",
+          "checagem": "nao_confirmado",
+          "titulo": "Conta anônima publica 18 milhões de linhas em Lean",
+          "texto": "A biblioteca afirma provar a reciprocidade de Langlands para GL(n) e a hipótese de Riemann generalizada. Sutherland ressalva que passar no Lean não mostra que as definições querem dizer o que os nomes sugerem.",
+          "fontes": [
+            {
+              "nome": "Pivot News",
+              "url": "https://pivotnews.ai/five/anonymous-github-release-claims-ai-assisted-proof-of"
+            },
+            {
+              "nome": "AI.info",
+              "url": "https://ai.info/news/anonymous-langlands-proof-lean-checks"
+            }
+          ],
+          "edicao": "2027-01-04"
+        }
+      ]
+    },
     {
       "id": "pagamentos-china-ia",
       "pergunta": "Hackers com IA invadiram contas ligadas a mais de 50 empresas de pagamento na China?",
@@ -9,7 +73,7 @@
         "financas"
       ],
       "status": "em_aberto",
-      "situacao": "A Caixin relata o caso com fontes do setor; não há confirmação oficial nem prova técnica do uso de IA, e só uma empresa tem perda relatada.",
+      "situacao": "A Caixin relata o caso com fontes do setor, e uma fonte da UnionPay confirmou à revista a invasão da interface de um prestador; não há comunicado oficial nem prova técnica do uso de IA, e só uma empresa tem perda relatada.",
       "aberta_em": "2026-12-27",
       "historico": [
         {
@@ -310,7 +374,7 @@
         "cripto"
       ],
       "status": "em_aberto",
-      "situacao": "As empresas confirmaram as fraquezas e o governo americano coordena a resposta; Anthropic, OpenAI e, desde 27/12, Google bloqueiam o uso de seus modelos para quebrar criptografia. Nenhuma quebra de chave em uso foi mostrada, e o alcance prático do ataque original segue sem confirmação independente.",
+      "situacao": "As empresas confirmaram fraquezas e bloqueiam o uso de seus modelos para quebrar criptografia; em 30/12, um pesquisador da Ethereum Foundation relatou ataque mais rápido à curva P-521, sem publicar o método. Nenhuma quebra de chave em uso foi mostrada nem conferida de forma independente.",
       "aberta_em": "2026-11-30",
       "historico": [
         {
@@ -466,6 +530,23 @@
             }
           ],
           "edicao": "2026-12-28"
+        },
+        {
+          "data": "2026-12-30",
+          "checagem": "nao_confirmado",
+          "titulo": "Equipe da Ethereum Foundation relata ataque mais rápido à curva P-521",
+          "texto": "Antonio Sanso diz que o algoritmo, criado com ajuda de IA, exige bem menos cálculo que os métodos gerais. O método foi retido, a prova não está pronta e o autor diz que não é quebra prática.",
+          "fontes": [
+            {
+              "nome": "TokenPost",
+              "url": "https://www.tokenpost.com/news/technology/84045"
+            },
+            {
+              "nome": "PANews",
+              "url": "https://panews.io/articles/01a2c6cb-e22b-752e-9f6f-2de64cb0432e"
+            }
+          ],
+          "edicao": "2027-01-04"
         }
       ]
     },

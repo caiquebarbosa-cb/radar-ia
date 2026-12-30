@@ -1,24 +1,24 @@
 {
   "id": "2027-01-04",
-  "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 28/12)",
+  "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 30/12)",
   "periodo": {
     "inicio": "2026-12-28",
     "fim": "2027-01-03",
-    "atualizado_ate": "2026-12-28"
+    "atualizado_ate": "2026-12-30"
   },
   "publicado_em": "2026-12-28",
   "destaques": [
     {
+      "titulo": "Roubo de código no Google e bancos fora do ar",
+      "texto": "Um invasor copiou código de dois modelos Gemini a partir de uma credencial de funcionário, no primeiro furto conhecido em um grande laboratório de IA; não se sabe se os pesos foram junto. Na mesma semana, bancos da Holanda, da Bélgica e de Malta tiraram canais digitais do ar, parte por incidente e parte por precaução."
+    },
+    {
+      "titulo": "Crédito no Brasil: inadimplência recorde e dívida em alta",
+      "texto": "O atraso acima de 90 dias chegou a 5,2% da carteira em novembro, recorde, com 6,3% entre as famílias. A dívida bruta foi a 83,6% do PIB, e o Tesouro a vê em 92,1% em 2031. É o quadro que a nova equipe da Fazenda recebe em 01/01, com desemprego na mínima e juros ainda em 13,75%."
+    },
+    {
       "titulo": "EUA atacam Cuba, e o mercado reage pouco por ora",
-      "texto": "Caças americanos bombardearam instalações militares em Havana em 28/12, na primeira ação contra Cuba desde 1961, e Trump sugeriu que pode ir além. Bolsas recuaram pouco e o Ibovespa ficou estável; o risco está numa escalada, a dias da entrada em vigor da lei de chips contra a China."
-    },
-    {
-      "titulo": "China leva ao Legislativo sua lei geral de IA",
-      "texto": "O projeto de 81 artigos cria regulação por níveis de risco, regras especiais para sistemas críticos e responsabilidade legal por falhas de segurança. É só a primeira leitura, mas põe a China ao lado da UE com uma lei abrangente, enquanto o marco brasileiro espera fevereiro."
-    },
-    {
-      "titulo": "Tesouro vê dívida em 92,1% do PIB em 2031",
-      "texto": "O relatório de projeções fiscais piorou a trajetória em cerca de 4 pontos do PIB, sobretudo por juros, e supõe premissas mais otimistas que as do mercado. É o ponto de partida da nova equipe da Fazenda, que assume em 01/01."
+      "texto": "Caças americanos bombardearam instalações militares em Havana em 28/12, na primeira ação contra Cuba desde 1961. Cuba rompeu relações, e os democratas preparam votação para limitar novas ações. As bolsas recuaram pouco; o risco está numa escalada, a dias da entrada em vigor da lei de chips contra a China."
     }
   ],
   "itens": [
@@ -30,7 +30,7 @@
       "titulo": "EUA bombardeiam alvos militares em Havana, primeira ação contra Cuba desde 1961, e Trump diz que pode haver mais",
       "o_que": "Na madrugada de 28/12, caças F-35 atingiram um estaleiro naval e uma instalação militar no porto de Havana que, segundo Trump, fabricavam e testavam drones de ataque; ele falou em 32 bombas guiadas e chamou a ação de sucesso completo. O presidente cubano, Miguel Díaz-Canel, relatou um ferido e negou ter armas para atacar os EUA. Os líderes democratas Chuck Schumer e Hakeem Jeffries dizem que o Congresso não foi consultado nem viu provas de ameaça iminente.",
       "por_que": "É a primeira operação militar americana contra Cuba desde a Baía dos Porcos, e Trump sugeriu que o regime pode ser o próximo alvo. Os mercados reagiram pouco: o S&P 500 caiu 0,2%, a Nasdaq 0,4%, o Ibovespa fechou estável (+0,01%, aos 166.997 pontos) e o bitcoin perdeu cerca de 1%, para US$ 48,7 mil. O risco é de escalada, que somaria aversão a risco em emergentes à lei de chips que entra em vigor em 01/01.",
-      "nota_checagem": "A ameaça à segurança americana é alegação do governo, sem provas públicas até a noite de 28/12. As mensagens são contraditórias: autoridades disseram à CBS que a operação era limitada e sem novos ataques previstos, enquanto Trump falou em ir até o fim.",
+      "nota_checagem": "A ameaça à segurança americana é alegação do governo, sem provas públicas. As mensagens são contraditórias: Trump disse ao Wall Street Journal que não procura novos ataques e, em outra fala, que os EUA vão continuar até Cuba ser livre. Depois do ataque, Cuba rompeu relações diplomáticas, e os democratas marcaram para 05/01 a votação de uma resolução que limita novas ações.",
       "relevancia": "alta",
       "checagem": "confirmado",
       "via_x": false,
@@ -54,6 +54,10 @@
         {
           "nome": "The Motley Fool",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/"
+        },
+        {
+          "nome": "Anadolu, sobre a votação na Câmara",
+          "url": "https://aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318"
         }
       ]
     },
@@ -151,10 +155,10 @@
       "titulo": "Anthropic tira do Claude Desktop um verificador oculto que levantava 136 dados do computador do usuário",
       "o_que": "O projeto independente LiteLoaderCC mostrou que o aplicativo trazia, cifrado, um módulo chamado Umber Finch que, a pedido do servidor da Anthropic, fazia até 153 consultas na máquina: identificador do computador, chaves do chip de segurança, status do antivírus, nomes de usuário, portas de rede abertas e contagem de teclas e cliques por cinco segundos, sem registrar quais teclas. Não havia como desligar. Addy Osmani, da Anthropic, disse no X que era um teste em algumas contas contra fazendas de contas e revenda de acesso, que não lia conversas e que foi desativado; as versões 20.3155.2 e 19.39161.8, de 28/12, saem sem o módulo.",
       "por_que": "Para bancos, gestoras e qualquer empresa sujeita à LGPD, um aplicativo que coleta dados da máquina sem aviso é problema de compliance e de segurança, mesmo com objetivo antifraude. Vale conferir a versão instalada, revisar a lista de aplicativos de IA aprovados e pedir aos fornecedores o inventário do que é coletado.",
-      "nota_checagem": "A Anthropic não disse quantas contas foram afetadas, o que guardou nem por quanto tempo, e não se sabe se outro mecanismo entrou no lugar. A versão 20.3155.1, de 24/12, ainda tem o módulo.",
+      "nota_checagem": "Em atualização de 29/12, a Anthropic disse que o teste rodou de 15 a 27/12 em menos de 10% das contas pessoais do Claude Desktop, que os planos Team e Enterprise ficaram de fora e que está apagando os dados; Addy Osmani pediu desculpas. Os aplicativos de celular tinham código parecido. A Axios relata cancelamentos de assinatura, sem número.",
       "relevancia": "media",
       "checagem": "confirmado",
-      "via_x": false,
+      "via_x": true,
       "fontes": [
         {
           "nome": "The Next Web",
@@ -167,6 +171,10 @@
         {
           "nome": "SiliconANGLE",
           "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/"
+        },
+        {
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/"
         }
       ]
     },
@@ -212,22 +220,417 @@
           "url": "https://mlq.ai/news/anthropic-staffer-calls-opus-56s-rule-making-a-serious-alignment-issue"
         }
       ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos",
+        "negocios"
+      ],
+      "titulo": "Hacker rouba código de dois modelos Gemini, no primeiro furto conhecido em um grande laboratório de IA",
+      "o_que": "Em 29/12, o Google informou que um invasor usou uma falha ligada à credencial de um funcionário para entrar num ambiente de testes em nuvem e copiar código de versões do Gemini 4 Hydrogen e do Gemini 4 Carbon, em 24 e 25/12. A empresa diz não ter visto adulteração dos modelos, participação interna nem acesso a dados de clientes, e avisou o FBI, que investiga, segundo o Financial Times.",
+      "por_que": "A porta foi uma credencial num ambiente de testes, que costuma ter menos proteção que o sistema principal. O mesmo desenho existe em bancos, gestoras e fornecedores de sistemas: cópia de base real em homologação, com acesso amplo, é o elo fraco. Vale perguntar quem entra nesses ambientes e o que há neles.",
+      "nota_checagem": "O Google não esclareceu se os pesos, que são os parâmetros que fazem o modelo funcionar, também foram levados. Se foi só o código que roda o modelo, o dano é bem menor, dizem especialistas ouvidos pela Reuters. Posts que falam em modelos roubados por inteiro vão além do que se sabe.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "hipotese": "gemini-pesos",
+      "fontes": [
+        {
+          "nome": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+        },
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "nome": "Global Banking & Finance, com Reuters",
+          "url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/"
+        },
+        {
+          "nome": "Yahoo, sobre o Financial Times e o FBI",
+          "url": "https://www.yahoo.com/news/us/articles/fbi-probes-theft-googles-gemini-210307748.html"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "financas"
+      ],
+      "titulo": "Bancos da Holanda, da Bélgica e de Malta tiram canais digitais do ar, parte por ataque e parte por precaução",
+      "o_que": "Entre 28 e 30/12, ao menos cinco bancos médios da Holanda e da Bélgica restringiram o acesso on-line. NIBC, Ayvens e os belgas Degroof Petercam e Nagelmackers falam em prevenção; o BNG, que atende prefeituras e hospitais holandeses, relatou incidente de segurança, e municípios atrasaram benefícios. Em Malta, o Bank of Valletta estava no terceiro dia sem internet banking em 30/12, após suspeita de ataque que expôs dados de clientes.",
+      "por_que": "Desligar por conta própria virou medida de defesa, e o cliente institucional descobre no dia. Quem liquida operações, paga cotistas ou recebe por um único banco precisa de rota alternativa testada, sobretudo em virada de ano.",
+      "nota_checagem": "Não há confirmação de invasão nos bancos que agiram por prevenção, nem de uso de IA nos demais. ING, ABN AMRO e Rabobank, os maiores da Holanda, dizem não ter sido afetados.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Reuters, via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/three-dutch-banks-limit-service-due-cybersecurity-threats"
+        },
+        {
+          "nome": "TokenPost, sobre a Bélgica",
+          "url": "https://www.tokenpost.com/news/technology/83580"
+        },
+        {
+          "nome": "The Company Chronicle, situação em 30/12",
+          "url": "https://thecompanychronicle.com/story/dutch-belgian-banks-suspend-online-access-cyber-threats-december-30-2026"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "mercado_br"
+      ],
+      "titulo": "Inadimplência do crédito vai a 5,2% em novembro, recorde da série do Banco Central, puxada pelas famílias e pelo crédito rural",
+      "o_que": "Dados do BC de 28/12 mostram atraso acima de 90 dias em 5,2% da carteira total, ante 5,1% em outubro e 4,2% um ano antes. Entre as famílias, foi a 6,3%, também recorde; nas empresas, ficou em 3,3%. No crédito livre, chega a 6,8%, e no rural direcionado a pessoas físicas, a 10%. O endividamento das famílias subiu a 50,1% da renda anual em outubro. O BC cortou a projeção de crescimento do crédito em 2026 de 9,1% para 7,5%.",
+      "por_que": "Para FIDCs, securitizadoras e bancos, o dado serve de régua: carteira de varejo ou de agro com atraso abaixo dessa média pede explicação, assim como provisão que não acompanhou a piora de um ponto em 12 meses. O recorte por modalidade importa mais que a média, porque livre e rural pioraram mais.",
+      "nota_checagem": "O índice mede a fatia da carteira em atraso, não o número de pessoas. O recorde é do total e das famílias; o das empresas ficou estável no mês, embora 0,6 ponto acima de um ano antes. Reportagens que falam no maior nível em dez anos para empresas usam outro recorte, que não conferimos.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "PIRANOT, com dados do BC",
+          "url": "https://www.piranot.com.br/2026/12/28/noticias/economia/inadimplencia-recorde-credito-chega/"
+        },
+        {
+          "nome": "Terra, com Estadão",
+          "url": "https://www.terra.com.br/economia/inadimplencia-e-endividamento-batem-recorde-aponta-banco-central,04e76ccebaadf427e9ecf677d23824bbfyzd6z3q.html"
+        },
+        {
+          "nome": "O Estado CE",
+          "url": "https://oestadoce.com.br/economia/inadimplencia-e-endividamento-das-familias-atingem-niveis-recordes-diz-bc/"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "conexoes": [
+        "juros"
+      ],
+      "titulo": "BC fixa regras para empréstimo oferecido na hora do Pix: consentimento prévio e custo total na tela, a partir de julho de 2027",
+      "o_que": "A Instrução Normativa BCB nº 801, de 28/12, atualiza o manual de experiência do usuário do Pix. O banco ou a fintech só pode oferecer crédito durante o pagamento se o cliente tiver autorizado antes, e a primeira oferta só aparece 24 horas depois da autorização. Antes de contratar, a tela tem de mostrar valor, parcelas, custo total em reais e Custo Efetivo Total. As exigências valem a partir de 01/07/2027 e detalham a Resolução BCB nº 603, de outubro.",
+      "por_que": "Quem origina crédito por Pix perde o impulso da oferta na hora e passa a precisar de prova de consentimento. Para fundos e securitizadoras que compram esses recebíveis, a formalização do aceite vira item de verificação da carteira, porque contrato sem consentimento válido é contrato contestável.",
+      "nota_checagem": "A regra trata da oferta e da transparência; não limita juros nem proíbe o produto. A leitura é de reportagens sobre a norma, não do texto oficial.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Click Sergipe, com a norma",
+          "url": "https://www.clicksergipe.com.br/economia/103/113267/banco-central-anuncia-novas-regras-para-o-pix-em-2027-saiba-o-que-muda-para-os-consumidores.html"
+        },
+        {
+          "nome": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Noticia/4376712/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix"
+        },
+        {
+          "nome": "Marcas e Mercados",
+          "url": "https://marcasemercados.com.br/pix-2027-novas-regras-emprestimo-banco-central/"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "juros"
+      ],
+      "titulo": "Dívida bruta chega a 83,6% do PIB em novembro, a maior desde março de 2021",
+      "o_que": "O BC informou em 30/12 que a dívida bruta do governo geral subiu de 83,3% para 83,6% do PIB, ou R$ 11,4 trilhões. O setor público teve déficit primário de R$ 12,4 bilhões no mês, menor que os R$ 14,4 bilhões de novembro de 2025. No ano, a dívida avançou 5,4 pontos do PIB.",
+      "por_que": "O resultado antes dos juros melhorou e a dívida subiu assim mesmo: é a conta de juros que puxa. Isso liga o plano fiscal da nova equipe ao caminho da Selic e explica por que o prêmio dos títulos longos reage aos dois.",
+      "nota_checagem": "O recorde da série é de outubro de 2020, acima de 87%. O número de novembro já encosta nos 83,8% que o Tesouro projeta para o fim de 2026.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Melhor Investimento",
+          "url": "https://melhorinvestimento.net/noticias/divida-bruta-novembro-2026"
+        },
+        {
+          "nome": "Tribuna do Sertão, com O Globo",
+          "url": "https://www.tribunadosertao.com.br/financas/2026/12/30/1056003-divida-bruta-do-pais-chega-a-836-do-pib-maior-nivel-desde-marco-de-2021"
+        },
+        {
+          "nome": "BP Money",
+          "url": "https://bpmoney.com.br/economia/divida-publica-atinge-836-do-pib-maior-nivel-desde-2021/"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Desemprego cai a 5%, menor da série, e IGP-M fecha 2026 em 6,73%",
+      "o_que": "No trimestre até novembro, a desocupação medida pelo IBGE foi a 5%, a menor desde 2012, com renda média recorde de R$ 3.843. O IGP-M desacelerou de 1,24% para 0,43% em dezembro, acima dos 0,38% esperados, e acumulou 6,73% no ano. O Ibovespa fechou 29/12 em alta de 0,74%, aos 168.225 pontos.",
+      "por_que": "Emprego forte com inflação acima da meta dá ao Copom pouco espaço para cortar a Selic de 13,75% em janeiro. O IGP-M corrige aluguéis e contratos: quem tem recebível ou despesa indexada já pode atualizar o fluxo de 2027.",
+      "nota_checagem": "Parte da queda do desemprego é sazonal, segundo o próprio IBGE. Emprego recorde convive com inadimplência recorde das famílias, então o dado não prova folga no orçamento.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "SBT News, com dados do IBGE",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/desemprego-cai-para-5-no-trimestre-ate-novembro-menor-taxa-da-historia"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/"
+        },
+        {
+          "nome": "Vitória News, sobre o IGP-M",
+          "url": "https://vitorianews.com.br/ibovespa-sobe-074-e-dolar-fecha-a-r-568"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Governo indica Rossano Maranhão para presidir o Banco do Brasil no lugar de Tarciana Medeiros",
+      "o_que": "O banco confirmou a indicação em fato relevante de 29/12. Maranhão, funcionário de carreira, presidiu o BB entre 2004 e 2006, e o nome foi levado a Lula por Luiz Carlos Trabuco, futuro ministro da Fazenda. A troca vem depois de o lucro do terceiro trimestre cair 66,5%, para R$ 1,27 bilhão, com a crise no crédito rural.",
+      "por_que": "O BB é o maior financiador do agro, e a inadimplência rural bateu recorde em novembro. Uma nova gestão costuma rever provisões e política de crédito, o que afeta o balanço do banco e a oferta de crédito para produtores e para operações com lastro rural.",
+      "nota_checagem": "É indicação: o nome ainda passa pela governança do banco, e Tarciana fica no cargo até a posse. O Globo cita 05/01 como data; o fato relevante não a confirma.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/banco-do-brasil-bbas3-novo-presidente-indicacao/"
+        },
+        {
+          "nome": "Tribuna PR",
+          "url": "https://www.tribunapr.com.br/noticias/economia/lula-escolhe-rossano-maranhao-para-presidir-banco-do-brasil/"
+        },
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/rossano-maranhao-assume-presidencia-do-banco-do-brasil/"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Juro americano de dez anos volta a passar de 5%, e as bolsas dos EUA recuam no fim do ano",
+      "o_que": "O rendimento do título de dez anos tocou 5,1% em 29/12 e fechou perto de 5,06%, o maior fechamento desde o começo do mês, depois de um leilão fraco. O S&P 500 caiu 0,34%, para 7.393 pontos, e a Nasdaq, 0,6%, com ações de tecnologia pressionadas pelo roubo de código do Google e pelo custo da dívida da IA.",
+      "por_que": "Juro longo americano nesse nível encarece o financiamento de data centers e reduz o apelo de emergentes, o que limita a queda da taxa longa no Brasil. A ata do Fed, em 30/12 à tarde, pode mexer nessa conta antes da reunião de janeiro.",
+      "nota_checagem": "Muitas manchetes destacaram a cruz da morte do S&P 500, quando a média de 50 dias cai abaixo da de 200. É um retrato do que já caiu, não previsão: segundo levantamento citado na imprensa, o índice estava mais alto um ano depois em cerca de 70% dos casos desde 1950.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "TheStreet Pro",
+          "url": "https://pro.thestreet.com/market-commentary/stocks-slip-again-as-more-death-crosses-arrive"
+        },
+        {
+          "nome": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/30/us-treasury-yield-tops-5-percent-on-ai-investment-worries"
+        },
+        {
+          "nome": "FinanceFeeds, histórico da cruz da morte",
+          "url": "https://financefeeds.com/sp-500-flashes-first-death-cross-since-april-2025/"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "conexoes": [
+        "politica",
+        "negocios"
+      ],
+      "titulo": "China deve responder à lei de chips com passos pequenos no começo, dizem conselheiros do governo à Bloomberg",
+      "o_que": "Reportagem de 30/12, com pesquisadores e conselheiros ligados ao governo chinês, diz que Pequim tende a retaliar aos poucos quando a lei americana entrar em vigor, no fim desta semana, e a guardar as medidas maiores. O Ministério das Relações Exteriores prometeu contramedidas firmes. Parte da lei vale de imediato; exigências como o rastreamento de chips entram em até um ano.",
+      "por_que": "Reduz a chance de um corte brusco de terras raras já em janeiro, risco que rondava o mercado desde 23/12. A implantação em etapas e as isenções previstas deixam o impacto sobre Nvidia, AMD e ASML espalhado ao longo de 2027.",
+      "nota_checagem": "São previsões de conselheiros, não decisão anunciada. As fontes divergem num detalhe: a AP fala em vigência em 01/01, e outras, em 02/01.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Bloomberg, via The Edge Singapore",
+          "url": "https://www.theedgesingapore.com/news/china/china-expected-start-measured-retaliation-over-us-chip-curbs"
+        },
+        {
+          "nome": "Tilt",
+          "url": "https://tilt.now/news/story/2026-12-30-china-plans-measured-retaliation-over-us-ai-chip-curbs-a9ujrgbm1r5rj72tg0xdk8p19"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "cripto",
+        "ciber"
+      ],
+      "titulo": "Pesquisador da Ethereum Foundation diz ter ataque mais rápido, criado com IA, contra uma curva usada em segurança",
+      "o_que": "Em 30/12, Antonio Sanso afirmou que a equipe dele, com um modelo de IA não divulgado, achou um algoritmo que exige bem menos cálculo do que os métodos gerais conhecidos para atacar a curva P-521, e com vantagem menor na P-384. O grupo espera chegar à P-256, usada em sites e chaves de acesso, mas ainda não chegou. Não usa computador quântico.",
+      "por_que": "É mais um sinal de que a margem de segurança das curvas elípticas pode encolher por IA, sem esperar a computação quântica. Não aproxima uma quebra prática hoje, mas reforça o inventário de onde a instituição usa essas curvas e o plano de migração.",
+      "nota_checagem": "Nada foi publicado: nem o algoritmo, retido pelo impacto, nem a prova que permitiria conferir. O próprio autor diz que o resultado não representa quebra prática. Manchetes sobre chaves do Google e da Apple em risco tratam de um passo que ainda é expectativa, e a curva do bitcoin não foi citada.",
+      "relevancia": "alta",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "cripto-ia",
+      "fontes": [
+        {
+          "nome": "TokenPost",
+          "url": "https://www.tokenpost.com/news/technology/84045"
+        },
+        {
+          "nome": "PANews",
+          "url": "https://panews.io/articles/01a2c6cb-e22b-752e-9f6f-2de64cb0432e"
+        },
+        {
+          "nome": "Decrypt, via Yahoo",
+          "url": "https://tech.yahoo.com/cybersecurity/articles/ai-breakthrough-could-threaten-google-141501256.html"
+        }
+      ]
+    },
+    {
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Anônimo publica 18 milhões de linhas de código que dizem provar parte central do programa de Langlands",
+      "o_que": "Em 29/12, a conta constantterm pôs no GitHub uma biblioteca em Lean que afirma provar a reciprocidade de Langlands para os grupos GL(n), peça de um conjunto de conjecturas dos anos 1960 que liga áreas distantes da matemática. O pacote lista também a hipótese de Riemann generalizada. Segundo a Scientific American, o autor usou IA. Andrew Sutherland, do MIT, audita o código: cinco de oito checagens tinham passado em 29/12, sem erro encontrado.",
+      "por_que": "Se resistir, supera as provas anunciadas por laboratórios neste mês e mostra que o gargalo mudou: a máquina produz mais matemática do que as pessoas conseguem ler. Para o mercado, o paralelo é direto com modelos e códigos gerados por IA que ninguém na equipe sabe explicar.",
+      "nota_checagem": "Ninguém confirmou o resultado. Passar no Lean mostra que o código prova o que está escrito, não que as definições querem dizer o que os nomes sugerem, ressalva do próprio Sutherland. A autoria é desconhecida; a ligação com um matemático da Anthropic é especulação.",
+      "relevancia": "media",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "langlands-anonimo",
+      "fontes": [
+        {
+          "nome": "Pivot News",
+          "url": "https://pivotnews.ai/five/anonymous-github-release-claims-ai-assisted-proof-of"
+        },
+        {
+          "nome": "AI.info",
+          "url": "https://ai.info/news/anonymous-langlands-proof-lean-checks"
+        },
+        {
+          "nome": "ForkLog",
+          "url": "https://forklog.com/en/anonymous-github-user-claims-proof-of-langlands-reciprocity/"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Justiça americana suspende contratos perpétuos de ações na Kalshi, na Coinbase e na Bitnomial",
+      "o_que": "Em 29/12, a juíza Lorna Schofield, de Nova York, suspendeu a autorização dada em novembro pela CFTC, o regulador de derivativos, para contratos alavancados e sem vencimento sobre ações individuais. Ela entendeu que o órgão provavelmente não tinha poder para isso e que há risco para investidores e para o mercado de ações. A suspensão vale até a decisão final. O volume passava de US$ 1 bilhão por dia.",
+      "por_que": "É um freio na tentativa de levar o formato das corretoras de cripto para o mercado de ações sem as regras de valores mobiliários. Para quem acompanha tokenização e novos derivativos no Brasil, mostra que a disputa sobre qual regulador manda decide se o produto existe.",
+      "nota_checagem": "É decisão provisória e cabe recurso. Atinge contratos sobre ações individuais; os perpétuos de criptomoedas não estão nessa ordem.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
+        },
+        {
+          "nome": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/judge-blocks-kalshi-coinbase-stock-perpetuals/"
+        },
+        {
+          "nome": "MLQ.ai",
+          "url": "https://mlq.ai/news/judge-blocks-cftc-approval-of-single-stock-perpetuals-on-kalshi-coinbase/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Broadcom emprestaria até US$ 15,7 bilhões à Oracle para comprar os chips que ela mesma faz com a OpenAI",
+      "o_que": "O balanço da Oracle confirma um empréstimo com garantia de até US$ 15,7 bilhões, dado por um fornecedor não nomeado, ainda sem saques em 30/11. Em 29/12, o The Information informou, com duas fontes, que o fornecedor é a Broadcom e que o dinheiro serve para comprar os chips Jalapeño, desenhados pela OpenAI, que a Oracle poderia alugar à própria OpenAI.",
+      "por_que": "O fornecedor financia o cliente, que aluga ao usuário final: se a demanda da OpenAI falhar, o prejuízo volta para quem vendeu. É o mesmo tipo de circularidade que levou o seguro contra calote da Oracle ao recorde na semana passada.",
+      "nota_checagem": "O empréstimo é fato, está no documento entregue à SEC. O nome da Broadcom e o destino do dinheiro vêm de fontes anônimas, embora ela tenha informado um empréstimo do mesmo valor. O post que diz que a Oracle já tomou o dinheiro se adianta: é um limite.",
+      "relevancia": "media",
+      "checagem": "exagerado",
+      "via_x": true,
+      "fontes": [
+        {
+          "nome": "Oracle, balanço à SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526497485/orcl-20261130.htm"
+        },
+        {
+          "nome": "The Deep Dive, sobre o The Information",
+          "url": "https://thedeepdive.ca/broadcom-set-to-finance-oracles-purchase-of-openais-jalapeno-chips-through-15-7-billion-loan/"
+        },
+        {
+          "nome": "BusinessToday",
+          "url": "https://www.businesstoday.com.my/2026/12/30/oracle-secures-us15-7-billion-loan-to-buy-openais-custom-ai-chips/"
+        }
+      ]
     }
   ],
-  "sinais_x": [],
+  "sinais_x": [
+    {
+      "titulo": "Chefe de IA da Microsoft prevê grave perda de controle sobre a IA em 2027",
+      "texto": "Mustafa Suleyman publicou em 29/12 uma lista de 15 previsões, entre elas um incidente com agentes instalados num data center, um grande ataque a infraestrutura e uma pausa acertada entre governos. As previsões são dele e reais, mas são opinião, não evidência; ele mesmo dirige um laboratório que disputa essa corrida.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2138123925825470818",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "FedNow passa a fazer pagamentos internacionais em 04/01",
+      "texto": "O sistema de pagamento instantâneo do Fed vai poder carregar só o trecho americano de uma transferência internacional, por bancos que aderirem, com um banco intermediário. A parte de fora dos EUA continua pelos canais atuais. Não é um Pix internacional, e a regra é pública desde o começo de dezembro.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2137958460402565184",
+      "checagem": "exagerado"
+    },
+    {
+      "titulo": "Coautor do AlphaFold2 critica patente da Anthropic feita com ferramenta livre dele",
+      "texto": "Martin Steinegger, da Universidade Nacional de Seul, diz que a Anthropic usou o Foldseek, programa gratuito do laboratório dele, para achar enzimas que cortam DNA e pediu patente, enquanto o Claude bloqueia as perguntas de biologia dele. O uso da ferramenta e o pedido de patente são citados na imprensa; software livre costuma permitir esse uso, então a crítica é ética, não acusação de ilegalidade.",
+      "conta": "PolymarketMoney",
+      "nivel": "C",
+      "url": "https://x.com/PolymarketMoney/status/2138020985920000230",
+      "checagem": "confirmado"
+    },
+    {
+      "titulo": "Pesos do Gemini teriam sido roubados",
+      "texto": "O post lembra que o Google não negou o roubo dos pesos e daí fala em acesso irrestrito aos modelos. Não negar não é confirmar: a empresa só falou em código, e especialistas ouvidos pela Reuters dizem que não dá para saber. Virou hipótese em acompanhamento.",
+      "conta": "WatcherGuru",
+      "nivel": "C",
+      "url": "https://x.com/WatcherGuru/status/2138001277699477860",
+      "checagem": "nao_confirmado"
+    }
+  ],
   "implicacoes": [],
   "acompanhar": [
-    "O X não foi lido nesta edição.",
-    "30/12: ata da última reunião do Fed",
+    "30/12, às 16h: ata da última reunião do Fed, publicada depois desta atualização",
     "31/12: termina a sessão do Comitê Permanente da Assembleia Popular Nacional chinesa que fez a primeira leitura da lei de IA; faltam a íntegra do texto e as próximas leituras",
     "01/01/2027: o pacote de controle de exportação de chips vira lei sem a assinatura de Trump; faltam a regulamentação e as contramedidas prometidas pela China",
     "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe diante da projeção de dívida de 92,1% do PIB em 2031",
     "03/01/2027: posse do novo Congresso americano, com os democratas no comando da Câmara e do Senado",
-    "Cuba: se haverá novos ataques e a reação de Havana e de outros países",
+    "05/01: votação na Câmara dos EUA da resolução que limita novas ações contra Cuba",
     "05/01: primeiro fim de lock-up da Anthropic em 2027",
     "Anthropic: relatório de alinhamento prometido sobre as regras criadas pelo Opus 5.6 e explicação sobre os dados coletados pelo Umber Finch",
     "22/02/2027: Megaspeed volta ao tribunal em Singapura",
-    "26 e 27/01: reunião do Fed"
+    "26 e 27/01: reunião do Fed",
+    "Google: se os pesos dos modelos Gemini também foram copiados e quem é o invasor",
+    "Bancos da Holanda, da Bélgica e de Malta: volta dos canais digitais e conclusão das investigações",
+    "Banco do Brasil: aprovação interna e posse de Rossano Maranhão",
+    "04/01: FedNow começa a aceitar o trecho americano de pagamentos internacionais",
+    "Langlands e P-521: fim da auditoria de Andrew Sutherland (MIT) e publicação da prova prometida pela equipe de Antonio Sanso",
+    "01/07/2027: entram em vigor as regras do BC para crédito oferecido durante o Pix (Instrução Normativa BCB nº 801)"
   ],
   "glossario": [
     {
@@ -277,6 +680,26 @@
     {
       "termo": "Ata do Fed",
       "definicao": "Resumo detalhado da discussão da reunião de política monetária do banco central americano, publicado cerca de três semanas depois"
+    },
+    {
+      "termo": "Pesos do modelo",
+      "definicao": "Os bilhões de parâmetros numéricos ajustados no treino; quem tem os pesos consegue rodar o modelo por conta própria."
+    },
+    {
+      "termo": "Curva elíptica (P-256, P-384, P-521)",
+      "definicao": "Família de objetos matemáticos usada em assinaturas digitais e chaves de segurança; o número indica o tamanho em bits."
+    },
+    {
+      "termo": "Crédito livre e direcionado",
+      "definicao": "No livre, o banco define taxa e destino; no direcionado, regras do governo fixam uso ou taxa, como no crédito rural e no imobiliário."
+    },
+    {
+      "termo": "Contrato perpétuo",
+      "definicao": "Derivativo sem data de vencimento, em geral alavancado, que acompanha o preço de um ativo."
+    },
+    {
+      "termo": "Lean",
+      "definicao": "Linguagem em que provas matemáticas são escritas de modo que o computador confira cada passo."
     }
   ]
 }

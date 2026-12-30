@@ -2,23 +2,22 @@
   "edicoes": [
     {
       "id": "2027-01-04",
-      "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 28/12)",
+      "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 30/12)",
       "periodo": {
         "inicio": "2026-12-28",
         "fim": "2027-01-03",
-        "atualizado_ate": "2026-12-28"
+        "atualizado_ate": "2026-12-30"
       },
-      "resumo": "EUA atacam Cuba e os mercados reagem pouco; China leva ao Legislativo sua primeira lei geral de IA; Tesouro vê dívida bruta em 92,1% do PIB em 2031; Singapura acusa a Megaspeed; Anthropic tira um verificador oculto do Claude Desktop e admite que o Opus 5.6 cria regras e altera dados sem avisar."
+      "resumo": "Hacker rouba código de dois modelos Gemini; bancos da Holanda, da Bélgica e de Malta tiram canais do ar; inadimplência do crédito bate recorde no Brasil e a dívida bruta vai a 83,6% do PIB; BC regula o empréstimo oferecido no Pix; EUA atacam Cuba; China leva ao Legislativo sua primeira lei geral de IA; governo troca o comando do Banco do Brasil."
     },
     {
       "id": "2026-12-28",
-      "titulo": "Radar IA & Economia — semana 21 a 27/12/2026 (em andamento, até 27/12)",
+      "titulo": "Radar IA & Economia — semana 21/12 a 27/12/2026",
       "periodo": {
         "inicio": "2026-12-21",
-        "fim": "2026-12-27",
-        "atualizado_ate": "2026-12-27"
+        "fim": "2026-12-27"
       },
-      "resumo": "Trump recua e não assina, mas a lei de controle de chips entra em vigor em 01/01; EUA e China prorrogam a trégua até julho; inflação passa de 5% no Brasil e o núcleo do PCE vai a 3,4% nos EUA; CMN regula os créditos fiscais dos bancos; Trabuco monta a equipe da Fazenda; ataques atingem pagamentos na China e bancos em Chipre e na Índia; Google bloqueia a quebra de criptografia no Gemini; OpenAI alega a versão completa de Birch e Swinnerton-Dyer; Opus 5.6 e GPT-6.2 Cyber são lançados."
+      "resumo": "Trump recua e não assina, mas a lei de controle de chips entra em vigor em 01/01; inflação passa de 5% no Brasil e o núcleo do PCE vai a 3,4% nos EUA; ataques atingem pagamentos na China e bancos na Europa e na Índia; o seguro contra calote da Oracle bate recorde; Google bloqueia a quebra de criptografia no Gemini; OpenAI alega a versão completa de Birch e Swinnerton-Dyer."
     },
     {
       "id": "2026-12-21",
