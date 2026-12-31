@@ -9,16 +9,16 @@
   "publicado_em": "2026-12-28",
   "destaques": [
     {
-      "titulo": "Roubo de código no Google e bancos fora do ar",
-      "texto": "Um invasor copiou código de dois modelos Gemini a partir de uma credencial de funcionário, no primeiro furto conhecido em um grande laboratório de IA; não se sabe se os pesos foram junto. Na mesma semana, bancos da Holanda, da Bélgica e de Malta tiraram canais digitais do ar, parte por incidente e parte por precaução."
+      "titulo": "Roubo no Google, bancos fora do ar e Washington pede pressa na criptografia",
+      "texto": "Um invasor copiou código de dois modelos Gemini, e a Alphabet disse à SEC que o caso é relevante; a Anthropic teria barrado tentativas parecidas. Bancos da Holanda, da Bélgica e de Malta tiraram canais do ar, e a França fala em onda inédita de ataques. Em 30/12, o governo americano pediu troca rápida de parte da criptografia em uso, citando descobertas de laboratórios de IA."
     },
     {
-      "titulo": "Crédito no Brasil: inadimplência recorde e dívida em alta",
-      "texto": "O atraso acima de 90 dias chegou a 5,2% da carteira em novembro, recorde, com 6,3% entre as famílias. A dívida bruta foi a 83,6% do PIB, e o Tesouro a vê em 92,1% em 2031. É o quadro que a nova equipe da Fazenda recebe em 01/01, com desemprego na mínima e juros ainda em 13,75%."
+      "titulo": "Crédito no Brasil: inadimplência recorde, dívida em alta e emprego esfriando",
+      "texto": "O atraso acima de 90 dias chegou a 5,2% da carteira em novembro, recorde, com 6,3% entre as famílias. A dívida bruta foi a 83,6% do PIB, e o Tesouro a vê em 92,1% em 2031. O Caged fechou 12.751 vagas, o pior novembro desde 2020. É o quadro que a nova equipe da Fazenda recebe em 01/01, com a Selic em 13,75%."
     },
     {
-      "titulo": "EUA atacam Cuba, e o mercado reage pouco por ora",
-      "texto": "Caças americanos bombardearam instalações militares em Havana em 28/12, na primeira ação contra Cuba desde 1961. Cuba rompeu relações, e os democratas preparam votação para limitar novas ações. As bolsas recuaram pouco; o risco está numa escalada, a dias da entrada em vigor da lei de chips contra a China."
+      "titulo": "Fed indica mais altas, e o juro americano fica acima de 5%",
+      "texto": "A ata de dezembro mostra que quase todos os dirigentes do Fed veem novas altas como apropriadas e que a inflação parou de cair. O juro de dez anos segue acima de 5%, e as bolsas americanas recuaram pela terceira sessão. O ataque dos EUA a Cuba, em 28/12, ainda pesa pouco nos preços."
     }
   ],
   "itens": [
@@ -581,6 +581,171 @@
           "url": "https://www.businesstoday.com.my/2026/12/30/oracle-secures-us15-7-billion-loan-to-buy-openais-custom-ai-chips/"
         }
       ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Ata do Fed mostra alta unânime em dezembro e quase todos os dirigentes a favor de novas altas; bolsas dos EUA caem pela terceira sessão",
+      "o_que": "A ata da reunião de 8 e 9/12, divulgada em 30/12, registra votação de 12 a 0 pela alta de 0,25 ponto, para a faixa de 4% a 4,25%, e mostra que uma pequena parte dos dirigentes viu mérito em subir 0,5 ponto. Quase todos consideraram novas altas apropriadas no cenário básico, e a maioria avaliou que o avanço da inflação rumo a 2% parou; o núcleo do PCE estava em 3,3% em 12 meses até outubro. No dia, o S&P 500 caiu 0,84%, para 7.331 pontos, o Dow Jones, 0,98%, e a Nasdaq, 0,83%, com o juro de dez anos em 5,06%.",
+      "por_que": "Confirma que o Fed segue em ciclo de alta e que a reunião de 26 e 27/01 pode trazer nova elevação. Juro americano alto por mais tempo sustenta o dólar e encarece o financiamento de emergentes, o que reduz o espaço para o BC brasileiro cortar a Selic em 2027.",
+      "nota_checagem": "As bolsas já caíam antes da divulgação, então a queda do dia não pode ser atribuída só à ata.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "fontes": [
+        {
+          "nome": "Federal Reserve, ata da reunião de dezembro",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        },
+        {
+          "nome": "Trend and Ticker",
+          "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-30/fed-minutes-december-every-participant-backed-hike-inflation-stalled"
+        },
+        {
+          "nome": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+        }
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "ciber",
+        "cripto"
+      ],
+      "titulo": "Governo dos EUA pede troca imediata de parte da criptografia em uso e cita descobertas de laboratórios de IA",
+      "o_que": "Em 30/12, NSA, CISA, NIST, a Direção Nacional de Inteligência e o Escritório do Diretor Nacional de Cibersegurança publicaram uma declaração conjunta que complementa a de 02/12. O texto diz que descobertas matemáticas de laboratórios americanos de IA de fronteira revelaram achados que ameaçam parte da criptografia de chave pública e pede urgência maior. A mitigação deve ser imediata para DSA, grupos antigos de Diffie-Hellman e criptografia baseada em emparelhamentos; curvas elípticas como P-256 e Ed25519 devem ser trocadas rapidamente, enquanto P-384 e P-521 ficam fora dessa lista.",
+      "por_que": "É a primeira vez que o governo americano liga oficialmente avanços de IA a risco para algoritmos em uso amplo, como a P-256, presente em sites, chaves de acesso e sistemas de pagamento. O documento não descreve uma quebra, mas indica que o risco à criptografia atual ficou mais próximo do que se supunha. Para bancos, custodiantes e corretoras de cripto, a migração para os padrões pós-quânticos do NIST deixa de ser plano de longo prazo, mesmo sem prazo novo.",
+      "nota_checagem": "A declaração não diz quais são as descobertas, não nomeia empresas e não cita o bitcoin. A ligação com as fraquezas relatadas por OpenAI e Anthropic no começo de dezembro é feita pela imprensa.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "hipotese": "cripto-ia",
+      "fontes": [
+        {
+          "nome": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+        },
+        {
+          "nome": "CISA",
+          "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+        },
+        {
+          "nome": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+        }
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos",
+        "negocios"
+      ],
+      "titulo": "Alphabet diz à SEC que o roubo de código do Gemini é relevante, o FBI investiga, e a Anthropic teria barrado tentativas parecidas",
+      "o_que": "Em documento à SEC, a Alphabet classificou o incidente como relevante para investidores, sem explicar por quê. Segundo o Financial Times, o FBI investiga, e uma pessoa a par do caso disse que seria difícil recriar os modelos só com o código levado. Em 30/12, a Reuters informou que a Anthropic detectou e barrou tentativas de invasão semelhantes na mesma época, sem perda de código, dados, modelos ou pesos; a agência não conseguiu saber se o autor é o mesmo.",
+      "por_que": "Ao chamar o caso de relevante, a Alphabet admite efeito potencial sobre o negócio, o que abre espaço para questionamentos de investidores e reguladores. Se vários laboratórios foram alvo ao mesmo tempo, o risco deixa de ser de uma empresa e passa a ser do setor, que guarda nos arquivos de modelo ativos de dezenas de bilhões de dólares.",
+      "nota_checagem": "A parte da Anthropic vem de uma única fonte anônima, sem comentário oficial da empresa. Continua sem resposta se os pesos dos modelos Gemini foram copiados.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "hipotese": "gemini-pesos",
+      "fontes": [
+        {
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+        },
+        {
+          "nome": "Reuters, via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai"
+        }
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Primeiro-ministro da França fala em onda inédita de ciberataques com IA depois de o site da Assembleia sair do ar",
+      "o_que": "Em 30/12, Sébastien Lecornu disse que o país enfrenta uma onda de ataques sem precedente em escala e intensidade e que a IA permite ataques \"em escala industrial\". Na madrugada, o site da Assembleia Nacional foi desfigurado e saiu do ar, assim como um site de informações eleitorais. Em dezembro, vazamentos já tinham atingido o órgão das carteiras de imprensa, com dados de cerca de 157 mil pessoas, e um cadastro estatal com 81 milhões de registros, segundo o Ministério da Economia.",
+      "por_que": "Soma-se aos bancos da Holanda, da Bélgica e de Malta com canais fora do ar e aos ataques a pagamentos na China e na Índia: o fim de ano concentra incidentes, e governos passam a tratar a IA como fator de escala. É o ambiente que leva reguladores a cobrar testes de resiliência e planos de contingência das instituições financeiras.",
+      "nota_checagem": "O premiê não apresentou prova do uso de IA nesses ataques. A autoria também não está estabelecida: um site que acompanha vazamentos liga o ataque à Assembleia ao do cadastro estatal, e Paris já atribuiu ataques anteriores à Guarda Revolucionária do Irã, que nega.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "fontes": [
+        {
+          "nome": "AFP, via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/30/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit/"
+        }
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "modelos",
+      "titulo": "Anthropic passa a guardar por 30 dias os dados de empresas que usam o Opus 5.6, mesmo com contrato de retenção zero",
+      "o_que": "Desde o lançamento do modelo, em 21/12, a retenção zero de dados deixou de valer por padrão no Opus 5.6: a Anthropic ou a nuvem do cliente pode manter perguntas e respostas por 30 dias, e mensagens sinalizadas pelos sistemas de segurança podem ficar até dois anos. A regra vale na API, no Claude Code e nas nuvens da Amazon, do Google e da Microsoft. Há exceção mediante aprovação, e a documentação avisa que \"nem todo pedido é aprovado\"; as alternativas são ficar no Opus 5.5 ou usar um sistema em teste que guarda os dados na nuvem do próprio cliente. Em 29 e 30/12, clientes empresariais reclamaram à imprensa.",
+      "por_que": "Bancos, gestoras e fornecedores de software financeiro que prometem a seus clientes não guardar dados, por LGPD, sigilo ou contrato, podem não conseguir usar o modelo mais novo sem rever contratos e avaliações de risco de terceiros. A Anthropic justifica a mudança com a detecção de ataques que se espalham por várias requisições.",
+      "nota_checagem": "A guarda de até dois anos para mensagens sinalizadas já existia na regra anterior; a novidade é o padrão de 30 dias para quem tinha retenção zero.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "fontes": [
+        {
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        },
+        {
+          "nome": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+        }
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Brasil fecha 12.751 vagas formais em novembro, o pior novembro desde 2020; Ibovespa termina 2026 com alta de 4,33% e dólar sobe 4,39%",
+      "o_que": "O Caged, divulgado em 30/12 pelo Ministério do Trabalho, somou 1,91 milhão de admissões e 1,92 milhão de desligamentos: comércio e serviços abriram vagas, e construção, indústria e agropecuária fecharam. Com ajuste sazonal, a gestora ASA calcula saldo positivo de 13,9 mil. No último pregão do ano, o Ibovespa caiu 0,07%, a 168.104 pontos, e acumulou queda de 5,74% em dezembro; o dólar subiu 0,92%, a R$ 5,73, e a taxa do DI para janeiro de 2028 recuou a 13,36%.",
+      "por_que": "O emprego formal perde fôlego enquanto a desocupação medida pelo IBGE está na mínima, sinal de que o mercado de trabalho começa a esfriar com a Selic em 13,75%. Isso entra nas contas para o primeiro corte de juros em 2027 e, junto com a inadimplência recorde, no crédito às famílias. A B3 só reabre em 04/01.",
+      "nota_checagem": "Novembro costuma ser fraco para o emprego formal, e o número com ajuste sazonal é menos negativo que o saldo bruto.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "fontes": [
+        {
+          "nome": "IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/caged-novembro-2026-emprego-formal-2027"
+        },
+        {
+          "nome": "Suno Notícias",
+          "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/"
+        }
+      ],
+      "via_x": false
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Banco central da China fixa o yuan abaixo de 6,7 por dólar pela primeira vez desde 2022, e Pequim libera subsídios ao consumo para 2027",
+      "o_que": "Em 30/12, o PBoC fixou a taxa central em 6,6998 por dólar, a mais forte desde julho de 2022, mas 196 pontos mais fraca do que esperava o mercado, o que indica que ele tenta frear a valorização. A cesta de moedas do CFETS chegou a 106,46, alta de 8,6% no ano. Nesta semana, a comissão de planejamento (NDRC) liberou a primeira parcela de 40 bilhões de yuans em títulos de prazo ultralongo para a troca de bens de consumo e mais 49 bilhões para cerca de 2.500 projetos; as bolsas chinesas subiram.",
+      "por_que": "Mostra Pequim aceitando moeda mais forte, mas controlando o ritmo, enquanto usa subsídios para sustentar o consumo a dias de a lei americana de chips entrar em vigor. Para exportadores brasileiros de commodities, a força da demanda chinesa em 2027 é a variável a acompanhar.",
+      "relevancia": "baixa",
+      "checagem": "confirmado",
+      "fontes": [
+        {
+          "nome": "Reuters, via The Edge Malaysia",
+          "url": "https://theedgemalaysia.com/node/831372"
+        },
+        {
+          "nome": "XTB",
+          "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-chinese-subsidies-lift-asia-yield-pressure-weighs-on-wall-street"
+        }
+      ],
+      "via_x": false
     }
   ],
   "sinais_x": [
@@ -619,22 +784,25 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "30/12, às 16h: ata da última reunião do Fed, publicada depois desta atualização",
     "31/12: termina a sessão do Comitê Permanente da Assembleia Popular Nacional chinesa que fez a primeira leitura da lei de IA; faltam a íntegra do texto e as próximas leituras",
     "01/01/2027: o pacote de controle de exportação de chips vira lei sem a assinatura de Trump; faltam a regulamentação e as contramedidas prometidas pela China",
     "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe diante da projeção de dívida de 92,1% do PIB em 2031",
+    "04/01/2027: a B3 volta a operar depois do feriado de ano-novo",
     "03/01/2027: posse do novo Congresso americano, com os democratas no comando da Câmara e do Senado",
     "05/01: votação na Câmara dos EUA da resolução que limita novas ações contra Cuba",
     "05/01: primeiro fim de lock-up da Anthropic em 2027",
     "Anthropic: relatório de alinhamento prometido sobre as regras criadas pelo Opus 5.6 e explicação sobre os dados coletados pelo Umber Finch",
     "22/02/2027: Megaspeed volta ao tribunal em Singapura",
-    "26 e 27/01: reunião do Fed",
-    "Google: se os pesos dos modelos Gemini também foram copiados e quem é o invasor",
+    "26 e 27/01: reunião do Fed; a ata de dezembro indica que quase todos os dirigentes veem novas altas como apropriadas",
+    "Google: se os pesos dos modelos Gemini também foram copiados, quem é o invasor e se há ligação com as tentativas contra a Anthropic",
     "Bancos da Holanda, da Bélgica e de Malta: volta dos canais digitais e conclusão das investigações",
     "Banco do Brasil: aprovação interna e posse de Rossano Maranhão",
     "04/01: FedNow começa a aceitar o trecho americano de pagamentos internacionais",
     "Langlands e P-521: fim da auditoria de Andrew Sutherland (MIT) e publicação da prova prometida pela equipe de Antonio Sanso",
-    "01/07/2027: entram em vigor as regras do BC para crédito oferecido durante o Pix (Instrução Normativa BCB nº 801)"
+    "01/07/2027: entram em vigor as regras do BC para crédito oferecido durante o Pix (Instrução Normativa BCB nº 801)",
+    "Criptografia: quais descobertas estão por trás da declaração do governo americano de 30/12 e como ficam os prazos do NIST para abandonar curvas elípticas com menos de 384 bits",
+    "Anthropic: quantos clientes conseguem exceção à guarda de dados por 30 dias no Opus 5.6",
+    "França: autoria dos ataques ao site da Assembleia Nacional e ao cadastro estatal"
   ],
   "glossario": [
     {
@@ -704,6 +872,34 @@
     {
       "termo": "Lean",
       "definicao": "Linguagem em que provas matemáticas são escritas de modo que o computador confira cada passo."
+    },
+    {
+      "termo": "Criptografia de chave pública",
+      "definicao": "Sistemas que usam um par de chaves, uma pública e uma privada, para cifrar e assinar; incluem RSA, DSA, Diffie-Hellman e curvas elípticas como P-256 e Ed25519, usadas em sites, pagamentos e carteiras de cripto"
+    },
+    {
+      "termo": "DSA e Diffie-Hellman",
+      "definicao": "Algoritmos clássicos de assinatura digital (DSA) e de troca de chaves (Diffie-Hellman); versões antigas foram colocadas pelo governo americano entre as que devem ser substituídas já"
+    },
+    {
+      "termo": "Relevante (material), para a SEC",
+      "definicao": "Informação que um investidor razoável consideraria importante para decidir; empresas abertas nos EUA precisam divulgá-la"
+    },
+    {
+      "termo": "Retenção zero de dados (ZDR)",
+      "definicao": "Acordo em que o fornecedor do modelo de IA não guarda as perguntas e respostas do cliente depois de processá-las"
+    },
+    {
+      "termo": "Caged",
+      "definicao": "Cadastro Geral de Empregados e Desempregados, do Ministério do Trabalho; mede admissões e demissões com carteira assinada a cada mês"
+    },
+    {
+      "termo": "Ptax",
+      "definicao": "Taxa de câmbio de referência calculada pelo Banco Central a partir de consultas ao mercado; a do último dia útil do ano serve de base para contratos e balanços"
+    },
+    {
+      "termo": "Taxa central do yuan",
+      "definicao": "Cotação de referência que o banco central chinês fixa todo dia; o yuan pode oscilar até 2% acima ou abaixo dela"
     }
   ]
 }

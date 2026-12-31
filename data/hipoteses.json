@@ -9,7 +9,7 @@
         "modelos"
       ],
       "status": "em_aberto",
-      "situacao": "O Google confirmou o roubo de código de dois modelos, mas não disse se os pesos foram copiados; o FBI investiga.",
+      "situacao": "O Google confirmou o roubo de código de dois modelos e chamou o caso de relevante em documento à SEC, mas não disse se os pesos foram copiados; o FBI investiga, e a Anthropic teria barrado tentativas parecidas.",
       "aberta_em": "2026-12-30",
       "historico": [
         {
@@ -29,6 +29,23 @@
             {
               "nome": "Global Banking & Finance, com Reuters",
               "url": "https://www.globalbankingandfinance.com/google-attacker-stole-code-two-gemini-ai-models-testing/"
+            }
+          ],
+          "edicao": "2027-01-04"
+        },
+        {
+          "data": "2026-12-30",
+          "checagem": "confirmado",
+          "titulo": "Alphabet chama o caso de relevante à SEC e segue sem falar dos pesos",
+          "texto": "Em documento à SEC, a Alphabet classificou o roubo como relevante, sem explicar por quê; o FBI investiga, segundo o Financial Times. Uma fonte disse à Reuters que a Anthropic barrou tentativas parecidas na mesma época, sem perdas.",
+          "fontes": [
+            {
+              "nome": "The Decoder",
+              "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+            },
+            {
+              "nome": "Reuters, via Euronext",
+              "url": "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai"
             }
           ],
           "edicao": "2027-01-04"
@@ -391,7 +408,7 @@
         "cripto"
       ],
       "status": "em_aberto",
-      "situacao": "As empresas confirmaram fraquezas e bloqueiam o uso de seus modelos para quebrar criptografia; em 30/12, um pesquisador da Ethereum Foundation relatou ataque mais rápido à curva P-521, sem publicar o método. Nenhuma quebra de chave em uso foi mostrada nem conferida de forma independente.",
+      "situacao": "As empresas confirmaram fraquezas, e em 30/12 o governo americano disse que descobertas de laboratórios de IA ameaçam parte da criptografia de chave pública, pedindo troca imediata de alguns algoritmos e rápida de curvas como a P-256. Nenhuma quebra de chave em uso foi mostrada nem conferida de forma independente.",
       "aberta_em": "2026-11-30",
       "historico": [
         {
@@ -561,6 +578,23 @@
             {
               "nome": "PANews",
               "url": "https://panews.io/articles/01a2c6cb-e22b-752e-9f6f-2de64cb0432e"
+            }
+          ],
+          "edicao": "2027-01-04"
+        },
+        {
+          "data": "2026-12-30",
+          "checagem": "confirmado",
+          "titulo": "Governo dos EUA diz que descobertas de laboratórios de IA ameaçam parte da criptografia de chave pública",
+          "texto": "Declaração conjunta de NSA, CISA, NIST e outros órgãos pede troca imediata de DSA, grupos antigos de Diffie-Hellman e criptografia por emparelhamentos, e rápida de curvas como P-256 e Ed25519. Não descreve quebra nem nomeia as descobertas.",
+          "fontes": [
+            {
+              "nome": "NIST",
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+            },
+            {
+              "nome": "CISA",
+              "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
             }
           ],
           "edicao": "2027-01-04"
