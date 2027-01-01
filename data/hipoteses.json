@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "hipoteses": [
     {
       "id": "gemini-pesos",
@@ -408,7 +408,7 @@
         "cripto"
       ],
       "status": "em_aberto",
-      "situacao": "As empresas confirmaram fraquezas, e em 30/12 o governo americano disse que descobertas de laboratórios de IA ameaçam parte da criptografia de chave pública, pedindo troca imediata de alguns algoritmos e rápida de curvas como a P-256. Nenhuma quebra de chave em uso foi mostrada nem conferida de forma independente.",
+      "situacao": "As empresas confirmaram fraquezas, e em 30/12 o governo americano disse que descobertas de laboratórios de IA ameaçam parte da criptografia de chave pública; o NIST marcou o fim de 2027 para barrar P-256 e Ed25519 em usos novos. Nenhuma quebra de chave em uso foi mostrada nem conferida de forma independente.",
       "aberta_em": "2026-11-30",
       "historico": [
         {
@@ -595,6 +595,23 @@
             {
               "nome": "CISA",
               "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+            }
+          ],
+          "edicao": "2027-01-04"
+        },
+        {
+          "data": "2026-12-30",
+          "checagem": "confirmado",
+          "titulo": "NIST fixa 31/12/2027 para barrar curvas menores que 384 bits em usos novos",
+          "texto": "O novo cronograma deprecia desde já P-256 e Ed25519 e as proíbe para uso novo depois de 2027. No bitcoin, a proposta Waystone foi revista para manter a secp256k1 ao lado de opções pós-quânticas; seus autores dizem que nenhum ataque público conhecido a enfraquece hoje.",
+          "fontes": [
+            {
+              "nome": "Let's Data Science",
+              "url": "https://letsdatascience.com/news/nist-deprecates-p-256-and-ed25519-sets-2027-cutoff-for-new-u-46454690"
+            },
+            {
+              "nome": "Gizmodo",
+              "url": "https://gizmodo.com/bitcoin-takes-major-step-toward-securing-itself-against-quantum-ai-attacks-2000859286"
             }
           ],
           "edicao": "2027-01-04"

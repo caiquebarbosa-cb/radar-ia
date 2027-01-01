@@ -2,13 +2,13 @@
   "edicoes": [
     {
       "id": "2027-01-04",
-      "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 30/12)",
+      "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 31/12)",
       "periodo": {
         "inicio": "2026-12-28",
         "fim": "2027-01-03",
-        "atualizado_ate": "2026-12-30"
+        "atualizado_ate": "2026-12-31"
       },
-      "resumo": "Hacker rouba código de dois modelos Gemini e a Alphabet diz à SEC que o caso é relevante; governo dos EUA pede troca rápida de parte da criptografia, citando descobertas de laboratórios de IA; ata do Fed indica mais altas; inadimplência recorde, dívida em 83,6% do PIB e Caged negativo no Brasil; BC regula o empréstimo no Pix; EUA atacam Cuba; China leva ao Legislativo sua primeira lei geral de IA."
+      "resumo": "Hacker rouba código de dois modelos Gemini e a Alphabet diz à SEC que o caso é relevante; governo dos EUA pede troca rápida de parte da criptografia, e o NIST marca o fim de 2027 para barrar a P-256; ata do Fed indica mais altas, e o petróleo dispara com o Irã no último dia do ano; inadimplência recorde e dívida em 83,6% do PIB no Brasil; EUA atacam Cuba; China aprova Lei Financeira e abre à consulta sua lei de IA."
     },
     {
       "id": "2026-12-28",

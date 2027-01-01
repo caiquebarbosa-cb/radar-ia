@@ -1,24 +1,24 @@
 {
   "id": "2027-01-04",
-  "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 30/12)",
+  "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 31/12)",
   "periodo": {
     "inicio": "2026-12-28",
     "fim": "2027-01-03",
-    "atualizado_ate": "2026-12-30"
+    "atualizado_ate": "2026-12-31"
   },
   "publicado_em": "2026-12-28",
   "destaques": [
     {
-      "titulo": "Roubo no Google, bancos fora do ar e Washington pede pressa na criptografia",
-      "texto": "Um invasor copiou código de dois modelos Gemini, e a Alphabet disse à SEC que o caso é relevante; a Anthropic teria barrado tentativas parecidas. Bancos da Holanda, da Bélgica e de Malta tiraram canais do ar, e a França fala em onda inédita de ataques. Em 30/12, o governo americano pediu troca rápida de parte da criptografia em uso, citando descobertas de laboratórios de IA."
+      "titulo": "Roubo no Google, bancos fora do ar e prazo para trocar a criptografia",
+      "texto": "Um invasor copiou código de dois modelos Gemini, e a Alphabet disse à SEC que o caso é relevante; a Anthropic confirmou ter resistido a ataques na mesma semana. Bancos da Holanda, da Bélgica e de Malta tiraram canais do ar. Em 30/12, o governo americano citou descobertas de laboratórios de IA para pedir troca rápida de parte da criptografia, e o NIST marcou o fim de 2027 para barrar P-256 e Ed25519 em usos novos."
     },
     {
       "titulo": "Crédito no Brasil: inadimplência recorde, dívida em alta e emprego esfriando",
       "texto": "O atraso acima de 90 dias chegou a 5,2% da carteira em novembro, recorde, com 6,3% entre as famílias. A dívida bruta foi a 83,6% do PIB, e o Tesouro a vê em 92,1% em 2031. O Caged fechou 12.751 vagas, o pior novembro desde 2020. É o quadro que a nova equipe da Fazenda recebe em 01/01, com a Selic em 13,75%."
     },
     {
-      "titulo": "Fed indica mais altas, e o juro americano fica acima de 5%",
-      "texto": "A ata de dezembro mostra que quase todos os dirigentes do Fed veem novas altas como apropriadas e que a inflação parou de cair. O juro de dez anos segue acima de 5%, e as bolsas americanas recuaram pela terceira sessão. O ataque dos EUA a Cuba, em 28/12, ainda pesa pouco nos preços."
+      "titulo": "Fed indica mais altas, o petróleo dispara e Wall Street fecha o ano com 6%",
+      "texto": "A ata de dezembro mostra que quase todos os dirigentes do Fed veem novas altas como apropriadas. No último dia do ano, o Brent chegou a subir 7%, a cerca de US$ 90, com Trump avaliando novo ataque ao Irã, e o juro de dez anos foi a 5,21%. O S&P 500 fechou 2026 com alta de 6,1%, a menor desde 2022, e o cobre saltou com a nova tarifa americana."
     }
   ],
   "itens": [
@@ -746,6 +746,215 @@
         }
       ],
       "via_x": false
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "negocios",
+        "juros"
+      ],
+      "titulo": "Petróleo sobe cerca de 7% com Trump avaliando novo ataque ao Irã, e Wall Street fecha 2026 com a menor alta anual desde 2022",
+      "o_que": "Em 31/12, o Brent chegou a subir 7% e passou de US$ 90 por barril, depois de o New York Times e o Wall Street Journal relatarem, em 30/12, que Trump estuda novos ataques militares ao Irã; ao Axios, ele disse que ainda não decidiu. No último pregão do ano, o S&P 500 caiu 0,9%, a 7.265,61 pontos, a quarta queda seguida, e fechou 2026 com alta de 6,1%; a Nasdaq subiu 5,4% no ano e o Dow, 3%. O juro do título americano de dez anos foi a 5,21%, e o de dois anos, a 4,99%, contra cerca de 3,5% no começo do ano.",
+      "por_que": "Petróleo perto de US$ 90 reforça a inflação que levou o Fed a indicar novas altas na ata de dezembro, e juro longo americano acima de 5% encarece o crédito no mundo todo, inclusive para emergentes como o Brasil. A B3 não abriu em 31/12: o efeito chega aos preços locais em 04/01, junto com a lei de chips e a tarifa do cobre já em vigor.",
+      "nota_checagem": "Não há decisão de ataque: as reportagens citam autoridades sem nome, e o próprio Trump diz que não decidiu. O fechamento do Brent varia entre as fontes, de US$ 89,42 a US$ 90,17.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo Finance, com a AP",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        },
+        {
+          "nome": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/"
+        },
+        {
+          "nome": "Tilt",
+          "url": "https://tilt.now/news/story/2026-12-31-trump-says-no-decision-yet-on-new-iran-strikes-as-brent-cvjc4t18777ap3mo8l9fojs7q"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Trump taxa em 15% o cobre refinado a partir de 01/01 e sanciona lei que proíbe carros chineses por pelo menos 15 anos",
+      "o_que": "Em 30/12, Trump assinou proclamação, com base na Seção 232, que cobra tarifa de 15% sobre cobre refinado e ligas a partir de 01/01/2027 e de 30% a partir de 01/01/2028; o Departamento de Comércio ainda vai propor incluir derivados. Em 31/12, o cobre em Nova York chegou a subir 19% e terminou perto de 10% acima; em Londres e Xangai, a alta chegou a 9%. No mesmo dia 30, ele sancionou a Connected Vehicle Security Act, que proíbe importar, fabricar e vender veículos ligados a China, Rússia, Irã e Coreia do Norte, além de certos softwares e componentes, inclusive de IA embarcada.",
+      "por_que": "O Chile responde por 46% do cobre refinado que os EUA importam. O prêmio de Nova York sobre Londres, que passou de menos de US$ 100 para cerca de US$ 900 por tonelada, atrai metal para os EUA e pode apertar a oferta no resto do mundo, num insumo essencial para data centers e redes elétricas. A lei dos carros fixa por 15 anos regras que antes dependiam de norma do governo e se soma à lei de chips na disputa com a China, que chamou a medida de protecionismo.",
+      "nota_checagem": "Parte da alta do cobre se desfez no mesmo dia: analistas lembram estoques recordes na bolsa americana e previsão de excedente global em 2027. A decisão de julho de 2025 já previa essas alíquotas, mas tinha deixado o cobre refinado de fora.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Casa Branca",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+        },
+        {
+          "nome": "Reuters, via Investing.com",
+          "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html"
+        },
+        {
+          "nome": "PBS NewsHour, com a AP",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+        }
+      ]
+    },
+    {
+      "categoria": "juros",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "China aprova sua primeira lei geral do sistema financeiro e dá ao yuan digital status de moeda legal, com vigência em 01/04",
+      "o_que": "Em 31/12, o Comitê Permanente da Assembleia Popular Nacional aprovou a Lei Financeira, a revisão da lei de supervisão bancária e mudanças na lei do Banco Popular da China (PBoC), todas em vigor em 01/04/2027. Segundo a Xinhua, a nova lei do banco central diz que o renminbi existe em forma física e digital, proíbe recusá-lo como pagamento no país e põe o PBoC à frente da política macroprudencial. No mesmo dia, o PMI oficial da indústria ficou em 49,5, o terceiro mês seguido abaixo de 50, linha que separa expansão de contração; o de serviços foi a 50.",
+      "por_que": "O yuan digital ganha base legal na segunda maior economia do mundo, referência para o debate sobre moedas digitais de bancos centrais e stablecoins. Segundo analistas ouvidos pelo South China Morning Post, a Lei Financeira reúne regras antes espalhadas e fecha lacunas de supervisão, num momento de indústria fraca e de yuan mais forte que 6,7 por dólar.",
+      "nota_checagem": "A íntegra das leis não foi consultada; os detalhes vêm do resumo oficial e da imprensa. Ainda não está claro nas fontes abertas o que muda nos poderes para impor perdas a credores de bancos em crise.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Governo da China, com a Xinhua",
+          "url": "https://english.www.gov.cn/news/202612/31/content_WS6b3668d7c6d00ca5f9a0f322.html"
+        },
+        {
+          "nome": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/policy/article/3379946/china-passes-first-overarching-financial-law-underpin-powerhouse-ambitions"
+        },
+        {
+          "nome": "TechFlow, sobre a lei do PBoC",
+          "url": "https://www.techflowpost.com/en-US/newsletter/151912/revised-pboc-law-digital-renminbi-legal-tender"
+        },
+        {
+          "nome": "investingLive, sobre o PMI",
+          "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "titulo": "China abre à consulta pública o texto da lei de IA: multas de até 10 milhões de yuans e alcance sobre empresas estrangeiras",
+      "o_que": "Em 31/12, o Legislativo chinês publicou a íntegra do projeto, com 81 artigos, para 30 dias de comentários, até perto de 29/01. O texto cria a categoria de \"IA-chave\", definida pelo peso econômico, pela autonomia e pelo dano que um ataque causaria, com testes de segurança, avaliação de impacto e supervisão humana obrigatórios. Também exige rotular conteúdo gerado por IA e comunicar incidentes, e isenta de responsabilidade quem libera modelo aberto e gratuito com os riscos explicados, salvo dolo ou culpa grave. As multas chegam a 10 milhões de yuans, cerca de US$ 1,5 milhão, nos casos mais graves.",
+      "por_que": "A lei vale também para empresas de fora que ofereçam IA na China ou cujos sistemas afetem a segurança ou os interesses chineses, e autoriza contramedidas contra medidas estrangeiras consideradas discriminatórias, um recado à lei de chips americana. Para quem compara marcos regulatórios, é o contraponto ao AI Act europeu e ao PL 2338/2023, adiado na Câmara para fevereiro.",
+      "nota_checagem": "Os artigos citados vêm de tradução não oficial, e o prazo exato da consulta foi informado por sites especializados, não conferido no portal do Legislativo. A data de vigência está em branco, e o texto ainda deve passar por mais duas leituras, com aprovação esperada só no fim de 2027.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "China Fact Check, tradução do projeto",
+          "url": "https://chinafactcheck.substack.com/p/china-releases-its-draft-ai-law-full"
+        },
+        {
+          "nome": "NPC Observer",
+          "url": "https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/"
+        },
+        {
+          "nome": "Geekiki",
+          "url": "https://geekiki.com/blog/lei-de-ia-da-china-entra-em-consulta-publica-com-rascunho-de-81-artigos?lang=en"
+        }
+      ]
+    },
+    {
+      "categoria": "modelos",
+      "titulo": "SpaceX abre o Grok 5 em teste, e avaliação independente põe o modelo em quarto lugar, atrás do Claude Opus 5.6",
+      "o_que": "Em 31/12, a SpaceXSI, braço de IA da SpaceX, que comprou a xAI em fevereiro, abriu um beta do Grok 5 para programação, engenharia e trabalho de escritório, com acesso para assinantes do plano Ultra e testadores aprovados. A empresa diz que ele supera os modelos públicos em testes montados com problemas da Tesla e da SpaceX. Na API, custa US$ 2 por milhão de tokens de entrada e US$ 6 por milhão de saída, já com 50% de desconto durante o teste.",
+      "por_que": "No índice da Artificial Analysis, o Grok 5 fez 60 pontos, 25 acima do Grok 4.7, atrás do Claude Opus 5.6 (65), do Claude Fable 5.2 (62) e do GPT-6.3 Astra (61); lidera só num teste de tarefas longas de escritório. Um modelo perto da fronteira a esse preço pressiona os concorrentes e interessa a quem usa IA em volume em backoffice e análise.",
+      "nota_checagem": "Os testes em que o Grok 5 aparece em primeiro foram criados pela própria empresa, com trabalho da Tesla e da SpaceX; na tabela dela, o Opus 5.6 vence em raciocínio e em tarefas de terminal. Os resultados de segurança só sairão no relatório técnico do modelo.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+        },
+        {
+          "nome": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        }
+      ]
+    },
+    {
+      "categoria": "ciber",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "Amodei confirma que a Anthropic resistiu a ataques na semana do roubo no Google e põe segurança como prioridade de 2027",
+      "o_que": "Em post no X no fim de 30/12, Dario Amodei disse que a empresa evitou ser comprometida pelos ataques da semana e admitiu que resistir ou cair pode envolver \"muita sorte\". Ele contou que a Anthropic vem transferindo parte dos melhores pesquisadores de capacidades para a segurança e que vai ampliar isso em janeiro. Segundo o Yahoo Finance, a empresa também adiou em ao menos seis semanas o pré-treino do próximo modelo.",
+      "por_que": "É a primeira confirmação pública da própria empresa, depois de a Reuters relatar as tentativas com fonte anônima. Se os laboratórios de fronteira viraram alvo ao mesmo tempo, o risco de roubo de modelos passa a pesar na avaliação de fornecedores de IA por bancos e gestoras e na tese de investimento do setor.",
+      "nota_checagem": "Amodei não disse quem atacou nem se foi o mesmo grupo que invadiu o Google. A afirmação de que nada foi levado é da empresa, sem verificação externa.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html"
+        },
+        {
+          "nome": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority"
+        }
+      ]
+    },
+    {
+      "categoria": "quantica",
+      "conexoes": [
+        "cripto",
+        "ciber"
+      ],
+      "titulo": "NIST marca o fim de 2027 para barrar P-256 e Ed25519 em usos novos, e desenvolvedores do bitcoin se aproximam de um acordo pós-quântico",
+      "o_que": "Junto com a declaração conjunta de 30/12, o NIST publicou um cronograma mais curto: curvas elípticas com menos de 384 bits, como P-256 e Ed25519, ficam depreciadas desde já e proibidas para uso novo depois de 31/12/2027, salvo para verificar assinaturas antigas; RSA e curvas maiores ficam depreciados depois de 2028, e todo algoritmo vulnerável a computador quântico deve ser proibido depois de 2032. No bitcoin, Matt Corallo revisou a proposta Waystone, que cria um novo tipo de saída em que cada gasto pode exigir a curva atual (secp256k1), a P-521, um esquema baseado em hash ou uma combinação deles, e defensores da proposta rival, a Hashstone, apoiaram a mudança.",
+      "por_que": "É o primeiro prazo com data para tirar de uso algoritmos presentes em sites, chaves de acesso, certificados e sistemas de pagamento, e bancos e custodiantes que atendem o governo americano terão de acompanhá-lo. No bitcoin, a convergência reduz o risco de uma briga longa sobre o caminho da migração, mas a ativação ainda não tem data.",
+      "nota_checagem": "O cronograma vem de reportagens especializadas; a página do NIST não foi consultada diretamente. Nem o governo nem os laboratórios publicaram as descobertas. Os autores da Waystone dizem que nenhum ataque público conhecido enfraquece hoje a secp256k1 a ponto de importar, e uma autoridade americana chamou o risco às curvas elípticas de preocupante, mas menos urgente.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "hipotese": "cripto-ia",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/nist-deprecates-p-256-and-ed25519-sets-2027-cutoff-for-new-u-46454690"
+        },
+        {
+          "nome": "Gizmodo",
+          "url": "https://gizmodo.com/bitcoin-takes-major-step-toward-securing-itself-against-quantum-ai-attacks-2000859286"
+        },
+        {
+          "nome": "Global Eye 24",
+          "url": "https://globaleye24.com/news/bitcoin-climbs-above-51-000-after-developers-agree-a-quantum-fix-7704"
+        }
+      ]
+    },
+    {
+      "categoria": "cripto",
+      "conexoes": [
+        "juros"
+      ],
+      "titulo": "Bitcoin fecha 2026 com queda de cerca de 43%, o segundo ano seguido no vermelho",
+      "o_que": "O bitcoin terminou o ano perto de US$ 49,3 mil na Coinbase, com queda de 43,6% em 2026, e ficou 47,2% abaixo do fechamento de 2024, segundo o TokenPost. Em meados de dezembro, a Bloomberg já comparava a perda com a alta de mais de 37% do Brent e a estabilidade das bolsas globais no ano.",
+      "por_que": "Num ano de guerra, inflação em alta e tensão geopolítica, o bitcoin caiu muito mais que as bolsas, o que enfraquece o argumento de proteção contra crises. O ano coincidiu com juros americanos acima de 5% e com o debate sobre o risco da IA e da computação quântica à criptografia que protege a rede.",
+      "nota_checagem": "A queda anual varia entre as fontes, de 42% a 44%, conforme o horário e a corretora usados como referência.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/84949"
+        },
+        {
+          "nome": "Bloomberg Law",
+          "url": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -784,7 +993,6 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "31/12: termina a sessão do Comitê Permanente da Assembleia Popular Nacional chinesa que fez a primeira leitura da lei de IA; faltam a íntegra do texto e as próximas leituras",
     "01/01/2027: o pacote de controle de exportação de chips vira lei sem a assinatura de Trump; faltam a regulamentação e as contramedidas prometidas pela China",
     "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe diante da projeção de dívida de 92,1% do PIB em 2031",
     "04/01/2027: a B3 volta a operar depois do feriado de ano-novo",
@@ -800,9 +1008,17 @@
     "04/01: FedNow começa a aceitar o trecho americano de pagamentos internacionais",
     "Langlands e P-521: fim da auditoria de Andrew Sutherland (MIT) e publicação da prova prometida pela equipe de Antonio Sanso",
     "01/07/2027: entram em vigor as regras do BC para crédito oferecido durante o Pix (Instrução Normativa BCB nº 801)",
-    "Criptografia: quais descobertas estão por trás da declaração do governo americano de 30/12 e como ficam os prazos do NIST para abandonar curvas elípticas com menos de 384 bits",
+    "Criptografia: quais descobertas estão por trás da declaração do governo americano de 30/12; o NIST já fixou 31/12/2027 como último dia para uso novo de P-256 e Ed25519",
     "Anthropic: quantos clientes conseguem exceção à guarda de dados por 30 dias no Opus 5.6",
-    "França: autoria dos ataques ao site da Assembleia Nacional e ao cadastro estatal"
+    "França: autoria dos ataques ao site da Assembleia Nacional e ao cadastro estatal",
+    "01/01/2027: tarifa americana de 15% sobre cobre refinado e ligas, que sobe a 30% em 01/01/2028",
+    "01/01/2027: começam a CBS e o IBS, e acabam o PIS e a Cofins, primeira etapa da reforma tributária",
+    "Irã: decisão de Trump sobre novos ataques e efeito no petróleo",
+    "Até perto de 29/01/2027: consulta pública do projeto de lei de IA da China; seguem mais duas leituras no Legislativo",
+    "01/04/2027: entram em vigor a Lei Financeira da China, a lei bancária revisada e a nova lei do PBoC, com o yuan digital como moeda legal",
+    "Grok 5: relatório técnico com os resultados de segurança e lançamento fora do beta",
+    "Bitcoin: propostas de atualização pós-quântica (Waystone e Hashstone) e prazo de ativação",
+    "09/02/2027: Dario Amodei depõe em audiência sobre IA no Congresso americano"
   ],
   "glossario": [
     {
@@ -900,6 +1116,34 @@
     {
       "termo": "Taxa central do yuan",
       "definicao": "Cotação de referência que o banco central chinês fixa todo dia; o yuan pode oscilar até 2% acima ou abaixo dela"
+    },
+    {
+      "termo": "Brent",
+      "definicao": "Petróleo de referência extraído no Mar do Norte; serve de base para o preço de boa parte do petróleo negociado no mundo, inclusive pela Petrobras"
+    },
+    {
+      "termo": "Seção 232",
+      "definicao": "Dispositivo de uma lei comercial americana de 1962 que permite ao presidente impor tarifas a importações consideradas ameaça à segurança nacional"
+    },
+    {
+      "termo": "Yuan digital (e-CNY)",
+      "definicao": "Versão digital da moeda chinesa emitida pelo banco central; com a nova lei, passa a ter o mesmo status legal das cédulas"
+    },
+    {
+      "termo": "PMI",
+      "definicao": "Índice de gerentes de compras, pesquisa mensal com empresas; acima de 50 indica expansão da atividade, abaixo de 50, contração"
+    },
+    {
+      "termo": "IA-chave",
+      "definicao": "Categoria do projeto de lei chinês para sistemas de IA de maior peso econômico ou risco, sujeitos a testes, avaliação de impacto e supervisão humana obrigatórios"
+    },
+    {
+      "termo": "Depreciado e proibido (NIST)",
+      "definicao": "Depreciado: algoritmo ainda aceito, mas com recomendação de troca; proibido: não pode mais ser usado para proteger informação nova"
+    },
+    {
+      "termo": "secp256k1",
+      "definicao": "Curva elíptica usada nas assinaturas do bitcoin e do ethereum; não é a mesma curva P-256 citada pelo governo americano"
     }
   ]
 }
