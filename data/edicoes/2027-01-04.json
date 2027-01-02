@@ -529,6 +529,34 @@
       ]
     },
     {
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "titulo": "OpenAI diz que um modelo interno derrubou a censura cósmica de Penrose; ninguém de fora conferiu, e já há contestação",
+      "o_que": "Em 31/12, a OpenAI pôs no seu repositório de matemática seis artigos, com cerca de 3.500 páginas e assinados só por \"OpenAI\", escritos por um modelo interno. Eles afirmam que ondas gravitacionais sozinhas, sem matéria, podem colapsar numa singularidade visível de longe, sem buraco negro em volta, o que contraria a conjectura proposta por Roger Penrose em 1969. Na construção, as ondas se repetem em ecos cada vez menores, mantidos por uma máquina de Turing codificada nas próprias ondas. Em 02/01, o pesquisador Luke Hutchison publicou uma contestação: não aponta erro na prova, mas diz que ela só vale num mundo sem mecânica quântica.",
+      "por_que": "É mais um resultado gigante produzido por IA mais rápido do que os especialistas conseguem ler, como o Langlands anônimo e o BSD desta temporada. Vale acompanhar quanto tempo a checagem leva e quem a faz. Não toca nos problemas matemáticos por trás da criptografia.",
+      "nota_checagem": "O resultado não foi conferido por ninguém independente, e o repositório chama os textos de dados brutos de pesquisa. O próprio artigo não trata de gravidade quântica nem diz que esse colapso ocorre na natureza: é sobre o que as equações de Einstein permitem em tese. John Preskill, do Caltech, comentou que, se estiver certo, o resultado decide a favor dele e de Kip Thorne uma aposta de 1997 com Stephen Hawking, mas disse não ter certeza completa. A contestação de Hutchison também não foi revisada.",
+      "relevancia": "media",
+      "checagem": "nao_confirmado",
+      "via_x": true,
+      "hipotese": "censura-cosmica-openai",
+      "fontes": [
+        {
+          "nome": "OfficeChai",
+          "url": "https://officechai.com/ai/openai-model-proposes-a-counterexample-to-roger-penroses-57-year-old-cosmic-censorship-conjecture/"
+        },
+        {
+          "nome": "OfficeChai (lançamento de 31/12)",
+          "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/"
+        },
+        {
+          "nome": "alphaXiv (Hutchison)",
+          "url": "https://www.alphaxiv.org/abs/2701.physical-cosmic-censorship-vacuum-singularities"
+        }
+      ]
+    },
+    {
       "categoria": "cripto",
       "conexoes": [
         "negocios"
@@ -1141,6 +1169,14 @@
       "nivel": "C",
       "url": "https://x.com/WatcherGuru/status/2138001277699477860",
       "checagem": "nao_confirmado"
+    },
+    {
+      "titulo": "Economista diz que a física da OpenAI permitiria um computador que faz infinitos cálculos",
+      "texto": "James D. Miller escreveu em 31/12 que, se o artigo da OpenAI estiver certo, um computador feito de ondas gravitacionais poderia fazer infinitos cálculos em tempo finito, e que uma superinteligência poderia querer construí-lo. O artigo existe e usa uma máquina codificada nas ondas, mas como peça para formar a singularidade; a leitura de computação infinita aproveitável e o papel da superinteligência são dele. Miller é economista e ressalva que depende de a IA ter descrito o artigo corretamente.",
+      "conta": "JimDMiller",
+      "nivel": "B",
+      "url": "https://x.com/JimDMiller/status/2138809968165883925",
+      "checagem": "exagerado"
     }
   ],
   "implicacoes": [],
@@ -1324,6 +1360,18 @@
     {
       "termo": "CBS e IBS",
       "definicao": "Os dois tributos sobre consumo criados pela reforma: a CBS, federal, substitui PIS e Cofins; o IBS, de estados e municípios, vai substituir ICMS e ISS até 2033."
+    },
+    {
+      "termo": "Censura cósmica",
+      "definicao": "Conjectura de Roger Penrose (1969) de que toda singularidade formada por colapso gravitacional fica escondida dentro de um buraco negro. A forma forte trata do determinismo: dadas as condições iniciais, o futuro seria único."
+    },
+    {
+      "termo": "Singularidade nua",
+      "definicao": "Ponto de curvatura infinita do espaço-tempo que não está escondido atrás do horizonte de um buraco negro e pode ser visto de longe."
+    },
+    {
+      "termo": "Máquina de Turing",
+      "definicao": "Modelo teórico de computador que lê e escreve símbolos seguindo regras; qualquer cálculo que um computador faz pode ser feito por uma delas."
     }
   ]
 }

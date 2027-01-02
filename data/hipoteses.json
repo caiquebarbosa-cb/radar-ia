@@ -1,6 +1,53 @@
 {
-  "atualizado_em": "2027-01-01",
+  "atualizado_em": "2027-01-02",
   "hipoteses": [
+    {
+      "id": "censura-cosmica-openai",
+      "pergunta": "A construção da OpenAI derruba a censura cósmica de Penrose?",
+      "categoria": "ciencia",
+      "conexoes": [
+        "modelos"
+      ],
+      "status": "em_aberto",
+      "situacao": "Seis artigos de um modelo interno, sem checagem independente; uma contestação aceita a matemática, mas diz que ela falha quando se leva em conta a mecânica quântica.",
+      "aberta_em": "2027-01-02",
+      "historico": [
+        {
+          "data": "2026-12-31",
+          "checagem": "nao_confirmado",
+          "titulo": "OpenAI publica seis artigos sobre colapso gravitacional",
+          "texto": "Os textos afirmam que ondas gravitacionais sozinhas formam uma singularidade visível, contra as formas fraca e forte da conjectura. Preskill diz que, se estiver certo, decide a aposta de 1997 com Hawking, mas não tem certeza.",
+          "fontes": [
+            {
+              "nome": "OfficeChai",
+              "url": "https://officechai.com/ai/openai-model-proposes-a-counterexample-to-roger-penroses-57-year-old-cosmic-censorship-conjecture/"
+            },
+            {
+              "nome": "OfficeChai (lançamento de 31/12)",
+              "url": "https://officechai.com/ai/openai-ends-2026-with-claims-on-navier-stokes-blowup-cosmic-censorship-and-the-grand-riemann-hypothesis/"
+            }
+          ],
+          "edicao": "2027-01-04"
+        },
+        {
+          "data": "2027-01-02",
+          "checagem": "nao_confirmado",
+          "titulo": "Primeira contestação",
+          "texto": "Luke Hutchison não aponta erro na prova, mas calcula que limites da física quântica barram a cascata infinita de ecos e a máquina embutida. O texto dele também não foi revisado.",
+          "fontes": [
+            {
+              "nome": "alphaXiv (Hutchison)",
+              "url": "https://www.alphaxiv.org/abs/2701.physical-cosmic-censorship-vacuum-singularities"
+            },
+            {
+              "nome": "GitHub (Hutchison)",
+              "url": "https://github.com/lukehutch/no-naked-singularities"
+            }
+          ],
+          "edicao": "2027-01-04"
+        }
+      ]
+    },
     {
       "id": "gemini-pesos",
       "pergunta": "O hacker que invadiu o Google levou também os pesos dos modelos Gemini?",
