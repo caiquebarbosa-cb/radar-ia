@@ -1,10 +1,10 @@
 {
   "id": "2027-01-04",
-  "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 31/12)",
+  "titulo": "Radar IA & Economia — semana 28/12 a 03/01/2027 (em andamento, até 01/01)",
   "periodo": {
     "inicio": "2026-12-28",
     "fim": "2027-01-03",
-    "atualizado_ate": "2026-12-31"
+    "atualizado_ate": "2027-01-01"
   },
   "publicado_em": "2026-12-28",
   "destaques": [
@@ -14,11 +14,11 @@
     },
     {
       "titulo": "Crédito no Brasil: inadimplência recorde, dívida em alta e emprego esfriando",
-      "texto": "O atraso acima de 90 dias chegou a 5,2% da carteira em novembro, recorde, com 6,3% entre as famílias. A dívida bruta foi a 83,6% do PIB, e o Tesouro a vê em 92,1% em 2031. O Caged fechou 12.751 vagas, o pior novembro desde 2020. É o quadro que a nova equipe da Fazenda recebe em 01/01, com a Selic em 13,75%."
+      "texto": "O atraso acima de 90 dias chegou a 5,2% da carteira em novembro, recorde, com 6,3% entre as famílias. A dívida bruta foi a 83,6% do PIB, e o Tesouro a vê em 92,1% em 2031. O Caged fechou 12.751 vagas, o pior novembro desde 2020. É o quadro que a nova equipe da Fazenda recebe em 07/01, dois dias depois da posse de Lula, com a Selic em 13,75%."
     },
     {
-      "titulo": "Fed indica mais altas, o petróleo dispara e Wall Street fecha o ano com 6%",
-      "texto": "A ata de dezembro mostra que quase todos os dirigentes do Fed veem novas altas como apropriadas. No último dia do ano, o Brent chegou a subir 7%, a cerca de US$ 90, com Trump avaliando novo ataque ao Irã, e o juro de dez anos foi a 5,21%. O S&P 500 fechou 2026 com alta de 6,1%, a menor desde 2022, e o cobre saltou com a nova tarifa americana."
+      "titulo": "Guerra com o Irã volta no ano-novo, depois de o petróleo disparar e de o Fed indicar mais altas",
+      "texto": "Em 01/01, EUA e Israel retomaram os bombardeios ao Irã, com explosões em Teerã, Mashhad e Isfahan, e Teerã respondeu com mísseis contra Israel. Na véspera, o Brent tinha subido quase 7%, a cerca de US$ 90, e o juro americano de dez anos foi a 5,21%, depois de a ata do Fed mostrar quase todos os dirigentes a favor de novas altas. Os mercados só reabrem depois do fim de semana."
     }
   ],
   "itens": [
@@ -90,9 +90,9 @@
       "conexoes": [
         "juros"
       ],
-      "titulo": "Tesouro piora a projeção e vê dívida bruta em 92,1% do PIB em 2031, último ano do novo mandato de Lula",
+      "titulo": "Tesouro piora a projeção e vê dívida bruta em 92,1% do PIB em 2031",
       "o_que": "O Relatório de Projeções Fiscais, divulgado em 28/12, estima a dívida bruta do governo geral em 83,8% do PIB no fim de 2026, subindo até 92,1% em 2031 e caindo depois, para 88% em 2036. As projeções ficaram cerca de 4 pontos do PIB acima das de junho, sobretudo por juros mais altos. O cenário supõe déficit primário de 0,6% do PIB em 2026, superávit de 0,1% em 2027, esforço fiscal adicional médio de 1% do PIB até 2036 e Selic caindo a 6,4% até 2033.",
-      "por_que": "É o retrato oficial da dívida que a equipe de Luiz Carlos Trabuco recebe em 01/01, ainda sem plano fiscal detalhado. Mesmo com premissas favoráveis, a dívida sobe por mais cinco anos. Isso pesa no prêmio dos juros longos e no risco percebido por quem carrega título público.",
+      "por_que": "É o retrato oficial da dívida que a equipe de Luiz Carlos Trabuco recebe ao assumir, em 07/01, ainda sem plano fiscal detalhado. Mesmo com premissas favoráveis, a dívida sobe por mais cinco anos. Isso pesa no prêmio dos juros longos e no risco percebido por quem carrega título público.",
       "nota_checagem": "As premissas são do Tesouro e bem mais otimistas que as do mercado: o relatório supõe crescimento médio de 2,6% ao ano, enquanto o Focus vê PIB de 0,6% e Selic de 12,75% em 2027. Os números vêm da imprensa; o documento original não foi consultado.",
       "relevancia": "alta",
       "checagem": "confirmado",
@@ -955,6 +955,158 @@
           "url": "https://news.bloombergtax.com/crypto/bitcoins-50-rout-in-2026-deals-blow-to-its-hedging-credentials"
         }
       ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "EUA e Israel voltam a bombardear o Irã no primeiro dia de 2027, e Teerã responde com mísseis contra Israel",
+      "o_que": "Em 01/01, Trump anunciou no Truth Social um ataque com mísseis, aviões e drones, e as Forças de Defesa de Israel disseram ter retomado a campanha conjunta, chamada Operação Aliança Verdadeira. Houve explosões em Teerã, Mashhad e na província de Isfahan; Israel diz ter mirado comandantes, lançadores de mísseis e o programa nuclear, e um funcionário americano confirmou o uso da GBU-43, a maior bomba convencional dos EUA. O Irã lançou mísseis balísticos contra Israel, que fechou os aeroportos e suspendeu aulas e trabalho não essencial até domingo.",
+      "por_que": "A guerra, que estava num impasse, volta com força um dia depois de o Brent subir quase 7%, para perto de US$ 90. O Irã já atacava navios no Estreito de Ormuz e ameaçou a infraestrutura de energia dos vizinhos; Trump respondeu que destruiria a do Irã nesse caso. Petróleo mais caro pressiona a inflação e reforça a aposta em novas altas do Fed. Como as bolsas dos EUA e a B3 estavam fechadas no feriado e só reabrem depois do fim de semana, a reação dos preços ainda está por vir.",
+      "nota_checagem": "Trump justificou o ataque com a recusa do regime em fazer acordo e com um suposto programa de armas químicas, sem provas públicas. Washington não divulgou alvos nem balanço de vítimas, e o Pentágono remeteu as perguntas à postagem de Trump. Que Israel tentou matar o líder supremo, Mojtaba Khamenei, em Mashhad, vem de fontes anônimas ouvidas pela CBS e pela Axios; a situação dele é desconhecida. A Marinha iraniana diz que dois petroleiros bateram em minas perto de Ormuz, sem confirmação independente.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Middle East Forum, resumo do dia",
+          "url": "https://www.meforum.org/mef-reports/flash-brief-u-s-and-israeli-strikes-on-iran-january-1-2027"
+        },
+        {
+          "nome": "Air & Space Forces Magazine",
+          "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+        },
+        {
+          "nome": "Philadelphia Inquirer, com a AP, sobre a véspera",
+          "url": "https://www.inquirer.com/news/nation-world/us-iran-war-meeting-regional-mideast-leaders-israel-trump-strikes-hormuz-20270101.html"
+        }
+      ]
+    },
+    {
+      "categoria": "regulacao",
+      "titulo": "Lei de segurança de IA de Nova York entra em vigor, e seis laboratórios se registram, entre eles Anthropic, OpenAI e a IA da SpaceX",
+      "o_que": "O RAISE Act passou a valer em 01/01. Quem treinou modelos com mais de 10^26 operações tem de relatar incidentes críticos de segurança em até 72 horas (24 horas, às autoridades, se houver risco iminente de morte ou lesão grave) e publicar um relatório de transparência a cada modelo novo; os grandes, com receita acima de US$ 500 milhões, também publicam seus planos de segurança e mandam avaliações trimestrais de risco catastrófico. Anthropic, Google, Meta, Microsoft, OpenAI e SpaceX Super Intelligence se registraram no novo escritório estadual, o DIGIT.",
+      "por_que": "O fiscal fica dentro do Departamento de Serviços Financeiros de Nova York (DFS), o mesmo que supervisiona bancos e seguradoras no estado, e as multas chegam a US$ 1 milhão na primeira infração e US$ 3 milhões nas seguintes. Com a lei da Califórnia, que usa os mesmos limiares mas dá 15 dias para relatar incidentes, os dois estados formam a regra mais dura para IA de fronteira nos EUA, enquanto não há lei federal. Um caso como o do Gemini, se envolver os pesos do modelo, passa a ter prazo curto de aviso ao regulador.",
+      "nota_checagem": "O comunicado do DFS não cita multas; os valores estão no texto da lei, segundo o escritório Wiley. A lei não cria direito de processar para particulares.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Departamento de Serviços Financeiros de Nova York (DFS)",
+          "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
+        },
+        {
+          "nome": "Wiley, análise da lei",
+          "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+        },
+        {
+          "nome": "TechCrunch, sobre a abertura do registro",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ]
+    },
+    {
+      "categoria": "mercado_br",
+      "conexoes": [
+        "cripto"
+      ],
+      "titulo": "Corretoras de cripto passam a seguir regras prudenciais do Banco Central, com retenção de até 24 horas em saques para fora",
+      "o_que": "Entrou em vigor em 01/01 o pacote do BC para as prestadoras de serviços de ativos virtuais (PSAVs). A Resolução BCB nº 580 as classifica como Tipo 3, proíbe o Segmento 5 e manda cumprir as normas de capital, riscos, reporte e governança; a nº 584 obriga a reter por até 24 horas, como cautela, transferências acima de US$ 10 mil para prestadoras no exterior ou carteiras de autocustódia, por operação ou somadas no dia. Também passam a valer os critérios contábeis da Resolução CMN nº 5.281 e as novas regras de reporte de saldos, custódia e reservas da Resolução BCB nº 589.",
+      "por_que": "Acaba a fase de adaptação do marco das PSAVs: quem presta serviço de cripto no país passa a ter tratamento prudencial parecido com o de corretoras e distribuidoras, e fica no Segmento 4 até 30/06/2028, qualquer que seja o porte. A retenção atinge saques para corretoras estrangeiras e carteiras próprias, rota comum em golpes e lavagem. Para bancos, gestoras e fundos que mantêm esses ativos, a contabilidade passa a ter regra própria, inclusive para tratar projetos abandonados ou sem liquidez.",
+      "nota_checagem": "As normas não são novas: saíram entre fevereiro e setembro de 2026, e o que mudou agora foi a vigência. A retenção é cautelar, não bloqueio: a transferência pode ser liberada antes das 24 horas se a análise não achar irregularidade, com decisão registrada.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Agência Gov, sobre a Resolução BCB nº 584",
+          "url": "https://agenciagov.ebc.com.br/noticias/202608/bc-reforca-combate-a-fraudes-com-novas-regras-para-transferencias-de-ativos-virtuais"
+        },
+        {
+          "nome": "Monitor Mercantil, sobre a Resolução BCB nº 580",
+          "url": "https://monitormercantil.com.br/banco-central-enquadra-spsavs-como-tipo-3-e-amplia-exigencias-prudenciais/"
+        },
+        {
+          "nome": "ANBIMA, sobre a Resolução CMN nº 5.281",
+          "url": "https://www.anbima.com.br/pt_br/noticias/novas-regras-do-cmn-para-criterios-contabeis-de-ativos-virtuais-atendem-pedidos-da-anbima.htm"
+        },
+        {
+          "nome": "Lefosse, retrospectiva regulatória de 2026",
+          "url": "https://lefosse.com/newsletter/retrospectiva-2026-bancario-operacoes-e-servicos-financeiros/"
+        }
+      ]
+    },
+    {
+      "categoria": "politica",
+      "conexoes": [
+        "negocios"
+      ],
+      "titulo": "Reforma tributária não começou em 01/01: acordo homologado no STF adia CBS, IBS e Imposto Seletivo para 1º de março",
+      "o_que": "Por um acordo judicial entre a União, o Comitê Gestor do IBS e confederações empresariais, homologado pelo relator no STF e levado a referendo do plenário, o início definitivo da CBS, do IBS e do Imposto Seletivo passou para 01/03/2027. Até 28/02, PIS, Cofins, IPI e IOF-Seguros seguem como estão, e as notas continuam a mostrar CBS e IBS só como teste, sem cobrança. A Receita e o Comitê Gestor atualizaram a nota conjunta em 31/12.",
+      "por_que": "Muda o calendário de caixa e de sistemas no primeiro trimestre, inclusive em bancos e administradoras: créditos de PIS e Cofins de janeiro e fevereiro poderão ser usados contra a CBS a partir de março, e o programa que livra de multa os erros da transição vai até 28/02. A alíquota de referência de 2027 segue em 10,5%, sendo 10,4% de CBS e 0,1% de IBS. A agenda desta edição dava 01/01 como início e foi corrigida.",
+      "nota_checagem": "Textos oficiais anteriores ao acordo, como a cartilha da CBS da Fazenda, ainda falam em cobrança a partir de 01/01; vale a nota conjunta de 23/12, atualizada em 31/12. O acordo ainda depende do referendo do plenário do STF.",
+      "relevancia": "alta",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Ministério da Fazenda, nota conjunta da Receita e do Comitê Gestor do IBS",
+          "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+        },
+        {
+          "nome": "Jornal Contábil",
+          "url": "https://jornalcontabil.com.br/noticia/reforma-tributaria-veja-o-que-muda-em-janeiro-e-em-marco-de-2027/"
+        },
+        {
+          "nome": "Ministério da Fazenda, cartilha da CBS",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "titulo": "Reguladora americana autoriza a Starcloud a pôr 88 mil satélites-data center em órbita",
+      "o_que": "Em 31/12, a FCC, que regula telecomunicações nos EUA, autorizou a Starcloud a lançar 88 mil satélites de órbita baixa com processadores de IA movidos a energia solar. A implantação tem de começar até 30/12/2033 e terminar até 30/12/2040, e a agência rejeitou pedidos de astrônomos por condições extras. Semanas antes, a FCC tinha liberado a SpaceX para até 1 milhão de satélites do mesmo tipo.",
+      "por_que": "Data center no espaço deixou de ser só ideia e virou licença, com dois pedidos gigantes aprovados em pouco mais de um mês. É uma aposta para fugir do gargalo de energia e terreno dos data centers em terra, mas o prazo de até 14 anos mostra que capacidade relevante, se vier, chega bem depois da atual onda de investimento em IA. A Starcloud tem um satélite em órbita, com uma única GPU H100, e captou cerca de US$ 450 milhões.",
+      "nota_checagem": "Licença não é capacidade: a empresa ainda precisa financiar e lançar os satélites, e a fase maior depende do Starship, da SpaceX, a partir de 2028.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/"
+        },
+        {
+          "nome": "Fox News, cobertura de 01/01",
+          "url": "https://www.foxnews.com/live-news/america-race-for-ai-dominance-enters-new-frontier-january-1-2027"
+        }
+      ]
+    },
+    {
+      "categoria": "negocios",
+      "conexoes": [
+        "politica"
+      ],
+      "titulo": "Trump sobe para 35% a tarifa sobre carros e peças do Canadá, e Carney diz que a medida viola o acordo comercial",
+      "o_que": "Em 31/12, Trump assinou proclamação que eleva de 25% para 35% a tarifa sobre carros de passeio canadenses e peças essenciais; para produtos que cumprem o acordo EUA-México-Canadá, a taxa incide só sobre o conteúdo não americano. Vale em até uma semana depois da publicação no Federal Register, ainda sem data. O primeiro-ministro Mark Carney chamou a alta de injustificada e disse que o país não vai hesitar em reagir.",
+      "por_que": "Abre 2027 com mais uma frente tarifária, depois do cobre e dos carros chineses nesta semana, numa cadeia automotiva integrada entre os três países. Os números estão em disputa: a Casa Branca fala em déficit americano de US$ 90 bilhões com o Canadá (em agosto, citava US$ 60 bilhões), e Carney diz que os EUA têm superávit de C$ 56 bilhões em manufaturados.",
+      "nota_checagem": "A taxa ficou abaixo dos 50% que Trump ameaçou em agosto, e ele disse que deve fechar acordo com o Canadá. Outra proclamação do mesmo dia reduz a tarifa para quem ampliar fábricas nos EUA até o fim de 2027.",
+      "relevancia": "media",
+      "checagem": "confirmado",
+      "via_x": false,
+      "fontes": [
+        {
+          "nome": "Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/u-hikes-canadian-auto-tariffs-162000834.html"
+        },
+        {
+          "nome": "MLQ.ai, com as proclamações da Casa Branca",
+          "url": "https://mlq.ai/news/trump-hikes-tariffs-on-canadian-autos-and-core-parts-to-35-from-25"
+        }
+      ]
     }
   ],
   "sinais_x": [
@@ -993,8 +1145,8 @@
   ],
   "implicacoes": [],
   "acompanhar": [
-    "01/01/2027: o pacote de controle de exportação de chips vira lei sem a assinatura de Trump; faltam a regulamentação e as contramedidas prometidas pela China",
-    "01/01/2027: começa o novo mandato de Lula, com Luiz Carlos Trabuco na Fazenda; falta o plano fiscal da nova equipe diante da projeção de dívida de 92,1% do PIB em 2031",
+    "Lei de chips em vigor desde 01/01: faltam as regras do BIS sobre acesso remoto de clientes chineses a capacidade de computação e as contramedidas prometidas pela China",
+    "05/01/2027: posse de Lula para o quarto mandato, a primeira fora de 01/01 (Emenda Constitucional 111); 07/01: Luiz Carlos Trabuco assume a Fazenda. Falta o plano fiscal diante da projeção de dívida de 92,1% do PIB em 2031",
     "04/01/2027: a B3 volta a operar depois do feriado de ano-novo",
     "03/01/2027: posse do novo Congresso americano, com os democratas no comando da Câmara e do Senado",
     "05/01: votação na Câmara dos EUA da resolução que limita novas ações contra Cuba",
@@ -1012,13 +1164,17 @@
     "Anthropic: quantos clientes conseguem exceção à guarda de dados por 30 dias no Opus 5.6",
     "França: autoria dos ataques ao site da Assembleia Nacional e ao cadastro estatal",
     "01/01/2027: tarifa americana de 15% sobre cobre refinado e ligas, que sobe a 30% em 01/01/2028",
-    "01/01/2027: começam a CBS e o IBS, e acabam o PIS e a Cofins, primeira etapa da reforma tributária",
-    "Irã: decisão de Trump sobre novos ataques e efeito no petróleo",
+    "01/03/2027: começam de fato a CBS, o IBS e o Imposto Seletivo, e acabam o PIS e a Cofins; até 28/02 valem as regras atuais. O acordo que adiou a data ainda passa pelo plenário do STF",
+    "Irã: resposta aos ataques de 01/01, situação do líder supremo e efeito no petróleo na reabertura dos mercados; no começo da semana, chanceleres de Egito, Paquistão, Catar, Arábia Saudita e Turquia se reúnem em Teerã",
     "Até perto de 29/01/2027: consulta pública do projeto de lei de IA da China; seguem mais duas leituras no Legislativo",
     "01/04/2027: entram em vigor a Lei Financeira da China, a lei bancária revisada e a nova lei do PBoC, com o yuan digital como moeda legal",
     "Grok 5: relatório técnico com os resultados de segurança e lançamento fora do beta",
     "Bitcoin: propostas de atualização pós-quântica (Waystone e Hashstone) e prazo de ativação",
-    "09/02/2027: Dario Amodei depõe em audiência sobre IA no Congresso americano"
+    "09/02/2027: Dario Amodei depõe em audiência sobre IA no Congresso americano",
+    "04/01/2027: FIDCs que já tinham créditos judiciais ou arbitrais sem liquidez passam a seguir as regras de avaliação, auditoria e divulgação da Resolução CMN nº 5.343",
+    "10/01/2027: vence a suspensão chinesa de controles de exportação de terras raras (Anúncio nº 58 do Ministério do Comércio), primeiro teste da resposta à lei de chips",
+    "RAISE Act: primeiros relatórios de incidentes e avaliações trimestrais de risco dos seis laboratórios registrados em Nova York",
+    "Canadá: data da tarifa de 35% sobre carros no Federal Register e a resposta de Carney"
   ],
   "glossario": [
     {
@@ -1144,6 +1300,30 @@
     {
       "termo": "secp256k1",
       "definicao": "Curva elíptica usada nas assinaturas do bitcoin e do ethereum; não é a mesma curva P-256 citada pelo governo americano"
+    },
+    {
+      "termo": "PSAV",
+      "definicao": "Prestadora de serviços de ativos virtuais: a empresa que compra, vende, troca ou guarda criptoativos para clientes. No Brasil, precisa de autorização do Banco Central."
+    },
+    {
+      "termo": "Segmentação prudencial (S1 a S5)",
+      "definicao": "Divisão das instituições reguladas pelo BC por porte e risco. O S1 reúne os maiores bancos; o S5, as instituições mais simples, com regras mais leves. Quanto menor o número, mais exigências."
+    },
+    {
+      "termo": "Autocustódia",
+      "definicao": "Quando o próprio dono guarda as chaves da carteira de criptoativos, sem uma corretora no meio."
+    },
+    {
+      "termo": "RAISE Act",
+      "definicao": "Lei de Nova York sobre segurança de IA de fronteira, em vigor desde 01/01/2027. Obriga os grandes laboratórios a se registrar, publicar planos de segurança e relatar incidentes graves em até 72 horas."
+    },
+    {
+      "termo": "Imposto Seletivo",
+      "definicao": "Tributo da reforma tributária sobre bens e serviços considerados prejudiciais à saúde ou ao meio ambiente, como cigarro, bebida alcoólica, veículos e apostas."
+    },
+    {
+      "termo": "CBS e IBS",
+      "definicao": "Os dois tributos sobre consumo criados pela reforma: a CBS, federal, substitui PIS e Cofins; o IBS, de estados e municípios, vai substituir ICMS e ISS até 2033."
     }
   ]
 }
